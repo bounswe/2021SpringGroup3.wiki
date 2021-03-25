@@ -1,3 +1,5 @@
 # Başlık!  
 ## Daha küçük başlık!
-Yazı falan
+Yazı falan  
+[Google linki](https://www.google.com/)
+
