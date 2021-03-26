@@ -36,3 +36,5 @@ Git is a DVCS, which is advantagous in case of failure of servers. In CVCS, risk
 
 While **Git** is the Version Control System that helps us to keep and manage our source code history, **GitHub** is the cloud-based hosting service that helps us to manage our **Git** repositories. One can use git repositories with other hosting services such as GitLab or BitBucket.
 
+## Git Commands
+
