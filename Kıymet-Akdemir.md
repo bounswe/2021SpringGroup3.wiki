@@ -15,7 +15,7 @@ Hi, I am Kıymet. I am a junior student at Boğaziçi University, double majorin
 
 ## Effort Track
 
-###Week 1
+### Week 1
 **Date:** 28.03.2021
 
 This week I worked on the project approximately **5 hours**. Mostly I spent time on research of git and previous years' bounswe repositories. 
