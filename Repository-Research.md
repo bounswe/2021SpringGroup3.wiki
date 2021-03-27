@@ -45,3 +45,5 @@ VMAF  is a perceptual video assessment algorithm developed by [Netflix](https://
 ## [flutter](https://github.com/flutter/flutter)  
 
 **Author:** [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan)
+
+Flutter is a software development kit created by Google. It allows developers to build natively compiled applications for mobile, web and desktop from a single codebase. Flutter’s widgets use [Dart platform](https://dart.dev/) which removes the issue of dealing with differences between platforms and makes your application compatible with iOS, Android, web, and desktop. Flutter uses something called Stateful Hot Reload which allows developers to play around with the app without waiting for long compilation times. In addition to those, with a great and flexible UI, Flutter has become one of the most used cross-platform mobile development frameworks among developers.
