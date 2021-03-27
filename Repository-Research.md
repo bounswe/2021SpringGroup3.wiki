@@ -40,3 +40,8 @@ VMAF  is a perceptual video assessment algorithm developed by [Netflix](https://
 * The readme file in the repository describes the project in a clear and understandable way. There are also several useful links to related content.
 * Instructions on how to use the library are very detailed. 
 * There are great output examples provided in the readme section.
+
+
+## [flutter](https://github.com/flutter/flutter)  
+
+**Author:** [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan)
