@@ -13,3 +13,17 @@ TensorFlow is an end-to-end open source platform for machine learning. It has a 
 * Readme page simply explains how to build and use the software with a brief example. This definitely **does not** intimidate the users with some complicated procedure before starting.  
 * Every section (or item) has colored labels that represent the content or current status, which seems energetic visually and provides efficient reading.  
 * Readme page is neat and brief, generally redirecting to other pages with links for additional details.  
+
+
+## [VMAF - Video Multi-Method Assessment Fusion](https://github.com/Netflix/vmaf)
+
+**Author:** [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir)
+
+VMAF  is a perceptual video assessment algorithm developed by [Netflix](https://github.com/Netflix). You can read an overview blog from [here](https://netflixtechblog.com/toward-a-practical-perceptual-video-quality-metric-653f208b9652). 
+
+### What I liked about the repository
+* Readme page is clear and well structured. 
+* There are many ways to contribute and they are explained in detail in `Contributing.md` file.
+* Vmaf has many different usages such as python library, c library, using with matlab or ffmpeg. Usages part in readme page directs user to a detailed document about how to build vmaf and an example to run which is very helpful to inexperienced users.
+*There is a link of Google form to report if you think algorithm results are inconsistent with perceptual quality of your videos. You can upload your video samples and describe the problem. I think this feedback method is very useful to improve an algorithm.
+
