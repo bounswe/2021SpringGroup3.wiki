@@ -1,6 +1,6 @@
 
 ## About 
-Hi! I am Ufuk, a junior computer engineering student at Boğaziçi University. Often found gaming.
+Junior computer engineering student at Boğaziçi University. Often found gaming.
 
 ## Programming Languages
 * Java
