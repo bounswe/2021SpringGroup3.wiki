@@ -27,3 +27,16 @@ VMAF  is a perceptual video assessment algorithm developed by [Netflix](https://
 * Vmaf has many different usages such as Python library, C library, using with Matlab or FFmpeg. Usages part in readme page directs user to a detailed document about how to build vmaf and an example to run which is very helpful to inexperienced users.
 * There is a link of Google form to report if you think algorithm results are inconsistent with perceptual quality of your videos. You can upload your video samples and describe the problem. I think this feedback method is very useful to improve an algorithm.
 
+
+## [NVIDIA vid2vid](https://github.com/NVIDIA/vid2vid)  
+
+**Author:** [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
+
+* vid2vid is a Pytorch implementation for high-resolution photorealistic video-to-video translation.
+* By using the first frame of the video and the data representing the facial expressions and the head's pose, it can reconstruct the video in a much more efficient manner compared to the other methods. It can also transform the head movements of a person to another person's face by gathering head movement data from one person and using another person's head as the frame input.
+* You can check this [video](https://youtu.be/dVa1xRaHTA0) which shortly explains the algorithm.  
+
+### What I liked about the repository   
+* The readme file in the repository describes the project in a clear and understandable way. There are also several useful links to related content.
+* Instructions on how to use the library are very detailed. 
+* There are great output examples provided in the readme section.
