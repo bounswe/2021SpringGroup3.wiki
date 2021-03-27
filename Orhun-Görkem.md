@@ -1,6 +1,5 @@
-# My Personal Page
-
 Hi, I am Orhun. I am studying Computer Engineering in Boğaziçi University as a junior. I am the communicator of the team.  
+
 ## Areas of Interest
 * Complex Systems  
 * Algorithms  
