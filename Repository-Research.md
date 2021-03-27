@@ -25,5 +25,5 @@ VMAF  is a perceptual video assessment algorithm developed by [Netflix](https://
 * Readme page is clear and well structured. 
 * There are many ways to contribute and they are explained in detail in `Contributing.md` file.
 * Vmaf has many different usages such as python library, c library, using with matlab or ffmpeg. Usages part in readme page directs user to a detailed document about how to build vmaf and an example to run which is very helpful to inexperienced users.
-*There is a link of Google form to report if you think algorithm results are inconsistent with perceptual quality of your videos. You can upload your video samples and describe the problem. I think this feedback method is very useful to improve an algorithm.
+* There is a link of Google form to report if you think algorithm results are inconsistent with perceptual quality of your videos. You can upload your video samples and describe the problem. I think this feedback method is very useful to improve an algorithm.
 
