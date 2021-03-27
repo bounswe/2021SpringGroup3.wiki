@@ -2,7 +2,7 @@
 
 ## [TensorFlow](https://github.com/tensorflow/tensorflow)  
 
-**Author:** [Orhun Görkem](/https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem)
+**Author:** [Orhun Görkem](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem)
 
 TensorFlow is an end-to-end open source platform for machine learning. It has a comprehensive, flexible ecosystem of tools, libraries and community resources that lets researchers push the state-of-the-art in ML and developers easily build and deploy ML powered applications. It has several advantages such as:  
 * Building and training ML models easily using intuitive high-level API's.  
