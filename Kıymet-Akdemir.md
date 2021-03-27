@@ -1,6 +1,10 @@
 Hi, I am Kıymet. I am a junior student at Boğaziçi University, double majoring in computer engineering and mathematics. I love dancing, learning new languages and long walks.
 
-## Areas of Interest   
+## Programming Languages
+* C++
+* Python
+
+## Interests   
 * Machine Learning  
 * Deep Learning 
 
