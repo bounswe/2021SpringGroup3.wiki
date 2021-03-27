@@ -38,3 +38,27 @@ While **Git** is the Version Control System that helps us to keep and manage our
 
 ## Git Commands
 
+```git init [repositoryname]``` Creates a new blank repository. It is used to make the current directory a git repository. A subdirectory `.git` is created that contains metadata of the repository. 
+
+```git add [filename]``` Writes file to the local repository. ```git add .``` adds all the files.
+
+```git commit -m [commit message]``` Creates an object with a unique id. Id contains information of content, date, author and previous commit. Commit is used to save the changes to repository.
+
+```git status``` Lists all the untracked files. You can see which files are modified.
+
+```git diff``` Displays the difference between what is on the disk and what is in the repository. It is used to view the conflicts.
+
+```git reset``` Undo changes that are added but not committed yet. It can move HEAD to a specified state.
+
+```git branch [branchname]``` Creates a new branch. It facilitates to make changes without affecting other branches.
+
+```git checkout [branchname]``` Switches to branch which commits are will be done to. ```git checkout -b [branch name]``` creates a new branch and switches to it.
+
+```git merge [branchname]``` Writes a new commit that merges content of ```branchname``` and master branch.
+
+```git clone [repository url]``` Makes o copy of a git repository. The remote repository URL is referred to the origin.
+
+```git push``` Stores data from your local to git repository.
+
+```git pull ``` Stores data from git to local repository.
+
