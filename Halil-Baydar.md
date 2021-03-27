@@ -1,11 +1,17 @@
 
 ## About 
-
-## Programming Languages
+Hi, I'm Halil Baydar. I'm a Junior Computer Engineering student at Boun
+## Programming Experience in Industry
+* Object-Oriented Programming
+* Functional Programming
 
 ## Interests
+* Front-End Development(React Native)
+* Back-End Development(Node.JS, Spring Boot)
+* Microservices(Spring Cloud, Docker, Kubernetes)
+* Classic Machine Learning
 
 ## Contact
-E-Mail: 
+E-Mail: halillbaydar@gmail.com 
 
-GitHub: 
+GitHub: https://github.com/halilbaydar
