@@ -9,7 +9,7 @@ Hi, I'm Halil Baydar. I'm a Junior Computer Engineering student at Boun
 * Front-End Development(React Native)
 * Back-End Development(Node.JS, Spring Boot)
 * Microservices(Spring Cloud, Docker, Kubernetes)
-* Classic Machine Learning
+* Classic Machine Learning(Python)
 
 ## Contact
 E-Mail: halillbaydar@gmail.com 
