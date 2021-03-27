@@ -19,11 +19,11 @@ TensorFlow is an end-to-end open source platform for machine learning. It has a 
 
 **Author:** [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir)
 
-VMAF  is a perceptual video assessment algorithm developed by [Netflix](https://github.com/Netflix). You can read an overview blog from [here](https://netflixtechblog.com/toward-a-practical-perceptual-video-quality-metric-653f208b9652). 
+VMAF  is a perceptual video assessment algorithm developed by [Netflix](https://github.com/Netflix). Video quality evaluation is a pretty difficult job in comparison to image quality evaluation but VMAF provides good results in perceptual quality assessment. You can read an overview blog from [here](https://netflixtechblog.com/toward-a-practical-perceptual-video-quality-metric-653f208b9652).
 
 ### What I liked about the repository
 * Readme page is clear and well structured. 
 * There are many ways to contribute and they are explained in detail in `Contributing.md` file.
-* Vmaf has many different usages such as python library, c library, using with matlab or ffmpeg. Usages part in readme page directs user to a detailed document about how to build vmaf and an example to run which is very helpful to inexperienced users.
+* Vmaf has many different usages such as Python library, C library, using with Matlab or FFmpeg. Usages part in readme page directs user to a detailed document about how to build vmaf and an example to run which is very helpful to inexperienced users.
 * There is a link of Google form to report if you think algorithm results are inconsistent with perceptual quality of your videos. You can upload your video samples and describe the problem. I think this feedback method is very useful to improve an algorithm.
 
