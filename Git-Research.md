@@ -60,5 +60,10 @@ While **Git** is the Version Control System that helps us to keep and manage our
 
 ```git push``` stores data from your local to git repository.
 
-```git pull ``` stores data from git to local repository.
+```git pull ``` stores data from git to local repository.  
+
+## References  
+* https://www.tutorialspoint.com/git/index.htm  
+* https://git-scm.com/docs/gittutorial  
+* https://www.youtube.com/watch?v=1ffBJ4sVUb4
 
