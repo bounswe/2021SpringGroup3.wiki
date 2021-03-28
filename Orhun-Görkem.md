@@ -26,7 +26,7 @@ My tasks were:
 * Doing a research about Git basics and documenting it to our [wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Git-Research).  
 * Seeking some popular and well-designed repositories in Github and documenting one of them with my inferences. [Repository Research](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)  
 * Costumizing my [personal wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem).  
-* [Issueing](https://github.com/bounswe/2021SpringGroup3/issues/5) the task of initializing the Slack Workspace to my teammate [Ufuk](link).  
+* [Issueing](https://github.com/bounswe/2021SpringGroup3/issues/5) the task of initializing the Slack Workspace to my teammate [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan).  
 
 Duration for my effort was 4-5 hours.  
 
