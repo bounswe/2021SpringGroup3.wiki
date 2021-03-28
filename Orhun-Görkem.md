@@ -1,3 +1,6 @@
+<img src="https://drive.google.com/uc?export=view&id=1FjLIp3OSmZ1fWvx23bv-FssvvKoNEbwM" height=400>  
+
+
 Hi, I am Orhun. I am studying Computer Engineering in Boğaziçi University as a junior. I am the communicator of the team.  
 
 ## Areas of Interest
