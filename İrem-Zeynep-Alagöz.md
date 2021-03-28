@@ -28,6 +28,7 @@ Linkedin: [İrem Zeynep Alagöz](https://www.linkedin.com/in/iremzeynepalagoz/)
 
 ***
 
+
 ## Effort Tracking
 
 ### Week 1
