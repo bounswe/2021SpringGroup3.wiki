@@ -1,6 +1,8 @@
 
 ## About 
-> Hello! I am Sevde, third-year Computer Engineering & Physics student at Boğaziçi University. I also work at Earth-ML lab (Earthquake detection with machine learning). 
+
+***
+ Hello! I am Sevde, third-year Computer Engineering & Physics student at Boğaziçi University. I also work at Earth-ML lab (Earthquake detection with machine learning). 
 > I play basketball. I am a member of Bogazici Basketball Team. 
 > I have a cat which causes more trouble than the Schrodinger's cat. 
 ## Programming Languages
