@@ -107,3 +107,17 @@ The library allows investors to:
 ## What I liked about the repository
 
 It has a really well-constructed and comprehensive readme section. It includes detailed installation guide for users, sample analyses and models that investors can create via the library and a coding log which contains almost every important step of the project since 2015. There is a planned features section for the future contributors as well. Some useful articles and links are also provided for users in readme.
+
+## [Netflix/Eureka](https://github.com/Netflix/eureka)
+
+Author: [Halil Baydar](https://github.com/halilbaydar)
+
+Eureka is a Java library, which's created by Netflix. It is a representational state transfer-based service, which is being used for load balancing among microservices and provides a communication line to microservices without any connection point. Thanks to keeping the list of all services, any API gateway, i.e. Netflix/Zuul API gateway, can control the traffics between clients and servers without knowing the ports of services, the number of services, etc.
+
+It can be also used
+* For Cassandra deployments to take instances out of traffic for maintenance.
+* For Memcached caching services to identify the list of nodes in the ring.
+* For carrying other additional application-specific metadata about services for various other reasons.
+
+## What I liked about the repository
+Importing this library to a microservice project is just a piece of cake because it is supported by Maven and Gradle project automatization tools. In addition, it is documented perfectly for each of its versions, you may not need any other resource in order to use this library. And its documentation was cut into leading sections, due to that you do not lose yourself in its docs. It has 26 issues which cover all exception and errors you may encounter.
