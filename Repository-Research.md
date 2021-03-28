@@ -68,3 +68,25 @@ DeepFaceLab is an open-source deepfake system created by **iperov** for face swa
 * There is an [article](https://arxiv.org/pdf/2005.05535.pdf) which explains the project deeply. 
 * There are 18 contributors.
 * There are different ways of helping the project.
+
+
+## <img src="https://drive.google.com/uc?export=view&id=1FN74UKgJ9WUIGCX7IrWla_TbVOibr67W"> [Markdown Here](https://github.com/adam-p/markdown-here)
+
+Author: [İrem Zeynep Alagöz](https://github.com/irem-zeynep)
+
+Markdown Here is a Google Chrome, Safari, Firefox, Opera, and Thunderbird extension that allows you to write emails in Markdown language. You can render your email before sending it. Markdown Here provides a variety of features such as: 
+
+* Entirely customizable styling.
+* Supporting Google Group, Evernote, and WordPress besides emails.
+* Adding code blocks and syntax highlighting if you specify the programming language you are using. 
+* Sending TeX Mathematical formula in your email.
+* Creating tables easily. 
+
+If you are wondering what else you can do with Markdown, you can read the [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet) or follow other [wiki pages](https://github.com/adam-p/markdown-here/wiki).
+
+### What I liked about the repository
+
+* Readme page is well organized. Pictures used made the page more descriptive. Besides, the table of contents part provides fast access to the requested information. There are also links for setup and more details.
+* There are informative wiki pages for necessary sections. The [homepage](https://github.com/adam-p/markdown-here/wiki) has questions and links to these wiki pages to guide us. Each page contains detailed explanations and helpful links.
+* There are useful cheatsheets for [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) and [Markdown Here](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet). Each topic is explained with examples and very well summarized. Hence, these cheatsheets speed up the learning process.
+* Repo also includes a [troubleshooting section](https://github.com/adam-p/markdown-here/wiki/Troubleshooting) which might help solve users' common problems.
