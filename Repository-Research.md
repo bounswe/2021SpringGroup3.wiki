@@ -90,3 +90,20 @@ If you are wondering what else you can do with Markdown, you can read the [cheat
 * There are informative wiki pages for necessary sections. The [homepage](https://github.com/adam-p/markdown-here/wiki) has questions and links to these wiki pages to guide us. Each page contains detailed explanations and helpful links.
 * There are useful cheatsheets for [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) and [Markdown Here](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet). Each topic is explained with examples and very well summarized. Hence, these cheatsheets speed up the learning process.
 * Repo also includes a [troubleshooting section](https://github.com/adam-p/markdown-here/wiki/Troubleshooting) which might help solve users' common problems.
+
+## [finmarketpy](https://github.com/cuemacro/finmarketpy)
+
+Author: [Bekir Keldal](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal)
+
+finmarketpy is a Python based library that enables users to analyze market data and also to backtest trading strategies using a simple to use API. It was firstly introduced as pythalesians. Since the merge of pythalesians and finmarketpy in September 2016, it has continued as finmarketpy.
+
+The library allows investors to:
+
+* Use the prebuilt templates for backtesting trading strategies
+* Detect seasonality of the strategies
+* Analyze historical returns
+* Use in built calculator for risk weighting using volatility targeting
+
+## What I liked about the repository
+
+It has a really well-constructed and comprehensive readme section. It includes detailed installation guide for users, sample analyses and models that investors can create via the library and a coding log which contains almost every important step of the project since 2015. There is a planned features section for the future contributors as well. Some useful articles and links are also provided for users in readme.
