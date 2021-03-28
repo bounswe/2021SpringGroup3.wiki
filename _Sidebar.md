@@ -1,4 +1,28 @@
+### Meetings
+
+* [Meeting #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
+
+
 ### Research
 
 * [Repository Research](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)
 * [Git Research](https://github.com/bounswe/2021SpringGroup3/wiki/Git-Research)
+
+
+### Team Members
+
+* [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir)
+* [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z)
+* [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan)
+* [Halil Baydar](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar)
+* [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
+* [Orhun Görkem](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem)
+* [Bekir Keldal](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal)
+* [Kutay Saran](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran)
+* [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya)
+* [Abdurrahman Emre Yılmaz](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
+
+
+### Templates
+
+* [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-Notes-Template)
