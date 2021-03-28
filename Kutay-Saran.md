@@ -2,14 +2,18 @@
 ## About 
 I'm Kutay Saran. I'm a junior computer engineering student at Boun.
 ## Programming Languages
-. C++
-. Python
-. Java 
+* C++
+* Python
+* Java
+
+
+
 ## Interests
-. Web Development
-.
+* Web Development
+
+
 
 ## Contact
 E-Mail: kutay22525@gmail.com
 
-GitHub: kutaysaran
+GitHub: [github](https://github.com/kutaysaran)
