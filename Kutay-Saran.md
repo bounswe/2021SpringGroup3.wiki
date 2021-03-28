@@ -16,4 +16,4 @@ I'm Kutay Saran. I'm a junior computer engineering student at Boun.
 ## Contact
 E-Mail: kutay22525@gmail.com
 
-GitHub: [github](https://github.com/kutaysaran)
+[github](https://github.com/kutaysaran)
