@@ -112,7 +112,7 @@ It has a really well-constructed and comprehensive readme section. It includes d
 
 Author: [Halil Baydar](https://github.com/halilbaydar)
 
-Eureka is a Java library, which's created by Netflix. It is a representational state transfer-based service, which is being used for load balancing among microservices and provides a communication line to microservices without any connection point. Thanks to keeping the list of all services, any API gateway, i.e. Netflix/Zuul API gateway, can control the traffics between clients and servers without knowing the ports of services, the number of services, etc.
+Eureka is a Java library, which's created by Netflix. It is a representational state transfer-based service, which is being used to facilitate api-gateway for load balancing among microservices and provides a communication line to microservices without any connection point. Thanks to keeping the list of all services, any API gateway, i.e. Netflix/Zuul API gateway, can control the traffics between clients and servers without knowing the ports of services, the number of services, etc.
 
 It can be also used
 * For Cassandra deployments to take instances out of traffic for maintenance.
