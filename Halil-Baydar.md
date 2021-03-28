@@ -1,7 +1,7 @@
 
 ## About 
 Hi, I'm Halil Baydar. I'm a Junior Computer Engineering student at Boun
-## Programming Experience in Industry
+## Programming Experience in the Industry
 * Object-Oriented Programming
 * Functional Programming
 
