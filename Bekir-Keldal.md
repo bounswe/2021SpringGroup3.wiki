@@ -1,6 +1,6 @@
 
 ## About 
-Hi, I'm Bekir. I'm a senior Industrial Engineering student at Boğazici University. Due to my interest in data science, I'm also having a minor in Computer Engineering. I love to play guitar, run and play chess(Yes, since The Queen's Gambit :) ).
+Hi, I'm Bekir. I'm a senior Industrial Engineering student at Boğaziçi University. Due to my interest in data science, I'm also having a minor in Computer Engineering. I love to play guitar, run and play chess(Yes, since The Queen's Gambit :) ).
 
 ## Programming Languages
 C++
