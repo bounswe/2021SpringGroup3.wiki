@@ -56,7 +56,7 @@ Flutter is a software development kit created by Google. It allows developers to
 
 ## [Deep Face Lab](https://github.com/iperov/DeepFaceLab)  
 
-**Author:** [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sarikaya)
+**Author:** [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya)
 
 DeepFaceLab is an open-source deepfake system created by **iperov** for face swapping with more than 5.7k forks and 25.5k stars in Github. One can de-age the face, replace the head, manipulate lips in a video by using DeepFaceLab. It requires no comprehensive understanding of deep learning framework.
 
