@@ -5,7 +5,7 @@ I'm Kutay Saran. I'm a junior computer engineering student at Boun.
 * C++
 * Python
 * Java
-* JavaScript
+* Javascript
 
 
 
