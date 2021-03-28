@@ -1,20 +1,21 @@
 <img src="https://drive.google.com/uc?export=view&id=1FjLIp3OSmZ1fWvx23bv-FssvvKoNEbwM" height=400>  
 
+## About  
 
 Hi, I am Orhun. I am studying Computer Engineering in Boğaziçi University as a junior. I am the communicator of the team.  
 
-## Areas of Interest
+## Interests
 * Complex Systems  
 * Algorithms  
 * Machine Learning  
 * Blockchain and Cryptocurrencies  
 
-## Preferred Languages and Tools  
+## Programming Languages  
 ```Languages:``` Python, C++, Java  
 ```Tools:``` Numpy, Pandas, Matplotlib, Jupyter  
 
 
-## Contact Info
+## Contact
 * E-mail: gorkem.orhun98@gmail.com
 * [LinkedIn](https://www.linkedin.com/in/orhun-gorkem/)
 * [Github](https://github.com/orhungorkem)
