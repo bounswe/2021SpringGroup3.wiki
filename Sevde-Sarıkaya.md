@@ -16,6 +16,6 @@
 * Cats
 ## Contact
 
-E-Mail: sevdesarikaya13@gmail.com
-[LinkedIn](https://www.linkedin.com/in/sevde-sar)
-[GitHub](https://github.com/schroscatt)
+# E-Mail: sevdesarikaya13@gmail.com
+# [LinkedIn](https://www.linkedin.com/in/sevde-sar)
+# [GitHub](https://github.com/schroscatt)
