@@ -15,3 +15,10 @@ Hi, I'm Halil Baydar. I'm a Junior Computer Engineering student at Boun
 E-Mail: halillbaydar@gmail.com 
 
 GitHub: https://github.com/halilbaydar
+
+## Effort Track
+### Week 1
+**Date:** 28.03.2021
+* Creating my [personal wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar)
+* Creating our [communication plan table](https://github.com/bounswe/2021SpringGroup3/wiki/Communication-Plan)
+* Repository research and documenting [it](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)
