@@ -169,15 +169,16 @@ Date: 29.03.2021
 Date: 29.03.2021
 
 We arranged the meeting on March 25th and splitted the tasks.
+The meeting took around 1 hours.
 
 My tasks:
-* Creating a doodle to decide the meeting time.
-* Creating/Designing  a [Wiki Home Page](https://github.com/bounswe/2021SpringGroup3/wiki)
-* Searching for an interesting Github repository, explaining why I liked it. [Repo Research](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)
-* Costumizing my personal wiki page.
-* Issueing the Git Research task
+* Creating a doodle to decide the meeting time. (15 mins)
+* Creating/Designing  a [Wiki Home Page](https://github.com/bounswe/2021SpringGroup3/wiki) (25 mins)
+* Searching for an interesting Github repository, explaining why I liked it. [Repo Research](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research) (45 mins)
+* Costumizing my personal wiki page. (25 mins)
+* Issueing the Git Research task (15 mins)
 
-My effort duration is around 5 hours.
+My effort duration is around 3-4 hours.
 
 
 
