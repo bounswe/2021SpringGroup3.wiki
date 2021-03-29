@@ -128,4 +128,21 @@ References to my work:
 * https://github.com/adam-p/markdown-here   
 
 
+# [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir)
 
+Date: 29.03.2021
+
+My tasks for this week were:
+
+* Research on git management system and documenting basic commands at [Git Research](https://github.com/bounswe/2021SpringGroup3/wiki/Git-Research)
+* Exploring GitHub repositories and documenting one of them at [Repository Research](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)
+* Creating my [personal wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir)
+* [Issuing](https://github.com/bounswe/2021SpringGroup3/issues/10) the task of creating communication table and assigning to my teammate [Halil](https://github.com/halilbaydar)
+
+Duration of my effort was approximately 5 hours.
+Type of my work are mainly research, organization and documentation.
+
+References to my work:  
+* https://www.tutorialspoint.com/git/index.htm  
+* https://git-scm.com/docs/gittutorial  
+* https://www.youtube.com/watch?v=1ffBJ4sVUb4
