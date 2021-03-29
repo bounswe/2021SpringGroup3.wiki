@@ -86,3 +86,18 @@ Tasks:
 * Opening an [issue](https://github.com/bounswe/2021SpringGroup3/issues/12) about wiki home page and readme
 
 It took me about 4 hours to complete these tasks. The types of my tasks are documentation, research and design.
+
+# [Kutay Saran](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran)
+
+Date: 29.03.2021
+
+Duration : 2-3 hours
+This week, we conducted our first meeting on March 25th and decided on our tasks for this week.
+My tasks were 
+* Customizing my [personal information wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran) 
+* Repository research and documenting [Github repository](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)
+* Designing a [meeting note template] with Bekir Keldal .(https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-Notes-Template)
+
+
+
+
