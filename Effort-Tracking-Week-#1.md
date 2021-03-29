@@ -18,3 +18,16 @@ References to my research:
 * https://www.tutorialspoint.com/git/index.htm  
 * https://git-scm.com/docs/gittutorial  
 * https://www.youtube.com/watch?v=1ffBJ4sVUb4
+
+**Name:** [Halil Baydar](https://github.com/halilbaydar)  
+
+**Date:** 28.03.2021
+
+The duration of my effort was a few hours.
+
+My tasks:
+
+* Creating my [personal wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar)
+* Creating our [communication plan table](https://github.com/bounswe/2021SpringGroup3/wiki/Communication-Plan)
+* Repository research and documenting [it](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)
+* Opening a poll [issue](https://github.com/bounswe/2021SpringGroup3/issues/3) about deciding the date of team meeting
