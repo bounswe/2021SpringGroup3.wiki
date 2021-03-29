@@ -124,7 +124,7 @@ Importing this library to a microservice project is just a piece of cake because
 
 ## [Lichess](https://github.com/ornicar/lila)
 
-Author: [Emre Yılamz](https://github.com/emreboun)
+Author: [Emre Yılmaz](https://github.com/emreboun)
 
 [lichess.org](https://lichess.org/) is a open-source chess platform which has millions of users. They mean it when they say platform is open-source. Their git-hub repository is well-structured and easily accesiable by anybody. Even who plays chess and has a little bit of programming experience, can get a use of their platform by using their apis. And even their databases are open to everyone, too. 
 
