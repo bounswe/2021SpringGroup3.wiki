@@ -136,6 +136,7 @@ Author: [Emre Yılmaz](https://github.com/emreboun)
 ## [LGTM](https://github.com/marketplace/lgtm)
 
 Author: [Kutay Saran](https://github.com/kutaysaran)
+
 LGTM is a code analysis platform for identifying vulnerabilities and preventing them from reaching production.It automatically runs 1600+ standard analyses contributed by researchers from the Semmle Security Research Team and a customer community, including Microsoft, Google, Uber and Mozilla.LGTM's automatic code review for pull requests only notifies you of new (and fixed!) alerts. This way, we can detect critical problems early and fix them before they’re merged!
 
 ## What I liked about the repository
