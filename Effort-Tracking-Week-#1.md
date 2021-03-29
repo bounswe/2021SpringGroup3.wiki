@@ -162,3 +162,22 @@ Date: 29.03.2021
 | Creating [Issue](https://github.com/bounswe/2021SpringGroup3/issues/13) for Custimizing Issue Labels Task | 1 minute | Organization |
 | Editing Some of [Wiki Home Page](https://github.com/bounswe/2021SpringGroup3/wiki#welcome-to-the-2021-spring-group-3-wiki-) and Some of Wiki Sidebar. | 20 minutes | Documentation |
 | Reading Research Metarials Added by Group Members | 20 minutes | Revision | 
+
+
+# [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya)
+
+Date: 29.03.2021
+
+We arranged the meeting on March 25th and splitted the tasks.
+
+My tasks:
+* Creating a doodle to decide the meeting time.
+* Creating/Designing  a [Wiki Home Page](https://github.com/bounswe/2021SpringGroup3/wiki)
+* Searching for an interesting Github repository, explaining why I liked it. [Repo Research](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)
+* Costumizing my personal wiki page.
+* Issueing the Git Research task
+
+My effort duration is around 5 hours.
+
+
+
