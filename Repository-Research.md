@@ -132,3 +132,16 @@ Author: [Emre Yılmaz](https://github.com/emreboun)
 ## What I liked about the repository
 * I made a chess-related website, so main reason i love this repository is that it gives everything you need to learn if you are up to work anything related chess.
 * It is open-source in any sense. Even their databases are open-source and anybody can access data of millions of chess games and puzzles.
+
+## [LGTM](https://github.com/marketplace/lgtm)
+
+Author: [Kutay Saran](https://github.com/kutaysaran)
+LGTM is a code analysis platform for identifying vulnerabilities and preventing them from reaching production.It automatically runs 1600+ standard analyses contributed by researchers from the Semmle Security Research Team and a customer community, including Microsoft, Google, Uber and Mozilla.LGTM's automatic code review for pull requests only notifies you of new (and fixed!) alerts. This way, we can detect critical problems early and fix them before they’re merged!
+
+## What I liked about the repository
+* LGTM analyzes every commit of our project, so we can see how our alerts have changed over time.
+* We can view the alerts for the latest commit of our project, smartly prioritized based the project history and alert severity.
+* We can focus on the results that are most important for us thanks to the extensive filters.
+
+
+
