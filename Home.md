@@ -1,7 +1,11 @@
-# Boun Swe 2021 Group 3
-This is the project repository of Group 3 from Software Engineering Course.
+## Welcome to the 2021 Spring Group 3 Wiki! 🔥
 
-### Team Members
+We are a group of junior Computer Engineering students taking CMPE 352 (Fundamentals of Software Engineering) course at Boğaziçi University.
+
+
+
+
+## :raising_hand: Team Members :man:
 * [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir)
 * [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z)
 * [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan)
@@ -13,8 +17,22 @@ This is the project repository of Group 3 from Software Engineering Course.
 * [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya)
 * [Abdurrahman Emre Yılmaz](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
 
-### Effort Tracking
+## :chart: Effort Tracking :chart:
   
 You can track our personal effort statements weekly from here.  
 
-* [Week 1](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%231)  
+* [Week 1](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%231) 
+
+## :phone: Communication Plan :phone:
+How we communicate with each other : [Communication Plan](https://github.com/bounswe/2021SpringGroup3/wiki/Communication-Plan)
+
+## :notebook: Meeting Notes :notebook:
+* [Meeting Notes #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
+
+## :heart_eyes: Favorite Github Repositories! :heart_eyes:
+Our team has done a research for you to explore more [Github Repositories](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)!
+
+## :rainbow: Git as a Version Management System :rainbow:
+Many people know what is Git but don't know how to use it. Therefore, we prepared a [Git Basics](https://github.com/bounswe/2021SpringGroup3/wiki/Git-Research) tutorial for you!
+
+ 
