@@ -1,4 +1,4 @@
-**Name:** [Orhun Görkem](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem)  
+# [Orhun Görkem](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem)  
 
 **Date:** 27.03.2021  
 
@@ -19,7 +19,7 @@ References to my research:
 * https://git-scm.com/docs/gittutorial  
 * https://www.youtube.com/watch?v=1ffBJ4sVUb4
 
-**Name:** [Halil Baydar](https://github.com/halilbaydar)  
+# [Halil Baydar](https://github.com/halilbaydar)  
 
 **Date:** 28.03.2021
 
@@ -33,3 +33,22 @@ My tasks:
 * Creating our [communication plan table](https://github.com/bounswe/2021SpringGroup3/wiki/Communication-Plan)
 * Repository research and documenting [it](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)
 * Opening a poll [issue](https://github.com/bounswe/2021SpringGroup3/issues/3) about deciding the date of team meeting
+
+# [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
+
+**Date:** 29.03.2021
+
+This week, we conducted our first meeting on 25.03.2021 and distributed tasks among the team members.
+My Tasks:
+* Designing a template for personal wiki pages and creating an empty wiki page for each member.
+* Exploring popular GitHub repositories and documenting one of them.
+* [Issuing](https://github.com/bounswe/2021SpringGroup3/issues/9) the task of providing information in the personal wiki pages to all team members.
+* Customizing my [personal wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
+
+The types of my work are research, learning and designing.
+
+Duration: 3 Hours.
+
+References to my work:
+* https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf
+* https://github.com/NVIDIA/vid2vid
