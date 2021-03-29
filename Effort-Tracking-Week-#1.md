@@ -105,28 +105,28 @@ My tasks were
 # [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z)
 
 Date: 29.03.2021
-
 This week, we conducted our meeting on March 25th, Thursday and decided on our tasks for this week.  
-My tasks were:  
-* Learning the basics of Git and Github. Researching previous years' GitHub Repositories.
-* Deciding and customizing issue [labels](https://github.com/bounswe/2021SpringGroup3/labels) with my teammate [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan). Decided which labels will be required in the current phase of the project and grouped them in terms of status, priority, type. Tried to choose colors that make sense for each label.
-* Customizing [personal wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alagöz)
-* Discovering some popular well organized GitHub repositories and documenting the one that I like most on the page [Repository Research](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research).
-* Creating weekly meetings for the agreed time and inviting all team members.
-* [Issuing](https://github.com/bounswe/2021SpringGroup3/issues/8) the task of exploring popular GitHub Repositories to all team members. 
-* [Issuing](https://github.com/bounswe/2021SpringGroup3/issues/11) the task of creating recurring Google Meet sessions for myself.
-* Documenting personal effort.  
+My tasks were:
+* Attending group meeting and distributing tasks. (**Type**: Meeting, **Duration**: 1 hour)    
+* Learning the basics of Git and Github. Researching previous years' GitHub Repositories. (**Type**: Research, **Duration**: 2 hours)
+* Deciding and customizing issue [labels](https://github.com/bounswe/2021SpringGroup3/labels) with my teammate [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan). Decided which labels will be required in the current phase of the project and grouped them in terms of status, priority, type. Tried to choose colors that make sense for each label. (**Type**: Organization, **Duration**: 1 hour 30 mins)
+* Customizing [personal wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alagöz) (**Type**: Documentation, **Duration**: 15 min)
+* Discovering some popular well organized GitHub repositories and documenting the one that I like most on the page [Repository Research](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research). (**Type**: Research, Documentation,  **Duration**: 1 hour 30 mins)
+* Creating weekly meetings for the agreed time and inviting all team members. (**Type**: Organization,  **Duration**: 15 min)
+* [Issuing](https://github.com/bounswe/2021SpringGroup3/issues/8) the task of exploring popular GitHub Repositories to all team members and [Issuing](https://github.com/bounswe/2021SpringGroup3/issues/11) the task of creating recurring Google Meet sessions for myself. (**Type**: Issuing, **Duration**: 15 min)
+* Documenting personal effort. (**Type**: Documentation, **Duration**: 30 min) 
 
-The duration of my effort was 6 hours.
+The duration of my effort was approx. 7 hours.
 
-I can categorize my work into the types of organization, documentation, research, and issuing.
+I can categorize my work into the types of meeting, organization, documentation, research, and issuing.
 
 References to my work:  
 * https://www.youtube.com/watch?v=1ffBJ4sVUb4
 * https://github.com/bounswe
 * https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63
+* https://dalezak.medium.com/github-pro-tips-for-your-development-team-9fe0f0a48afb  
 * https://coolors.co/
-* https://github.com/adam-p/markdown-here   
+* https://github.com/adam-p/markdown-here 
 
 
 # [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir)
