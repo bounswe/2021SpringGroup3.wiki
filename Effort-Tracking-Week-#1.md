@@ -73,3 +73,16 @@ I can categorize my work into the types of organization and research.
 References to my work:
 * https://github.com/flutter/flutter
 * https://www.youtube.com/watch?v=1ffBJ4sVUb4
+
+# [Bekir Keldal](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal)
+
+Date: 29.03.2021
+
+Tasks:
+* Designing a [meeting note template](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-Notes-Template)
+* Taking [notes of this week’s meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231) and documenting it on the repository
+* Creating a [personal information wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal) 
+* Exploring a [GitHub repository](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)
+* Opening an [issue](https://github.com/bounswe/2021SpringGroup3/issues/12) about wiki home page and readme
+
+It took me about 4 hours to complete these tasks. The types of my tasks are documentation, research and design.
