@@ -25,6 +25,8 @@ References to my research:
 
 The duration of my effort was a few hours.
 
+The types of my work are research, learning, planning.
+
 My tasks:
 
 * Creating my [personal wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar)
