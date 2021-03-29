@@ -1,7 +1,5 @@
 :house_with_garden: [Home](https://github.com/bounswe/2021SpringGroup3/wiki)
   
-:phone: [Communication Plan](https://github.com/bounswe/2021SpringGroup3/wiki/Communication-Plan)
-
 ### Meetings
 * [Meeting #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
 
