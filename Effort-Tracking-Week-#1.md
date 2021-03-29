@@ -9,8 +9,9 @@ My tasks were:
 * Seeking some popular and well-designed repositories in Github and documenting one of them with my inferences. [Repository Research](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)  
 * Costumizing my [personal wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem).  
 * [Issueing](https://github.com/bounswe/2021SpringGroup3/issues/5) the task of initializing the Slack Workspace to my teammate [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan).  
+* Creating [this](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%231) page. :)
 
-Duration for my effort was 4-5 hours.  
+Duration for my effort was 5-6 hours.  
 
 I can categorize my work into the types of organization, communication and research.  
 
