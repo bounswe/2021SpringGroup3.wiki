@@ -121,3 +121,14 @@ It can be also used
 
 ## What I liked about the repository
 Importing this library to a microservice project is just a piece of cake because it is supported by Maven and Gradle project automatization tools. In addition, it is documented perfectly for each of its versions, you may not need any other resource in order to use this library. And its documentation was cut into leading sections, due to that you do not lose yourself in its docs. It has 26 issues which cover all exception and errors you may encounter.
+
+## [Lichess](https://github.com/ornicar/lila)
+
+Author: [Emre Yılamz](https://github.com/emreboun)
+
+[lichess.org](https://lichess.org/) is a open-source chess platform which has millions of users. They mean it when they say platform is open-source. Their git-hub repository is well-structured and easily accesiable by anybody. Even who plays chess and has a little bit of programming experience, can get a use of their platform by using their apis. And even their databases are open to everyone, too. 
+
+
+## What I liked about the repository
+* I made a chess-related website, so main reason i love this repository is that it gives everything you need to learn if you are up to work anything related chess.
+* It is open-source in any sense. Even their databases are open-source and anybody can access data of millions of chess games and puzzles.
