@@ -101,5 +101,31 @@ My tasks were
 * Designing a [meeting note template](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-Notes-Template)
 
 
+# [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z)
+
+Date: 29.03.2021
+
+This week, we conducted our meeting on March 25th, Thursday and decided on our tasks for this week.  
+My tasks were:  
+* Learning the basics of Git and Github. Researching previous years' GitHub Repositories.
+* Deciding and customizing issue [labels](https://github.com/bounswe/2021SpringGroup3/labels) with my teammate [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan). Decided which labels will be required in the current phase of the project and grouped them in terms of status, priority, type. Tried to choose colors that make sense for each label.
+* Customizing [personal wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alagöz)
+* Discovering some popular well organized GitHub repositories and documenting the one that I like most on the page [Repository Research](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research).
+* Creating weekly meetings for the agreed time and inviting all team members.
+* [Issuing](https://github.com/bounswe/2021SpringGroup3/issues/8) the task of exploring popular GitHub Repositories to all team members. 
+* [Issuing](https://github.com/bounswe/2021SpringGroup3/issues/11) the task of creating recurring Google Meet sessions for myself.
+* Documenting personal effort.  
+
+The duration of my effort was 6 hours.
+
+I can categorize my work into the types of organization, documentation, research, and issuing.
+
+References to my work:  
+* https://www.youtube.com/watch?v=1ffBJ4sVUb4
+* https://github.com/bounswe
+* https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63
+* https://coolors.co/
+* https://github.com/adam-p/markdown-here   
+
 
 
