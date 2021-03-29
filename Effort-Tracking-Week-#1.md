@@ -146,3 +146,5 @@ References to my work:
 * https://www.tutorialspoint.com/git/index.htm  
 * https://git-scm.com/docs/gittutorial  
 * https://www.youtube.com/watch?v=1ffBJ4sVUb4
+* https://github.com/bounswe
+* https://github.com/Netflix/vmaf
