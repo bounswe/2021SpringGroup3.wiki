@@ -12,7 +12,6 @@ Hi! I'm a junior computer engineering student at Boğaziçi University and also 
 
 ## Interests
 
-* AI
 * Machine Learning
 * Web Development
 
