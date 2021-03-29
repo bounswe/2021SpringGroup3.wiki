@@ -1,1 +1,0 @@
-Footer by Group 3.
