@@ -48,3 +48,4 @@ Date | Starting Time | Duration |Platform | Note Taker
 | 7 | Prepare the communication plan | Halil Baydar | 28.03.2021, 23.59
 | 8 | Create recurring Google Meet session | İrem Zeynep Alagöz | 28.03.2021, 23.59
 | 9 | Create Wiki home page & edit README | Sevde Sarıkaya, Emre Yılmaz | 28.03.2021, 23.59
+| 10 | Design the first issue labels | İrem Zeynep Alagöz, Ufuk Arslan | 28.03.2021, 23.59
