@@ -22,3 +22,4 @@ GitHub: https://github.com/halilbaydar
 * Creating my [personal wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar)
 * Creating our [communication plan table](https://github.com/bounswe/2021SpringGroup3/wiki/Communication-Plan)
 * Repository research and documenting [it](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)
+* Opening a poll [issue] about deciding the date of team meeting(https://github.com/bounswe/2021SpringGroup3/issues/3)
