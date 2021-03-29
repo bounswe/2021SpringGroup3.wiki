@@ -98,7 +98,7 @@ This week, we conducted our first meeting on March 25th and decided on our tasks
 My tasks were 
 * Customizing my [personal information wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran) 
 * Repository research and documenting [Github repository](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)
-* Designing a [meeting note template] (https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-Notes-Template)
+
 
 
 
