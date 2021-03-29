@@ -1,4 +1,4 @@
-<img src="https://drive.google.com/uc?export=view&id=1FjLIp3OSmZ1fWvx23bv-FssvvKoNEbwM" height=400>  
+<img src="https://drive.google.com/uc?export=view&id=1FjLIp3OSmZ1fWvx23bv-FssvvKoNEbwM" height=300>  
 
 ## About  
 
