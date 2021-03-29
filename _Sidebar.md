@@ -1,6 +1,7 @@
 ### Meetings
 * [Meeting #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
 
+### [Communication Plan](https://github.com/bounswe/2021SpringGroup3/wiki/Communication-Plan)
 ### Research
 * [Repository Research](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)
 * [Git Research](https://github.com/bounswe/2021SpringGroup3/wiki/Git-Research)
