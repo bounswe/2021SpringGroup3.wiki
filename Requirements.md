@@ -66,7 +66,7 @@
     * **1.4.2.4.1.** Sample Text
 
 * **1.4.3 Admin Users**
-  * **1.4.3.1.** * Sample Text
+  * **1.4.3.1.** Sample Text
 </details>
 <br>
 
