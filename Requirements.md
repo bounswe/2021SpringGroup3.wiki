@@ -28,5 +28,7 @@
 </details>
 <br>
 
+</ul>
+
 
 * ### 2. System Requirements
