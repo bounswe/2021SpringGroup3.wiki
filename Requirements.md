@@ -21,6 +21,7 @@
 
 <details>
 <summary><strong>1.2. Community </strong></summary>
+
 * **1.2.1 Search & Follow **
   * **1.2.1.1.** Sample Text
 
@@ -32,6 +33,7 @@
 
 <details>
 <summary><strong>1.3. User Interaction </strong></summary>
+
 * **1.3.1 Search**
   * **1.3.1.1.** Sample Text
 
@@ -45,6 +47,7 @@
 
 <details>
 <summary><strong>1.4. User Roles</strong></summary>
+
 * **1.4.1 Guest Users**
   * **1.4.1.1.** Sample Text
 
