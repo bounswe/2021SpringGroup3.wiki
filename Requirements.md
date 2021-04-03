@@ -7,6 +7,7 @@
 <ul>
 <details>
 <summary><strong>1.1. Basics </strong></summary>
+
 * **1.1.1 Sign Up**
   * **1.1.1.1.** Sample Text
 
