@@ -69,8 +69,5 @@
   * **1.4.3.1.** Sample Text
 </details>
 <br>
-
 </ul>
-
-
 * ### 2. System Requirements
