@@ -28,3 +28,4 @@
 ### Templates
 * [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-Notes-Template)
 * [Personal Wiki Page Template](https://github.com/bounswe/2021SpringGroup3/wiki/Personal-Wiki-Page-Template)
+* [Effort Tracking Template](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Template)
