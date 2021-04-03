@@ -16,13 +16,14 @@
 
 * **1.1.3.** Profile**
   * **1.1.3.1** * Sample Text
+
 </details>
 <br>
 
 <details>
 <summary><strong>1.2. Community </strong></summary>
 
-* **1.2.1 Search & Follow **
+* **1.2.1 Search & Follow**
   * **1.2.1.1.** Sample Text
 
 * **1.2.2 Interaction**
