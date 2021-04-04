@@ -115,17 +115,17 @@
     * **1.4.2.2.1** All features that are included in the 1.2.3 section are also for the community members.
 
   * **1.4.2.3. Community Moderators**
-    * **1.4.2.3.1.** Community moderators shall be able to have all privileges of basic community members.
-    * **1.4.2.3.2.** Community Moderators shall be able to review reports.
-    * **1.4.2.3.3.** Community moderators shall be able to remove posts, comments, users from the her-him community. 
-    * **1.4.2.3.4.** Community moderators shall be able to organize events.  
+    * **1.4.2.3.2.** All features that are included in the 1.2.3 section are also for the community moderators.
+    * **1.4.2.3.2.** Community moderators shall be able to have all privileges of basic community members.
+    * **1.4.2.3.3.** Community Moderators shall be able to review reports.
+    * **1.4.2.3.4.** Community moderators shall be able to remove posts, comments, users from their communities. 
     * **1.4.2.3.5.** Community moderators shall be able to open discussions.  
 
   * **1.4.2.4. Community Creators**
     * **1.4.2.4.1.** Community creators shall be able to have all privileges of community moderator.
-    * **1.4.2.4.2.** Community creators shall be able to assign a new moderator or remove existing moderators from the him-her community.
+    * **1.4.2.4.2.** Community creators shall be able to assign a new moderator or remove existing moderators from their communities.
     * **1.4.2.4.3.** Community creators shall be able to change community between public & private.
-    * **1.4.2.4.4.** Community creators shall be able to close him-her community. 
+    * **1.4.2.4.4.** Community creators shall be able to close their communities. 
 
 * **1.4.3 Admin Users**
   * **1.4.3.1.** Admin shall be able to have all privilidges of community creators.
