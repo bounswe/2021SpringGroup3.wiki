@@ -167,6 +167,13 @@
 </details>
 <br>
 
+<details>
+<summary><strong>2.5. Home Page </strong></summary> 
+* **2.5.1** The system shall show a search bar, tabs and trending posts in the home page.
+
+</details>
+<br>
+
 </ul>
 
 ## Non-Functional Requirements
