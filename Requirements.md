@@ -68,23 +68,41 @@
 <summary><strong>1.4. User Roles</strong></summary>
 
 * **1.4.1. Guest Users**
-  * **1.4.1.1.** Sample Text
+  * **1.4.1.1.** Guest users shall be able to view public user-profiles and community content read-only. 
+  * **1.4.1.2.** Guest user shall be able to use searching functionality.
 
 * **1.4.2. Registered Users**
   * **1.4.2.1. Common Users** 
-    * **1.4.2.1.1** Sample Text
+    * **1.4.2.1.1** Common users shall be able to have all privileges of guest users.
+    * **1.4.2.1.1** Common users shall be able to follow public communities directly.
+    * **1.4.2.1.1** Common users shall be able to send a request to join private communities.
 
   * **1.4.2.2. Community Members**
-    * **1.4.2.2.1** Sample Text
+    * **1.4.2.2.1** Community members shall be able to post content with or without tag(s) in the community.
+    * **1.4.2.2.2** Community members shall be able to post content with or without tag(s) in the community.
+    * **1.4.2.2.3** Community members shall be able to comment on posts.
+    * **1.4.2.2.4** Community members shall be able to replay comments
+    * **1.4.2.2.5** Community members shall be able to like posts and also comments.
+    * **1.4.2.2.6** Community members shall be able to search posts according to their content, tag, title.
+    * **1.4.2.2.7** Community members shall be able to turn on notifications for the community.
+    * **1.4.2.2.8** Community members shall be able to turn on notifications for a specific one or more posts in the community   
 
   * **1.4.2.3. Community Moderators**
-    * **1.4.2.3.1.** Sample Text
+    * **1.4.2.3.1.** Community moderators shall be able to have all privileges of basic community members.
+    * **1.4.2.3.2.** Community Moderators shall be able to review reports.
+    * **1.4.2.3.3.** Community moderators shall be able to remove posts, comments, users from the her-him community. 
+    * **1.4.2.3.4.** Community moderators shall be able to organize events.  
+    * **1.4.2.3.5.** Community moderators shall be able to open discussions.  
 
   * **1.4.2.4. Community Creators**
-    * **1.4.2.4.1.** Sample Text
+    * **1.4.2.4.1.** Community creators shall be able to have all privileges of community moderator.
+    * **1.4.2.4.2.** Community creators shall be able to assign a new moderator or remove existing moderators from the him-her community.
+    * **1.4.2.4.3.** Community creators shall be able to change community between public & private.
+    * **1.4.2.4.4.** Community creators shall be able to close him-her community. 
 
 * **1.4.3 Admin Users**
-  * **1.4.3.1.** Sample Text
+  * **1.4.3.1.** Admin shall be able to have all privilidges of community creators.
+  * **1.4.3.2.** Admin shall be able to delete communities and also delete/block users
 </details>
 </ul>
 
