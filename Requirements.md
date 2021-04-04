@@ -108,6 +108,64 @@
 
 * ### 2. System Requirements
 <ul>
+<details>
+<summary><strong>2.1. Recommendation </strong></summary>
+
+
+* **2.1.1.** The system shall recommend communities and posts to users based on the communities they follow and the posts they like.
+* **2.1.2.** The system shall provide trending posts and communities to users.
+* **2.1.3.** The system shall recommend the posts of followed users.
+* **2.1.4.** The system shall recommend the communities of followed users.
+
+</details>
+<br>
+
+<details>
+<summary><strong>2.2. Notification </strong></summary>  
+
+* **2.2.1.** The system shall notify users when they get private messages.
+* **2.2.2.** The system shall notify users when their posts get a like/dislike.
+* **2.2.3.** The system shall notify users when someone comments on their posts.
+* **2.2.4.** The system shall notify community admins when a user requests to enter their private communities.
+
+</details>
+<br>
+
+<details>
+<summary><strong>2.3. Community </strong></summary> 
+
+* **2.3.1.** The system shall disable users if they try to perform unauthorized actions.
+* **2.3.2.** The system shall allow community members to organize an event.
+* **2.3.3.** The system shall warn community admins if a post gets a predefined amount of reports.
+* **2.3.4.** The system shall allow community admins to pin a post.
+* **2.3.5.** The system shall highlight the posts in a community based on their popularity.
+
+</details>
+<br>
+
+<details>
+<summary><strong>2.4. Searching/Filtering </strong></summary> 
+
+* **2.4.1.** The system shall have a semantic search mechanism.
+* **2.4.2.** The system shall allow users to filter other users by:
+  * **2.4.2.1.** Number of followers
+  * **2.4.2.2.** Their locations
+  * **2.4.2.3.** Followed communities
+* **2.4.3.** The system shall allow users to filter communities by:
+  * **2.4.3.1.** Number of followers
+  * **2.4.3.2.** Number of posts
+  * **2.4.3.3.** Popularity
+  * **2.4.3.4.** Tags
+* **2.4.4.** The system shall allow users to filter posts by:
+  * **2.4.4.1.** Number of likes
+  * **2.4.4.2.** Number of comments
+  * **2.4.4.3.** Date
+* **2.4.5.** The system shall allow users to filter comments by:
+  * **2.4.5.1.** Number of likes
+  * **2.4.5.2.** Date
+
+</details>
+<br>
 
 </ul>
 
