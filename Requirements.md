@@ -75,14 +75,26 @@
 <details>
 <summary><strong>1.3. User Interaction </strong></summary>
 
-* **1.3.1. Search**
-  * **1.3.1.1.** Sample Text
+* **1.3.1. Search & Filter**
+  * **1.3.1.1.** Users shall be able to search for other users' profiles as **2.4.1** implies.
+  * **1.3.1.2.** Users shall be able to filter their search results on users' profiles as **2.4.2** implies. 
+  * **1.3.1.3.** Users shall be able to sort their search results (Needed to ask).
+  * **1.3.1.4.** Users shall be able to choose to view other users' profiles which are listed as search results.
 
-* **1.3.2. Follow**
-  * **1.3.2.1.** Sample Text
+* **1.3.2. Profile View & Follow**
+  * **1.3.2.1.** Users shall be able to view other users' private profiles which they follow and other users' public profiles.  
+  * **1.3.2.2.** Users shall be able to choose to follow other users' public profiles.
+    * **1.3.2.2.1** Users who have public profiles should get notifications when they are followed by other users.
+  * **1.3.2.3.** Users shall be able to send request to other users who has private profiles, to follow their profiles.
+    * **1.3.2.3.1** Users who have private profiles should get notifications when they are requested to follow by other users.
+  * **1.3.2.4.** Users shall be able to unfollow users which they follow.
+  * **1.3.2.5.** Users shall be able to block other users to restrict them from seeing their profiles and following their profiles.
 
 * **1.3.3.Private Messaging**
-  * **1.3.3.1** Sample Text
+  * **1.3.3.1** Users shall be able to message other users.
+    * **1.3.3.1.1** Users should get notifications when they got message from other users as **2.2.1** implies. 
+  * **1.3.3.2** Users shall be able block other users to restrict them from sending message to them.
+
 </details>
 <br>
 
