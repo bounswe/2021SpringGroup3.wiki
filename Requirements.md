@@ -86,8 +86,8 @@
   * **1.3.2.2.** Users shall be able to choose to follow other users' public profiles.
     * **1.3.2.2.1** Users who have public profiles should get notifications when they are followed by other users.
   * **1.3.2.3.** Users shall be able to send request to other users who has private profiles, to follow their profiles.
-    * **1.3.2.3.1** Users who have private profiles should get notifications when they are requested to follow by other users.
-  * **1.3.2.4.** Users shall be able to unfollow users which they follow.
+    * **1.3.2.3.1** Users who have private profiles should get notifications when they are requested to get followed by other users.
+  * **1.3.2.4.** Users shall be able to unfollow users which they follow already.
   * **1.3.2.5.** Users shall be able to block other users to restrict them from seeing their profiles and following their profiles.
 
 * **1.3.3.Private Messaging**
