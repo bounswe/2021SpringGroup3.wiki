@@ -144,7 +144,7 @@
 <br>
 
 <details>
-<summary><strong>2.4. Searching/Filtering </strong></summary> 
+<summary><strong>2.4. Searching / Filtering </strong></summary> 
 
 * **2.4.1.** The system shall have a semantic search mechanism.
 * **2.4.2.** The system shall allow users to filter other users by:
