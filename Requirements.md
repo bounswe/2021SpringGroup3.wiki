@@ -112,13 +112,7 @@
     * **1.4.2.1.1** Common users shall be able to send a request to join private communities.
 
   * **1.4.2.2. Community Members**
-    * **1.4.2.2.1** Community members shall be able to post content with or without tag(s) in the community.
-    * **1.4.2.2.2** Community members shall be able to comment on posts.
-    * **1.4.2.2.3** Community members shall be able to replay comments
-    * **1.4.2.2.4** Community members shall be able to like posts and also comments.
-    * **1.4.2.2.5** Community members shall be able to search posts according to their content, tag, title.
-    * **1.4.2.2.6** Community members shall be able to turn on notifications for the community.
-    * **1.4.2.2.7** Community members shall be able to turn on notifications for a specific one or more posts in the community   
+    * **1.4.2.2.1** All features that are included in the 1.2.3 section are also for the community members.
 
   * **1.4.2.3. Community Moderators**
     * **1.4.2.3.1.** Community moderators shall be able to have all privileges of basic community members.
