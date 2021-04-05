@@ -32,6 +32,7 @@ How we communicate with each other : [Communication Plan](https://github.com/bou
 
 ## :notebook: Meeting Notes :notebook:
 * [Meeting Notes #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
+* [Meeting Notes #2](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%232)
 
 ## :heart_eyes: Favorite Github Repositories! :heart_eyes:
 Our team has done a research for you to explore more [Github Repositories](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)!
