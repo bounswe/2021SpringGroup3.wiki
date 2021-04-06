@@ -2,7 +2,7 @@
 ## About 
 I'm Kutay Saran. I'm a junior computer engineering student at Boun.
 ## Programming Languages
-* C++
+* C/C++
 * Python
 * Java
 * Javascript
