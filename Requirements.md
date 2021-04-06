@@ -23,7 +23,7 @@
 
 * **1.1.3. Account Management** 
   * **1.1.3.1.** Registered users shall be able to reset their passwords.
-  * **1.1.3.2.** Registered users' accounts shall be deleted if they behave abusively.
+  * **1.1.3.2.** Registered users' accounts shall be deleted if they behave offensively.
   * **1.1.3.3.** Registered users should be able to delete their accounts.
 
 * **1.1.4. Profile**
