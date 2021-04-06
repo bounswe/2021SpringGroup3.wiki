@@ -128,7 +128,7 @@
     * **1.4.2.4.4.** Community creators shall be able to close their communities. 
 
 * **1.4.3 Admin Users**
-  * **1.4.3.1.** Admin shall be able to have all privilidges of community creators.
+  * **1.4.3.1.** Admin shall be able to have all privileges of community creators.
   * **1.4.3.2.** Admin shall be able to delete communities and also delete/block users
 </details>
 </ul>
