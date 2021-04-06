@@ -1,18 +1,27 @@
 ## Glossary
 
+* **_Account:_** _The whole structure that keeps the necessary data of users including username, password, communities, and posts, etc._
 * **_Admin:_** _A person who has special privileges and responsible for sustaining the system._
+* **_Alphanumeric:_**  _A combination of alphabetical and numerical characters._ 
+* **_Basics:_** _The collection of topics and features that are shared commonly in many platforms in the domain of our application._ 
 * **_Block:_** _Preventing another user to communicate by any means._
 * **_Comment:_** _Text written by a user under a post._
 * **_Common User:_** _A registered user who has access to basic functionalities of the system without even joining a community._
 * **_Community:_** _A hub for sharing information among a group of members that have a common interest._
 * **_Community Creator:_** _A person who has created a community._
 * **_Community Member:_** _A person who is a member of a community._
-* **_Community Moderator:_** _A person responsible for moderating the community._ 
+* **_Community Moderator:_** _A person responsible for moderating the community._
+* **_Copyright content:_** _The content that needs to be protected from replication of its original properties._
+* **_Database:_** _The structured set of data keeping everything about our application._ 
 * **_Discussion:_** _A post that enables the exchange of information between users._
+* **_Downtime:_** _The time during which the IT system is unavailable for service._
 * **_Event:_** _An activity that will take place at a specific time and place._
 * **_Follow:_** _The action of subscribing to see other’s or community's posts and getting notifications about them._
 * **_Guest User:_** _A person who is not registered to the system._
 * **_Home page:_** _An introductory page that contains trending posts._
+* **_Notification:_** _The updates that are signaled to the user in some special cases like user interactions, upcoming events, etc._
+* **_Offensive:_** _The unacceptable acts of users in terms of violence or discrimination._
+* **_Password:_** _A string of characters to log into the application._  
 * **_Post:_** _A content that is uploaded to the platform._
 * **_Privacy of community:_** _Accessibility of community content to users, can be private or public._
 * **_Privacy of user:_** _Users' preferences on whether their profile is private or public._
@@ -22,16 +31,26 @@
 * **_Read-only:_** _A data that is available for viewing but not modification._
 * **_Recommendation:_** _System that suggests posts and communities based on the preferences of the user._
 * **_Registered User:_** _A person who has completed the signup process._
+* **_Registration:_** _The official procedure to create an account in the application._  
 * **_Report:_** _Filing a complaint against a user or post._
+* **_Response time:_** _The duration until the system responds to a user request._
+* **_System:_** _The entire application with all features and implementation, for both web and Android._
+* **_Search bar:_** _The structure that users make use of when they want to look for other users, communities, or keywords._
+* **_Privacy Policy and User Agreement:_** _The collection of ground rules and commitments that users need to agree on before registering into the application._
 * **_Tag:_** _A descriptive phrase that can be attached to any post._
-* **_User:_** _Anyone who benefits from the product as a guest or registered._
+* **_User:_** _Anyone who benefits from the platform as a guest, registered, or admin._
+* **_Username:_** _The unique string for user identification._
 * **_User interaction:_** _Any means of communication that occurs between users._
 * **_User roles:_** _A title that defines the user's status and accessible actions on the platform._
+* **_Wikidata:_** _A free knowledge base that can be accessed and edited by everyone._
 * **_Visible:_** _Eligible to view, not concealed._ 
 
 
 <p align="center">
-  <img src=https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserRoles.PNG width="750" title="hover text">
+  <img src=https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserRoles.PNG width="700" title="hover text">
+<\p>
+<p align="center"> 
+<em> User roles hierarchy diagram <\em>
 <\p>
 
 ## Functional Requirements
