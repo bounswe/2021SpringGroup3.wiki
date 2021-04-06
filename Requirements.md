@@ -1,6 +1,34 @@
 ## Glossary
 
-* **_Sample Word:_** _Sample Text_
+* **_Admin:_** _A person who has special privileges and responsible for sustaining the system._
+* **_Block:_** _Preventing another user to communicate by any means._
+* **_Comment:_** _Text written by a user under a post._
+* **_Common User:_** _A registered user who has access to basic functionalities of the system without even joining a community._
+* **_Community:_** _A hub for sharing information among a group of members that have a common interest._
+* **_Community Creator:_** _A person who has created a community._
+* **_Community Member:_** _A person who is a member of a community._
+* **_Community Moderator:_** _A person responsible for moderating the community._ 
+* **_Discussion:_** _A post that enables the exchange of information between users._
+* **_Event:_** _An activity that will take place at a specific time and place._
+* **_Follow:_** _The action of subscribing to see other’s or community's posts and getting notifications about them._
+* **_Guest User:_** _A person who is not registered to the system._
+* **_Home page:_** _An introductory page that contains trending posts._
+* **_Post:_** _A content that is uploaded to the platform._
+* **_Privacy of community:_** _Accessibility of community content to users, can be private or public._
+* **_Privacy of user:_** _Users' preferences on whether their profile is private or public._
+* **_Private community:_** _Community that is available to access for invited members._
+* **_Profile:_** _A page that is associated with a specific user and provides personal information._
+* **_Public community:_** _Community that is available to access for any user._
+* **_Read-only:_** _A data that is available for viewing but not modification._
+* **_Recommendation:_** _System that suggests posts and communities based on the preferences of the user._
+* **_Registered User:_** _A person who has completed the signup process._
+* **_Report:_** _Filing a complaint against a user or post._
+* **_Tag:_** _A descriptive phrase that can be attached to any post._
+* **_User:_** _Anyone who benefits from the product as a guest or registered._
+* **_User interaction:_** _Any means of communication that occurs between users._
+* **_User roles:_** _A title that defines the user's status and accessible actions on the platform._
+* **_Visible:_** _Eligible to view, not concealed._ 
+
 
 <p align="center">
   <img src=https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserRoles.PNG width="750" title="hover text">
