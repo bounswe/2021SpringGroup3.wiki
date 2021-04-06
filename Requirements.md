@@ -2,6 +2,10 @@
 
 * **_Sample Word:_** _Sample Text_
 
+<p align="center">
+  <img src=https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserRoles.PNG width="750" title="hover text">
+<\p>
+
 ## Functional Requirements
 * ### 1. User Requirements
 <ul>
