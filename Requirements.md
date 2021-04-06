@@ -10,29 +10,29 @@
 
 
 * **1.1.1. Registration**
-  * **1.1.1.1.** Guest users shall register by providing a valid username, e-mail address, and password.
+  * **1.1.1.1.** Users shall register by providing a valid username, e-mail address, and password.
     * **1.1.1.1.1.** Valid password shall consist of 8-16 alphanumeric characters.
     * **1.1.1.1.2.** Valid usernames and emails shall be unique.
-  * **1.1.1.2.** After completing step 1.1.1.1, guest users shall validate their e-mail addresses to complete the registration process.
-  * **1.1.1.3.** Guest users should also be able to join with their Google or Facebook accounts.
+  * **1.1.1.2.** After completing step 1.1.1.1, users shall validate their e-mail addresses to complete the registration process.
+  * **1.1.1.3.** Users should also be able to join with their Google or Facebook accounts.
 
 * **1.1.2. Login/Logout**
-  * **1.1.2.1.** Registered users shall be able to log in via their registered username/e-mail address and password.
-  * **1.1.2.2.** Registered users should also be able to login with their provided Google or Facebook accounts.
-  * **1.1.2.3.** Registered users shall be able to log out after logging in.
+  * **1.1.2.1.** Users shall be able to log in via their registered username/e-mail address and password.
+  * **1.1.2.2.** Users should also be able to login with their provided Google or Facebook accounts.
+  * **1.1.2.3.** Users shall be able to log out after logging in.
 
 * **1.1.3. Account Management** 
-  * **1.1.3.1.** Registered users shall be able to reset their passwords.
-  * **1.1.3.2.** Registered users' accounts shall be deleted if they behave offensively.
-  * **1.1.3.3.** Registered users should be able to delete their accounts.
+  * **1.1.3.1.** Users shall be able to reset their passwords.
+  * **1.1.3.2.** Users' accounts shall be deleted if they behave offensively.
+  * **1.1.3.3.** Users should be able to delete their accounts.
 
 * **1.1.4. Profile**
-  * **1.1.4.1.** Registered users shall have a profile page. 
-  * **1.1.4.2.** Registered users shall be able to add profile pictures to their profile pages. 
+  * **1.1.4.1.** Users shall have a profile page. 
+  * **1.1.4.2.** Users shall be able to add profile pictures to their profile pages. 
     * **1.1.4.2.1.** Profile pictures shall have JPG or PNG extensions.
-  * **1.1.4.3.** Registered users shall be able to add their personal information to their profiles pages.
-  * **1.1.4.4.** Registered users shall be able to edit the content of their profile pages.
-  * **1.1.4.5.** Registered users shall be able to set their profiles as public or private to other users.
+  * **1.1.4.3.** Users shall be able to add their personal information to their profiles pages.
+  * **1.1.4.4.** Users shall be able to edit the content of their profile pages.
+  * **1.1.4.5.** Users shall be able to set their profiles as public or private to other users.
     * **1.1.4.5.1.** Usernames shall be visible to guests and registered users on both public and private profiles.
 
 </details>
