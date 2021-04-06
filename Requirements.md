@@ -256,7 +256,7 @@
 <details>
 <summary><strong>3.5. Standards </strong></summary> 
 
-* **3.5.1.** The implementation should obey the guidelines of [W3C Activity Stream Standard 2.0](https://www.w3.org/TR/2015/WD-activitystreams-core-20150129/).  
+* **3.5.1.** The implementation should obey the guidelines of [W3C Activity Stream Standard 2.0](https://www.w3.org/TR/2015/WD-activitystreams-core-20150129/).   
 * **3.5.2.** The semantic taggings should be supported with [Wikidata](Wikidata.org).
 
 </details>
