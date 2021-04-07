@@ -8,6 +8,7 @@
 ### Meetings
 * [Meeting #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
 * [Meeting #2](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%232)
+* [Meeting #3](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%233)
 
 ### Communication
 * [Communication Plan](https://github.com/bounswe/2021SpringGroup3/wiki/Communication-Plan)
