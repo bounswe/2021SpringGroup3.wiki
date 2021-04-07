@@ -22,5 +22,5 @@ Date: 08.04.2021
 | Participating to the weekly meeting to distribute the tasks for this week. | 1.5 hours | Discussion |
 | Deciding and documenting the [system requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#2-system-requirements) with Kıymet, Ufuk and Bekir | 2 hours | Research, Documenation |  
 | Preparing questions to ask in customer meeting. | 30 mins | Organization |
-| Creating a milestone for this week | 15 minutes | Organization |  
+| Creating a milestone for this week | 15 mins | Organization |  
 
