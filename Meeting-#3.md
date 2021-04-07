@@ -35,7 +35,7 @@ Date | Starting Time | Duration |Platform | Note Taker
 | # | Description | Assignee(s) | Deadline 
 | --- | --- | --- | ---
 | 1 | Reviewing and making the necessary changes at the Requirements page  | Everyone | 11.04.2021, 23.59
-| 2 | Adding project description to the Readme page | İrem Zeynep Alagöz, Orhun Görkem | ...
+| 2 | Adding project description to the Readme page and adding links to wiki pages | İrem Zeynep Alagöz, Orhun Görkem | 07.04.2021, 23.59
 | 3 | Arranging a customer meeting | Orhun Görkem | ...
 | 4 | Asking questions in the customer meeting | Everyone | Meeting time (to be decided)
 | 5 | Taking notes in the customer meeting | İrem Zeynep Alagöz | After meeting time
