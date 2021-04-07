@@ -24,3 +24,16 @@ Date: 08.04.2021
 | Preparing questions to ask in customer meeting. | 30 mins | Organization |
 | Creating a milestone for this week | 15 mins | Organization |  
 
+
+
+## [Kutay Saran](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran)
+Date: 08.04.2021
+
+| Task | Duration | Type of Work |  
+| ------------- |:-------------:| -----:|
+| Participating to the weekly meeting to distribute the tasks for this week . | 1.5 hours | Discussion |
+| Deciding and documenting the non-functional requirements with [Orhun](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem) | 2 hours | Research, Documentation |  
+| Preparing questions to ask in customer meeting. | 30 mins | Organization |
+| Reading requirements of the past years | 30 mins | Research |
+| Creating an issue template | 10 mins | Organization |  
+
