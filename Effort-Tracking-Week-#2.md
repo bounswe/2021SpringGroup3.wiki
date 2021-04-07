@@ -1,0 +1,12 @@
+## [Orhun Görkem](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem)
+Date: 07.04.2021
+
+| Task | Duration | Type of Work |  
+| ------------- |:-------------:| -----:|
+| Participating to the weekly meeting to distribute the tasks for this week. | 1.5 hours | Discussion |
+| Deciding and documenting the non-functional requirements with [Kutay](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran). | 2 hours | Research, Documenation |  
+| Deciding on the terms that need to be explained and giving definitions in [glossary](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) with [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z). | 2 hours | Documentation |
+| Creating a schema of user roles. | 20 minutes | Documentation |  
+| Preparing questions to ask in customer meeting. | 1 hour | Organization |
+| Reading other requirements that are prepared by my team members and offering some additional requirements. | 30 minutes | Discussion |
+| Updating our [wiki page](https://github.com/bounswe/2021SpringGroup3/wiki) to add links to our new pages. | 15 minutes | Organization |
