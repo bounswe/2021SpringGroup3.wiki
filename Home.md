@@ -6,19 +6,6 @@
 
 We are a group of junior Computer Engineering students taking CMPE 352 (Fundamentals of Software Engineering) course at Boğaziçi University.
 
-## Table of Contents
-* [Team Members](#teamMembers)
-* [Project](#project)
-* [Effort Tracking](#effortTracking)
-* [Communication Plan](#communicationPlan)
-* [Meeting Notes](#MeetingNotes)
-* [Favorite Github Repositories](#FavoriteGithubRepositories)
-* [Git as a Version Management System](#GitAsaVersionManagementSystem)
-* [Are You New?](#AreYouNew)
-
-
-<a name="teamMembers"/>
-
 ## :raising_hand: Team Members :man:
 * [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir)
 * [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z)
@@ -31,10 +18,10 @@ We are a group of junior Computer Engineering students taking CMPE 352 (Fundamen
 * [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya)
 * [Abdurrahman Emre Yılmaz](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
 
-<a name="project"/>
-
 ## :computer: Project Details :bulb:
+* [Domain Analysis](https://github.com/bounswe/2021SpringGroup3/wiki/Domain-Analysis)
 * [Requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)
+* [Customer Meetings](https://github.com/bounswe/2021SpringGroup3/wiki/Questions)
 
 <a name="effortTracking"/>
 
