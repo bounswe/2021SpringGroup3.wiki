@@ -27,8 +27,8 @@ Date | Starting Time | Duration |Platform | Note Taker
 1. Inconsistencies between the requirement parts are determined and decided which changes to be done. 
 2. Discussed on issue template and decided to add deadline feature.
 3. It is decided to add a project description to the Readme page.
-4. We discussed on more effective use of issues, emphasized on updating the status of the issues regularly.
-5. We discussed about the coming customer meeting, assigned the tasks for organization and documentation of the meeting. 
+4. Discussed on more effective use of issues, emphasized on updating the status of the issues regularly.
+5. Discussed about the coming customer meeting, assigned the tasks for organization and documentation of the meeting. 
 
 ## Action Items
 
