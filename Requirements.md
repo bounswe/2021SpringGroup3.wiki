@@ -204,7 +204,7 @@
 * **2.2.1.** The system shall notify users when they get private messages.
 * **2.2.2.** The system shall notify users when their posts get a like/dislike.
 * **2.2.3.** The system shall notify users when someone comments on their posts.
-* **2.2.4.** The system shall notify community admins when a user requests to enter their private communities.
+* **2.2.4.** The system shall notify community moderators when a user requests to enter their private communities.
 
 </details>
 <br>
@@ -214,8 +214,8 @@
 
 * **2.3.1.** The system shall disable users if they try to perform unauthorized actions.
 * **2.3.2.** The system shall allow community members to organize an event.
-* **2.3.3.** The system shall warn community admins if a post gets a predefined amount of reports.
-* **2.3.4.** The system shall allow community admins to pin a post.
+* **2.3.3.** The system shall warn community moderators if a post gets a predefined amount of reports.
+* **2.3.4.** The system shall allow community moderators to pin a post.
 * **2.3.5.** The system shall highlight the posts in a community based on their popularity.
 
 </details>
