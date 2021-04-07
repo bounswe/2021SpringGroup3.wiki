@@ -13,4 +13,10 @@ Group members can add questions about project requirements here.
 11. Do users be able to manage the notifications, specifying which type of notifications will they get?
 12. Which type of users can invite other users to a community?
 13. Should anyone be able to create a community, is there any restriction like number of followers? 
-14. Should users be able to post out of community, if yes will they be able to restrict who can see the posts or who can comment?
+14. Should users be able to post out of the community, if yes will they be able to restrict who can see the posts or who can comment?
+15. Should there be two modes as public/private or any information is independently hideable?
+16. Which information/content should be present on the profile page?
+17. Should the user be able to suspend his/her account?
+18. Which information will be requested during registration?
+19. Would you like to have a verification process using a phone number?
+
