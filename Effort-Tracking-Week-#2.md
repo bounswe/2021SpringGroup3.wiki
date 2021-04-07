@@ -3,7 +3,7 @@ Date: 07.04.2021
 
 | Task | Duration | Type of Work |  
 | ------------- |:-------------:| -----:|
-| Participating to the weekly meeting to distribute the tasks for this week and note taking. | 1.5 hours | Discussion |
+| Participating to the weekly meeting to distribute the tasks for this week. | 1.5 hours | Discussion |
 | Deciding and documenting the non-functional requirements with [Kutay](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran). | 2 hours | Research, Documenation |  
 | Deciding on the terms that need to be explained and giving definitions in [glossary](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) with [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z). | 2 hours | Documentation |
 | Creating a schema of user roles. | 20 minutes | Documentation |  
@@ -19,7 +19,7 @@ Date: 08.04.2021
 
 | Task | Duration | Type of Work |  
 | ------------- |:-------------:| -----:|
-| Participating to the weekly meeting to distribute the tasks for this week. | 1.5 hours | Discussion |
+| Participating to the weekly meeting to distribute the tasks for this week and note taking.. | 1.5 hours | Discussion |
 | Deciding and documenting the [system requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#2-system-requirements) with Kıymet, Ufuk and Bekir | 2 hours | Research, Documenation |  
 | Preparing questions to ask in customer meeting. | 30 mins | Organization |
 | Creating a milestone for this week | 15 mins | Organization |  
