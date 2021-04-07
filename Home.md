@@ -6,7 +6,7 @@
 
 We are a group of junior Computer Engineering students taking CMPE 352 (Fundamentals of Software Engineering) course at Boğaziçi University.
 
-## Table of Contens
+## Table of Contents
 * [Team Members](#teamMembers)
 * [Project](#project)
 * [Effort Tracking](#effortTracking)
