@@ -11,3 +11,16 @@ Date: 07.04.2021
 | Reading other requirements that are prepared by my team members and offering some additional requirements. | 30 minutes | Discussion |
 | Updating our [wiki page](https://github.com/bounswe/2021SpringGroup3/wiki) to add links to our new pages. | 15 minutes | Organization |  
 | Updating [README](https://github.com/bounswe/2021SpringGroup3/blob/master/README.md) to add project description. | 30 minutes | Documentation |
+
+
+
+## [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sarıkaya)
+Date: 08.04.2021
+
+| Task | Duration | Type of Work |  
+| ------------- |:-------------:| -----:|
+| Participating to the weekly meeting to distribute the tasks for this week. | 1.5 hours | Discussion |
+| Deciding and documenting the [system requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#2-system-requirements) with Kıymet, Ufuk and Bekir | 2 hours | Research, Documenation |  
+| Preparing questions to ask in customer meeting. | 30 mins | Organization |
+| Creating a milestone for this week | 15 minutes | Organization |  
+
