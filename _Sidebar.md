@@ -28,7 +28,8 @@
 * [Abdurrahman Emre Yılmaz](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
 
 ### Effort Tracking
-* [Week #1](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%231)
+* [Week #1](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%231)  
+* [Week #2](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%232)
 
 ### Templates
 * [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-Notes-Template)
