@@ -34,7 +34,7 @@ Date: 08.04.2021
 | Participating to the weekly meeting to distribute the tasks for this week . | 1.5 hours | Discussion |
 | Deciding and documenting the non-functional requirements with [Orhun](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem) | 2 hours | Research, Documentation |  
 | Preparing questions to ask in customer meeting. | 30 mins | Organization |
-| Reading requirements of the past years | 30 mins | Research |
+| Reading non-functional requirements of the past years | 30 mins | Research |
 | Creating an issue template | 10 mins | Organization |  
 
 
