@@ -33,7 +33,7 @@ We are a group of junior Computer Engineering students taking CMPE 352 (Fundamen
 
 <a name="project"/>
 
-## Project
+## :computer: Project Details :bulb:
 * [Requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)
 
 <a name="effortTracking"/>
@@ -67,7 +67,7 @@ Many people know what is Git but don't know how to use it. Therefore, we prepare
 
 <a name="AreYouNew"/>
 
-## Are you new?
+## :confetti_ball: Are you new? :wave:
 You can start by creating a personal page for yourself. [Here](https://github.com/bounswe/2021SpringGroup3/wiki/Personal-Wiki-Page-Template) is the template for you!
 
  
