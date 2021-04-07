@@ -6,8 +6,18 @@
 
 We are a group of junior Computer Engineering students taking CMPE 352 (Fundamentals of Software Engineering) course at Boğaziçi University.
 
+## Table of Contens
+* [Team Members](#teamMembers)
+* [Project](#project)
+* [Effort Tracking](#effortTracking)
+* [Communication Plan](#communicationPlan)
+* [Meeting Notes](#MeetingNotes)
+* [Favorite Github Repositories](#FavoriteGithubRepositories)
+* [Git as a Version Management System](#GitAsaVersionManagementSystem)
+* [Are You New?](#AreYouNew)
 
 
+<a name="teamMembers"/>
 
 ## :raising_hand: Team Members :man:
 * [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir)
@@ -21,23 +31,43 @@ We are a group of junior Computer Engineering students taking CMPE 352 (Fundamen
 * [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya)
 * [Abdurrahman Emre Yılmaz](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
 
+<a name="project"/>
+
+## Project
+* [Requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)
+
+<a name="effortTracking"/>
+
 ## :chart: Effort Tracking :chart:
   
 You can track our personal effort statements weekly from here.  
 
 * [Week 1](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%231) 
 
+<a name="communicationPlan"/>
+
 ## :phone: Communication Plan :phone:
 How we communicate with each other : [Communication Plan](https://github.com/bounswe/2021SpringGroup3/wiki/Communication-Plan)
+
+<a name="MeetingNotes"/>
 
 ## :notebook: Meeting Notes :notebook:
 * [Meeting Notes #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
 * [Meeting Notes #2](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%232)
 
+<a name="FavoriteGithubRepositories"/>
+
 ## :heart_eyes: Favorite Github Repositories! :heart_eyes:
 Our team has done a research for you to explore more [Github Repositories](https://github.com/bounswe/2021SpringGroup3/wiki/Repository-Research)!
 
+<a name="GitAsaVersionManagementSystem"/>
+
 ## :rainbow: Git as a Version Management System :rainbow:
 Many people know what is Git but don't know how to use it. Therefore, we prepared a [Git Basics](https://github.com/bounswe/2021SpringGroup3/wiki/Git-Research) tutorial for you!
+
+<a name="AreYouNew"/>
+
+## Are you new?
+You can start by creating a personal page for yourself. [Here](https://github.com/bounswe/2021SpringGroup3/wiki/Personal-Wiki-Page-Template) is the template for you!
 
  
