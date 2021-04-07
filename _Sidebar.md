@@ -3,7 +3,7 @@
 ### Project
 * [Domain Analysis](https://github.com/bounswe/2021SpringGroup3/wiki/Domain-Analysis)
 * [Requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)
-* [Questions](https://github.com/bounswe/2021SpringGroup3/wiki/Questions)
+* [Customer Meetings](https://github.com/bounswe/2021SpringGroup3/wiki/Questions)
   
 ### Meetings
 * [Meeting #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
