@@ -37,3 +37,4 @@ Date: 08.04.2021
 | Reading requirements of the past years | 30 mins | Research |
 | Creating an issue template | 10 mins | Organization |  
 
+
