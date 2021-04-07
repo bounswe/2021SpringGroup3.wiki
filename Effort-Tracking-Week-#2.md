@@ -45,8 +45,8 @@ Date: 08.04.2021
 | Task | Duration | Type of Work |  
 | ------------- |:-------------:| -----:|
 | Participating to the weekly meeting, discussing and assigning tasks. | 1.5 hours | Discussion, Organization |
-| Research on the previous years repositories' system requirements. | 30 mins | Research |
-| Defining and documenting the [system requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#2-system-requirements) with Bekir, Ufuk and Sevde | 2 hours | Research, Documenation |  
+| Research on the previous year repositories' system requirements. | 30 mins | Research |
+| Defining and documenting the [system requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#2-system-requirements) with Bekir, Ufuk and Sevde. | 2 hours | Research, Documenation |  
 | Preparing questions to ask in the customer meeting and documenting them. | 45 mins | Organization |
 
 
