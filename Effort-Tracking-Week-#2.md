@@ -9,4 +9,5 @@ Date: 07.04.2021
 | Creating a schema of user roles. | 20 minutes | Documentation |  
 | Preparing questions to ask in customer meeting. | 1 hour | Organization |
 | Reading other requirements that are prepared by my team members and offering some additional requirements. | 30 minutes | Discussion |
-| Updating our [wiki page](https://github.com/bounswe/2021SpringGroup3/wiki) to add links to our new pages. | 15 minutes | Organization |
+| Updating our [wiki page](https://github.com/bounswe/2021SpringGroup3/wiki) to add links to our new pages. | 15 minutes | Organization |  
+| Updating [README](https://github.com/bounswe/2021SpringGroup3/blob/master/README.md) to add project description. | 30 minutes | Documentation |
