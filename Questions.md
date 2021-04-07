@@ -9,3 +9,4 @@ Group members can add questions about project requirements here.
 7. Do you have an expectation about the types of browsers that the application is compatible with?
 8. Should the system automatically remove a post if it gets a predefined number of reports? 
 9. To avoid inappropriate content, should there be a moderator check stage for posts before they become publicly visible?
+10. Does the platform allow NSFW content, or are they restricted among all communities?
