@@ -49,4 +49,15 @@ Date: 08.04.2021
 | Defining and documenting the [system requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#2-system-requirements) with Bekir, Ufuk and Sevde. | 2 hours | Research, Documenation |  
 | Preparing questions to ask in the customer meeting and documenting them. | 45 mins | Organization |
 
+## [Emre Yılmaz](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
+Date: 08.04.2021
+
+
+| Task | Duration | Type of Work |
+| Attending to the [weekly meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%232), discussing and assagning tasks | 1.5 hours | Discussion, Organization |
+| Creating Issues for some of tasks decided on group meeting [Issue 29](https://github.com/bounswe/2021SpringGroup3/issues/29)  [Issue 28](https://github.com/bounswe/2021SpringGroup3/issues/28) | 3 minutes | Organization |
+| Created Requirements and Questions Pages and styling for template of [Requirements Page](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) | 45 minutes | Documentation |
+| Attending to sub-task meeting about user section of requirements and discussing on determining sub-sections of user requirements | 1.5 hours | Discussion, Organization, Documentation | 
+| Deciding and writing first template of User Interaction section in [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) | 30 minutes | Documentation |
+| Identifying questions to ask on customer meeting and adding them to related [Questions Page](https://github.com/bounswe/2021SpringGroup3/wiki/Questions) | 15 minutes | Documentation |
 
