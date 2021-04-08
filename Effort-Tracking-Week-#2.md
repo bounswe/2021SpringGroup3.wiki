@@ -61,4 +61,5 @@ Date: 08.04.2021
 | Attending to sub-task meeting about user section of requirements and discussing on determining sub-sections of user requirements | 1.5 hours | Discussion, Organization, Documentation | 
 | Deciding and writing first template of User Interaction section in [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) | 45 minutes | Documentation |
 | Identifying questions to ask on customer meeting and adding them to related [Questions Page](https://github.com/bounswe/2021SpringGroup3/wiki/Questions) | 15 minutes | Documentation |
+| Rechecking work on Requirements Page and Questions Page | 1 hour | Documentation, Organization|
 
