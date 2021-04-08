@@ -19,4 +19,6 @@ Group members can add questions about project requirements here.
 17. Should the user be able to suspend his/her account?
 18. Which information will be requested during registration?
 19. Would you like to have a verification process using a phone number?
+20. Which sub-search tabs will be there beyond user,community,post etc?
+21. Which filters will be included in or excluded from searching mechanism?  
 
