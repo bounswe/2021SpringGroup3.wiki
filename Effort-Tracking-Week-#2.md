@@ -63,3 +63,19 @@ Date: 08.04.2021
 | Identifying questions to ask on customer meeting and adding them to related [Questions Page](https://github.com/bounswe/2021SpringGroup3/wiki/Questions) | 15 minutes | Documentation |
 | Reading and rechecking work on Requirements Page and Questions Page | 1 hour | Documentation, Organization|
 
+
+## [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z)
+Date: 08.04.2021
+
+| Task | Duration | Type of Work |
+| --- | ---- | ---- |
+| Attending the weekly meeting to distribute this week's tasks. | 1.5 hours | Discussion |
+| Studying formal requirements and glossary syntax and examined previous years' repositories. | 30 minutes | Research |
+| Identifying user requirements with my teammates [Burak](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman), [Emre](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz) and [Halil](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar). | 1.5 hours | Discussion, Organization |
+| Documenting basics section formally and made some fixes on other sections in user [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements).| 1.5 hours | Documentation |
+| Deciding necessary definitions for the glossary and documenting them on the [wiki](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) with my teammate [Orhun](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem).| 2 hours | Documentation |
+| Preparing and documenting [questions](https://github.com/bounswe/2021SpringGroup3/wiki/Questions) to ask in the customer meeting. | 1 hour | Documentation, Organization |
+| Updating [README](https://github.com/bounswe/2021SpringGroup3/blob/master/README.md) to include project description. | 15 minutes | Documentation |
+| Updating [wiki page](https://github.com/bounswe/2021SpringGroup3/wiki) and sidebar to make it more descriptive and add necessary links. | 30 minutes | Documentation|
+|[Issuing](https://github.com/bounswe/2021SpringGroup3/issues/17) task of creating slack channels and [Issuing](https://github.com/bounswe/2021SpringGroup3/issues/25) task of documenting user requirements.| 5 minutes | Organization |
+|Reviewing documentation done by teammates and discussing improvements. | 30 minutes | Discussion | 
