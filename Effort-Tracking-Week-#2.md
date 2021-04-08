@@ -54,6 +54,7 @@ Date: 08.04.2021
 
 
 | Task | Duration | Type of Work |
+| ------------- |:-------------:| -----:|
 | Attending to the [weekly meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%232), discussing and assagning tasks | 1.5 hours | Discussion, Organization |
 | Creating Issues for some of tasks decided on group meeting [Issue 29](https://github.com/bounswe/2021SpringGroup3/issues/29)  [Issue 28](https://github.com/bounswe/2021SpringGroup3/issues/28) | 3 minutes | Organization |
 | Created Requirements and Questions Pages and styling for template of [Requirements Page](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) | 45 minutes | Documentation |
