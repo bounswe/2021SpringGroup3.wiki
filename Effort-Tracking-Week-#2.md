@@ -79,3 +79,17 @@ Date: 08.04.2021
 | Updating [wiki page](https://github.com/bounswe/2021SpringGroup3/wiki) and sidebar to make it more descriptive and add necessary links. | 30 minutes | Documentation|
 |[Issuing](https://github.com/bounswe/2021SpringGroup3/issues/17) task of creating slack channels and [Issuing](https://github.com/bounswe/2021SpringGroup3/issues/25) task of documenting user requirements.| 5 minutes | Organization |
 |Reviewing documentation done by teammates and discussing improvements. | 30 minutes | Discussion | 
+
+
+## [Halil Baydar](https://github.com/halilbaydar)
+Date: 09.04.2021
+
+| Task | Duration | Type of Work |
+| --- | ---- | ---- |
+| Participating weekly meeting  | 1.5 hours | Discussion, Planning |
+| Opening two issues which are about updating the [readme page](https://github.com/bounswe/2021SpringGroup3/issues/32) and creating a [template for future issues](https://github.com/bounswe/2021SpringGroup3/issues/33)   | 3 min | Organization |
+| I have searched similar projects such as websites, applications, etc and made a comparison between them. ["link"](https://github.com/bounswe/2021SpringGroup3/wiki/Domain-Analysis) | 2 hours | Domain analysis  |
+| We had discussions about user requirements and specified them by categorizing with my teammates [Burak](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman), [Emre](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz) and [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z). | 1.5 hours | Discussion, Organization |
+| Documenting user roles [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements). | 1 hour | Documenting |
+| Preparing [questions](https://github.com/bounswe/2021SpringGroup3/wiki/Questions) about user requirements | 1 hour | Documenting |
+| Updating [communication plan](https://github.com/bounswe/2021SpringGroup3/wiki/Communication-Plan) | 5 min | Organization | 
