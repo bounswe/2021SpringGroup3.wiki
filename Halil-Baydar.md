@@ -1,7 +1,7 @@
 
 ## About 
 Hi, I'm Halil Baydar. I'm a Junior Computer Engineering student at Boun
-[My app](https://gokarma.app/#)
+I am currently developing an [app](https://gokarma.app/#)
 ## Programming Experience in the Industry
 * Object-Oriented Programming
 * Functional Programming
