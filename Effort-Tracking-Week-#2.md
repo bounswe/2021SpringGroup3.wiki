@@ -105,3 +105,14 @@ Date: 12.04.2021
 | Deciding on and documenting the [system requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#2-system-requirements) with [Bekir](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal), [Sevde](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya) and, [Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir). | 2 hours | Research, Documentation |
 | Identifying some questions and contributing to the [customer meeting questions page](https://github.com/bounswe/2021SpringGroup3/wiki/Questions). | 30 min | Documentation |
 | Opening required task channels in our Slack workspace. | 10 min | Communication, Organization |
+
+## [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
+Date: 12.04.2021
+
+| Task | Duration | Type of Work |
+| --- | ---- | ---- |
+| Participating in the weekly task distribution meeting on 02.04.2021. | 1.5 hours | Communication, Organization |
+| Participating in the user requirements identification meeting with [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z), [Halil](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar) and [Emre](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz) on 03.04.2021. | 1.5 hours | Discussion, Organization |
+| Clearly documenting and uploading the "Community" section of the [user requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#functional-requirements). | 1.5 hours | Documentation |
+| Contributing to the customer questions and uploading my part of the questions to the [questions wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Questions). | 30 minutes | Documentation |
+| Documenting and uploading weekly effort tracking report. | 15 minutes | Documentation |
