@@ -90,7 +90,7 @@ Date: 09.04.2021
 | Opening two issues which are about updating the [readme page](https://github.com/bounswe/2021SpringGroup3/issues/32) and creating a [template for future issues](https://github.com/bounswe/2021SpringGroup3/issues/33)   | 3 min | Organization |
 | I have searched similar projects such as websites, applications, etc and made a comparison between them. [Domain Analysis](https://github.com/bounswe/2021SpringGroup3/wiki/Domain-Analysis)(https://github.com/bounswe/2021SpringGroup3/wiki/Domain-Analysis) | 2 hours | Research, Documenting |
 | We had discussions about user requirements and specified them by categorizing with my teammates [Burak](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman), [Emre](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz) and [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z). | 1.5 hours | Discussion, Organization |
-| Documenting user roles [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements). | 1 hour | Documenting |
+| Documenting user roles [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements). | 1 hour | Documentation |
 | Preparing [questions](https://github.com/bounswe/2021SpringGroup3/wiki/Questions) about user requirements | 1 hour | Documentation |
 | Updating [communication plan](https://github.com/bounswe/2021SpringGroup3/wiki/Communication-Plan) | 5 min | Organization | 
 
@@ -101,7 +101,7 @@ Date: 12.04.2021
 | Task | Duration | Type of Work |
 | --- | ---- | ---- |
 | Opening two issues [updating wiki page and sidebar](https://github.com/bounswe/2021SpringGroup3/issues/16), and [updating our communication plan](https://github.com/bounswe/2021SpringGroup3/issues/18) and assigning them to my teammates. | 10 min | Organization |
-| Searching similar projects to the project we chose. Making an in-depth analysis on the platform of my choice that is [Reddit](https://www.reddit.com/). Comparing features and filling them accordingly in our [domain analysis spreadsheet](https://github.com/bounswe/2021SpringGroup3/wiki/Domain-Analysis) | 3 hours | Research, Documentation |
-| Deciding on and documenting the [system requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#2-system-requirements) | 2 hours | Research, Documentation |
-| Identifying some questions and contributing to the [customer meeting questions page](https://github.com/bounswe/2021SpringGroup3/wiki/Questions) | 30 min | Documentation |
+| Searching similar projects to the project we chose. Making an in-depth analysis on the platform of my choice that is [Reddit](https://www.reddit.com/). Comparing features and filling them accordingly in our [domain analysis spreadsheet](https://github.com/bounswe/2021SpringGroup3/wiki/Domain-Analysis). | 3 hours | Research, Documentation |
+| Deciding on and documenting the [system requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#2-system-requirements). | 2 hours | Research, Documentation |
+| Identifying some questions and contributing to the [customer meeting questions page](https://github.com/bounswe/2021SpringGroup3/wiki/Questions). | 30 min | Documentation |
 | Opening required task channels in our Slack workspace. | 10 min | Communication, Organization |
