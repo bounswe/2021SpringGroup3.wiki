@@ -116,3 +116,15 @@ Date: 12.04.2021
 | Clearly documenting and uploading the "Community" section of the [user requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#functional-requirements). | 1.5 hours | Documentation |
 | Contributing to the customer questions and uploading my part of the questions to the [questions wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Questions). | 30 minutes | Documentation |
 | Documenting and uploading weekly effort tracking report. | 15 minutes | Documentation |
+
+## [Bekir Keldal](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal)
+Date: 12.04.2021
+
+| Task | Duration | Type of Work |
+| --- | ---- | ---- |
+| Attending the [weekly meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%232) | 1.5 hours | Discussion, Organization |
+| Creating templates for [effort tracking](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Template) and [personal wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Personal-Wiki-Page-Template) | 5 min | Documentation |
+| Determining and documenting [system requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) with [Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir), [Sevde](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sarıkaya) and [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan). | 2 hours | Research, Documentation |
+| Searching related projects for [domain analysis](https://github.com/bounswe/2021SpringGroup3/wiki/Domain-Analysis) and comparing their features | 1 hour | Research, Documentation |
+| Preparing questions to ask in customer meeeting | 20 min | Documentation |
+| Opening Domain Analysis and Meeting Notes#2 issues | 5 min | Organization |
