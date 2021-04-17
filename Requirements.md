@@ -133,6 +133,9 @@
   * **1.2.5.1.** Users shall be able to report offensive & inappropriate posts.
   * **1.2.5.2.** Users shall be able to report offensive & inappropriate comments.
 
+* **1.2.6 Creating**
+  * **1.2.6.1.** Users shall be able to create a community with a unique community name.
+
 </details>
 <br>
 
