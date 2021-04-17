@@ -135,6 +135,10 @@
 
 * **1.2.6 Creating**
   * **1.2.6.1.** Users shall be able to create a community with a unique community name.
+  * **1.2.6.2.** Users shall be able to add a picture for the community.
+  * **1.2.6.3.** Users shall be able to add a description to the community.
+  * **1.2.6.4.** Users shall be able to set the privacy of the community as public or private.
+
 
 </details>
 <br>
