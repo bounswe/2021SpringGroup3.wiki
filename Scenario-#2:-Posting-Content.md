@@ -4,15 +4,15 @@
 * Lenny Wosniak
 * 55 years old
 * A fellow high school teen
-* Interested in skating
+* Interested in skateboarding
 
 ## Story
-* Lenny recently got into skating and he loves it.
-* He wants to interact with other people who are also interested in skating.
-* He looks for a skating community in our website.
-* He finds a popular skating community and joins it.
-* He has a skating event idea that he wants to share with others.
-* He creates a skating event post based on a already created data type and shares it in the community.
+* Lenny recently got into skateboarding and he loves it.
+* He wants to interact with other people who are also interested in skateboarding.
+* He looks for a skateboarding community in our website.
+* He finds a popular skateboarding community and joins it.
+* He has a skateboarding event idea that he wants to share with others.
+* He creates a skateboarding event post based on a already created data type and shares it in the community.
 
 
 ## Preconditions
@@ -20,8 +20,8 @@
 * Lenny is already signed in to the website.
 
 ## Goals
-* Lenny wants to join a community in which he can interact with other skaters.
-* Lenny wants to create and share a skating event.
+* Lenny wants to join a community in which he can interact with other skateboarders.
+* Lenny wants to create and share a skateboarding event.
 
 ## Acceptance Criteria
 * (1.2.1.1.) Users shall be able to search for communities using a search bar.
@@ -30,8 +30,8 @@
 * (1.2.3.1.1.) Users shall be able to select a data type for their posts.
 
 ## Scenario & Mockup
-* Lenny opens up the website and types "skating" in the search bar.
-* In the search results, he sees a popular skating community and clicks it.
+* Lenny opens up the website and types "skateboarding" in the search bar.
+* In the search results, he sees a popular skateboarding community and clicks it.
 * In the community page, he clicks the "Join" button and joins the community.
 * After joining, he clicks "Create New Post" button to create and share his event idea.
 * In the post creation screen, he selects the "Event" data type.
