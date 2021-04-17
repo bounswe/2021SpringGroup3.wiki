@@ -15,7 +15,7 @@
 * He creates a skating event post based on a already created data type and shares it in the community.
 
 
-## Precondition
+## Preconditions
 * Lenny is already a registered user of our website.
 * Lenny is already signed in to the website.
 
