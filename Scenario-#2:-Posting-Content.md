@@ -24,6 +24,10 @@
 * Lenny wants to create and share a skating event.
 
 ## Acceptance Criteria
+* (1.2.1.1.) Users shall be able to search for communities using a search bar.
+* (1.2.2.1.) Users shall be able to join communities to be able to post content and receive notifications about updates.
+* (1.2.3.1.) Users shall be able to share posts on communities.
+* (1.2.3.1.1.) Users shall be able to select a data type for their posts.
 
 ## Scenario & Mockup
 * Lenny opens up the website and types "skating" in the search bar.
