@@ -1,8 +1,8 @@
 
-**1.** Do you prefer the term "community" or "group"?
+**1. Do you prefer the term "community" or "group"?**
 * The word "community" is preferred.
 <br>
-**2.** Does the user have to follow a community before posting content in that community?
+**2.Does the user have to follow a community before posting content in that community? ** 
 * True, but "joining" is preffered rather than "following".
 <br>
 **3.** Can the community creator prevent community members from posting content? (This means only the creator and the moderators can post.)
