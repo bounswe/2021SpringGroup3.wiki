@@ -38,7 +38,8 @@
 
 * (1.2.3.1.1.) Users shall be able to select a data type for their posts.  
 * (1.2.3.5.) Users shall be able to create new data types.
-* (1.2.3.5.1.) Users shall be able to define multiple attributes for data types
+* (1.2.3.5.1.) Users shall be able to define multiple attributes for data types.  
+* (1.2.3.6.) Users shall be able to see data types that exist in a community as a list.
 
 
 
