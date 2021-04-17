@@ -37,11 +37,11 @@ Date | Starting Time | Duration |Platform | Note Taker
 | 3 | The scenario of creating data type for posts (web) | [Orhun](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem) | 17.04.2021, 23:59
 | 4 | The scenario of search filter for users (mobile) | [Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir) | 17.04.2021, 23:59
 | 5 | The scenario of user profile privacy update (mobile) | [Bekir](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal) | 17.04.2021, 23:59
-| 6 | Drawing mockup of creating community page (admin) web | [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan) | 17.04.2021, 23:59
-| 7 | Drawing mockup of creating post page (web) | [Halil](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar) | 17.04.2021, 23:59
-| 8 | Drawing mockup of creating data type page (web) | [Orhun](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem) | 17.04.2021, 23:59
-| 9 | Drawing mockup of search filter page (mobile) | [Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir) | 17.04.2021, 23:59
-| 10 | Drawing mockup of user profile privacy update page (mobile) | [Bekir](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal) | 17.04.2021, 23:59
+| 6 | Drawing mockup of creating community page (admin) web | [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan) | 18.04.2021, 23:59
+| 7 | Drawing mockup of creating post page (web) | [Halil](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar) | 18.04.2021, 23:59
+| 8 | Drawing mockup of creating data type page (web) | [Sevde](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya) | 18.04.2021, 23:59
+| 9 | Drawing mockup of search filter page (mobile) | [Emre](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz) | 18.04.2021, 23:59
+| 10 | Drawing mockup of user profile privacy update page (mobile) | [Kutay](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran) | 18.04.2021, 23:59
 | 11 | Update system requirements | [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan),[Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir),[Bekir](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal),[Sevde](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya) | 18.04.2021, 23:59
 | 12 | Update user requirements | [Emre](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz),[Burak](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman),[Halil](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar),[Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z) | 18.04.2021, 23:59
 | 13 | Writting the meeting down | [Halil](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar) | 18.04.2021, 23:59
