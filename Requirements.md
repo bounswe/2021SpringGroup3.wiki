@@ -92,29 +92,37 @@
 <details>
 <summary><strong>1.2. Community </strong></summary>
 
-* **1.2.1 Search**
+* **1.2.1 Search & Filter**
   * **1.2.1.1.** Users shall be able to search for communities using a search bar.
-  * **1.2.1.2.** Users shall be able to search for posts using a search bar.
+  * **1.2.1.2.** Users shall be able to filter communities as implied in **2.4.3**.
+  * **1.2.1.3.** Users shall be able to search for posts using a search bar.
+  * **1.2.1.4.** Users shall be able to filter posts as implied in **2.4.4**.
+  * **1.2.1.5.** Users shall be able to search for a data type using a search bar.
+  * **1.2.1.6.** Users shall be able to filter data types as implied in **2.4.4**.
 
-* **1.2.2 Follow**
-  * **1.2.2.1.** Users shall be able to follow communities to receive notifications about updates.
+* **1.2.2 Joining**
+  * **1.2.2.1.** Users shall be able to join communities to be able to post content and receive notifications about updates.
   * **1.2.2.2.** Users shall be able to turn on or off notifications.
 
 * **1.2.3 Posting Content**
   * **1.2.3.1.** Users shall be able to share posts on communities.
-    * **1.2.3.1.1.** Users shall be able to include images in posts.
-    * **1.2.3.1.2.** Users shall be able to include links in posts.
-    * **1.2.3.1.3.** Users shall be able to include paragraphs in posts.
+    * **1.2.3.1.1.** Users shall be able to select a data type for their posts.
+    * **1.2.3.1.2.** Users shall be able to include images in posts.
+    * **1.2.3.1.3.** Users shall be able to include links in posts.
+    * **1.2.3.1.4.** Users shall be able to include paragraphs in posts.
   * **1.2.3.2.** Users shall be able to organize events on communities.
     * **1.2.3.2.1.** Users shall provide event information such as time, location, description and requirements.
   * **1.2.3.3.** Users shall be able to join discussions on communities.
   * **1.2.3.4.** Users shall be able to add tags to their posts.
+  * **1.2.3.5.** Users shall be able to create new data types.
+    * **1.2.3.5.1.** Users shall be able to define multiple attributes for data types.
 
 * **1.2.4 Liking & Commenting**
   * **1.2.4.1.** Users shall be able to comment on posts.
-  * **1.2.4.2.** Users shall be able to reply to comments on posts.
-  * **1.2.4.3.** Users shall be able to like posts on communities.
-  * **1.2.4.4.** Users shall be able to like comments on posts.
+  * **1.2.4.2.** Users shall be able to filter comments as implied in **2.4.5**.
+  * **1.2.4.3.** Users shall be able to reply to comments on posts.
+  * **1.2.4.4.** Users shall be able to like posts on communities.
+  * **1.2.4.5.** Users shall be able to like comments on posts.
 
 * **1.2.5 Reporting**
   * **1.2.5.1.** Users shall be able to report offensive & inappropriate posts.
