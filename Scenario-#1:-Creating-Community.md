@@ -34,6 +34,15 @@
 * Satoshi wants to connect to other people who are interested in the SUSHI coin.
 * Satoshi wants to create a community where he can discuss the future of the SUSHI coin and hear the news about it.
 
+## Acceptance Criteria
+
+* (1.2.1.1.) Users shall be able to search for communities using a search bar.
+* (1.2.6.1.) Users shall be able to create a community with a unique community name.
+* (1.2.6.2.) Users shall be able to add a picture for the community.
+* (1.2.6.3.) Users shall be able to add a description to the community.
+* (1.2.6.4.) Users shall be able to set the privacy of the community as public or private.
+* (1.2.2.3.) Users shall be able to invite their friends to the community.
+
 ## Scenario & Mockup
 
 * Satoshi searched for the SUSHI coin community using the search bar.
