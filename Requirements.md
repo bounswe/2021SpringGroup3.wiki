@@ -17,7 +17,6 @@
 * **_Downtime:_** _The time during which the IT system is unavailable for service._
 * **_Event:_** _An activity that will take place at a specific time and place._
 * **_Follow:_** _The action of subscribing to see other’s or community's posts and getting notifications about them._
-* **_Guest User:_** _A person who is not registered to the system._
 * **_Home page:_** _An introductory page that contains trending posts._
 * **_Notification:_** _The updates that are signaled to the user in some special cases like user interactions, upcoming events, etc._
 * **_Offensive:_** _The unacceptable acts of users in terms of violence or discrimination._
