@@ -1,0 +1,47 @@
+
+
+<img src="https://drive.google.com/uc?export=view&id=1dUP6WtD-g0QEew59WGocpnzf0A8d64h1" height="250">
+
+## Persona
+
+* Satoshi Yılmaz
+* 25 years old
+* Computer Engineer
+* Interested in Cryptocurrencies
+* Sushi lover
+
+
+## Story
+
+* Satoshi is born to a Turkish father and Japanese mother and living in Turkey.
+* He is working as a software developer and looking to buy a new computer.
+* Seeing that GPU prices are very high, he thinks that he needs to find another way to pay for his GPU.
+* Being a long-time lurker of cryptocurrencies, he finally decides that it is time to invest.
+* While he is searching for a coin to invest in, he sees his favorite food as a coin, SUSHI.
+* However, he does not know if this is a smart investment option so he decides to join a community for some opinion.
+* After searching a community for SUSHI, he realizes that there is not any yet.
+* At this point, he re-thinks it if SUSHI is the right investment. Nevertheless, he decides to create the community himself.
+
+
+## Preconditions
+
+* Satoshi is a registered user of the application.
+* Satoshi logged in to the application.
+
+
+## Goals
+
+* Satoshi wants to connect to other people who are interested in the SUSHI coin.
+* Satoshi wants to create a community where he can discuss the future of the SUSHI coin and hear the news about it.
+
+## Scenario & Mockup
+
+* Satoshi searched for the SUSHI coin community using the search bar.
+* In the search results, Satoshi could not find any community related to the SUSHI coin.
+* He decides to create the community himself.
+* He presses the "Create a new community" button.
+* He enters necessary information such as community name, explanation.
+* He selects a picture for the community.
+* He selects the community as public from public and private options. 
+* Finally, he pressed the "Create" button to create the community.
+* On the community home page, he presses the "Share" button to get a link for inviting his friends.
