@@ -36,6 +36,10 @@
 
 ## Acceptance Criteria  
 
+* (1.2.3.1.1.) Users shall be able to select a data type for their posts.  
+* (1.2.3.5.) Users shall be able to create new data types.
+* (1.2.3.5.1.) Users shall be able to define multiple attributes for data types
+
 
 
 ## Scenario & Mockup  
