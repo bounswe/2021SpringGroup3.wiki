@@ -78,12 +78,16 @@
 
 * **1.1.4. Profile**
   * **1.1.4.1.** Users shall have a profile page. 
+  * **1.1.4.2.** Users shall have their usernames and default grey picture on their profile pages.
   * **1.1.4.2.** Users shall be able to add profile pictures to their profile pages. 
-    * **1.1.4.2.1.** Profile pictures shall have JPG or PNG extensions.
-  * **1.1.4.3.** Users shall be able to add their personal information to their profiles pages.
+  * **1.1.4.3.** Users shall be able to add their personal information such as names, surnames, birthdays, and city to their profile pages.
   * **1.1.4.4.** Users shall be able to edit the content of their profile pages.
-  * **1.1.4.5.** Users shall be able to set their profiles as public or private to other users.
-    * **1.1.4.5.1.** Usernames shall be visible to guests and registered users on both public and private profiles.
+  * **1.1.4.5.** Users shall have public profiles as default.
+  * **1.1.5.6.** Users shall be able to change the privacy setting (public or private) of their:
+    * **1.1.5.6.1** Birthdays
+    * **1.1.5.6.2** Cities
+    * **1.1.5.6.3** Profile pictures
+  
 
 </details>
 <br>
