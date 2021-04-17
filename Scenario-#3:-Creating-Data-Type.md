@@ -1,0 +1,67 @@
+## Persona 
+
+<img src="https://user-images.githubusercontent.com/56193874/115111344-9e970c80-9f88-11eb-98a2-d92212487259.jpg" height=300>    
+ 
+
+* Berkecan Bilgin  
+* 22 years old  
+* Student at Boğaziçi University Sociology department  
+* Social leader  
+* Gemini  
+* Animal lover
+
+## Story  
+
+* Berkecan is a very interactive student in university. He participates in many events both social and academical. 
+* He is also a member of Boğaziçi University Community in our application. He thinks that the community is very helpful as it brings a continous data flow about various topic considering the university. 
+* However, he also thinks that this community could be better if the posts were more structured and classified.  
+* He decides that it is time to be a moderator in community and make some serious contribution.  
+* At the end of the elections, he is proudly selected as one of the moderators.  
+* What would be the first thing to do? Of course, creating new data types for frequently mentioned topics.  
+* The first example of those topics is pet adoption. He sees lots of people are trying to give or adopt pets temporally or permanently.  
+* He decides to create a data type for adopting animals.  
+
+## Preconditions  
+
+* Berkecan is a registered user of the application.  
+* Berkecan logged in to the application. 
+* Berkecan is a member of the corresponding community.  
+* Berkecan is a moderator in the community. 
+
+## Goals  
+
+* Berkecan wants the community to keep more structured data.  
+* Berkecan wants to fit pet adoption posts into same format.  
+* Berkecan wants pet adoption posts to be found easily.  
+
+## Acceptance Criteria  
+
+
+
+## Scenario & Mockup  
+
+* Berkecan opens the page of Boğaziçi Community.  
+* He encounters many random pet adoption posts.  
+* He looks at the data types of the community and sees that there is no pet adoption category.  
+* He clicks to "Create data type" button.
+* He enters the name of new data type.  
+* He enters attribute names for the data type which are type, age, and location of the pet and adoption status (permanent/temporary/etc.) for example.
+* He also selects number of images in pet adoption posts.  
+* Then he clicks to "Create" button.
+* After this, users are going to be able to post pet adoption posts with the structure determined by Berkecan. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
