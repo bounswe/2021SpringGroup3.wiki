@@ -83,11 +83,11 @@
   * **1.1.4.3.** Users shall be able to add their personal information such as names, surnames, birthdays, and city to their profile pages.
   * **1.1.4.4.** Users shall be able to edit the content of their profile pages.
   * **1.1.4.5.** Users shall have public profiles as default.
-  * **1.1.5.6.** Users shall be able to change the privacy setting (public or private) of their:
-    * **1.1.5.6.1.** Birthdays
-    * **1.1.5.6.2.** Cities
-    * **1.1.5.6.3.** Profile pictures
-    * **1.1.5.6.4.** Posts
+  * **1.1.4.6.** Users shall be able to change the privacy setting (public or private) of their:
+    * **1.1.4.6.1.** Birthdays
+    * **1.1.4.6.2.** Cities
+    * **1.1.4.6.3.** Profile pictures
+    * **1.1.4.6.4.** Posts
   
 
 </details>
