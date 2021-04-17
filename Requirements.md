@@ -120,6 +120,7 @@
   * **1.2.3.4.** Users shall be able to add tags to their posts.
   * **1.2.3.5.** Users shall be able to create new data types.
     * **1.2.3.5.1.** Users shall be able to define multiple attributes for data types.
+  * **1.2.3.6.** Users shall be able to see data types that exist in a community as a list.
 
 * **1.2.4 Liking & Commenting**
   * **1.2.4.1.** Users shall be able to comment on posts.
