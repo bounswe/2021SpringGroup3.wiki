@@ -32,8 +32,9 @@
 **11. Do users be able to manage the notifications, specifying which type of notifications will they get?**
 * Yes, users shall be able to manage the notifications. Users shall be able to silence the notifications of a community.
 
-**12. Which type of users can invite other users to a community?
+**12. Which type of users can invite other users to a community?**
 * If the community is a public community, then everyone can invite anybody. Else, only community creators and moderators shall be able to invite other users to their community.  
+
 **13. Should anyone be able to create a community, is there any restriction like number of followers?**
 * Yes, every user shall be able to create a community. There is no limit to number of followers.
 
