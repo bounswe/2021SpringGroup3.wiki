@@ -3,6 +3,7 @@
 * **_Account:_** _The whole structure that keeps the necessary data of users including username, password, communities, and posts, etc._
 * **_Admin:_** _A person who has special privileges and responsible for sustaining the system._
 * **_Alphanumeric:_**  _A combination of alphabetical and numerical characters._ 
+* **_Attributes:_** _The features stored in data types._
 * **_Basics:_** _The collection of topics and features that are shared commonly in many platforms in the domain of our application._ 
 * **_Block:_** _Preventing another user to communicate by any means._
 * **_Comment:_** _Text written by a user under a post._
@@ -13,6 +14,7 @@
 * **_Community Moderator:_** _A person responsible for moderating the community._
 * **_Copyright content:_** _The content that needs to be protected from replication of its original properties._
 * **_Database:_** _The structured set of data keeping everything about our application._ 
+* **_Data type:_** _The format and structure of posts about various topics in communities._
 * **_Discussion:_** _A post that enables the exchange of information between users._
 * **_Downtime:_** _The time during which the IT system is unavailable for service._
 * **_Event:_** _An activity that will take place at a specific time and place._
