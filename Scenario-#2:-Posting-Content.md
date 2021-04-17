@@ -1,0 +1,35 @@
+<img src="https://drive.google.com/uc?export=view&id=1dXZm5uY_ymfTkBZk62TzDAO3QPiCmaie" height="400">
+
+## Persona
+* Lenny Wosniak
+* 55 years old
+* A fellow high school teen
+* Interested in skating
+
+## Story
+* Lenny recently got into skating and he loves it.
+* He wants to interact with other people who are also interested in skating.
+* He looks for a skating community in our website.
+* He finds a popular skating community and joins it.
+* He has a skating event idea that he wants to share with others.
+* He creates a skating event post based on a already created data type and shares it in the community.
+
+
+## Precondition
+* Lenny is already a registered user of our website.
+* Lenny is already signed in to the website.
+
+## Goals
+* Lenny wants to join a community in which he can interact with other skaters.
+* Lenny wants to create and share a skating event.
+
+## Acceptance Criteria
+
+## Scenario & Mockup
+* Lenny opens up the website and types "skating" in the search bar.
+* In the search results, he sees a popular skating community and clicks it.
+* In the community page, he clicks the "Join" button and joins the community.
+* After joining, he clicks "Create New Post" button to create and share his event idea.
+* In the post creation screen, he selects the "Event" data type.
+* He fills out necessary information such as event name, time, location, description.
+* He clicks the "Share" button and completes creating his event post.
