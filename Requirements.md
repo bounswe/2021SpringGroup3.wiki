@@ -21,7 +21,7 @@
 * **_Notification:_** _The updates that are signaled to the user in some special cases like user interactions, upcoming events, etc._
 * **_Offensive:_** _The unacceptable acts of users in terms of violence or discrimination._
 * **_Password:_** _A string of characters to log into the application._  
-* **_Post:_** _A content that is uploaded to the platform._
+* **_Post:_** _A content that is uploaded to the platform and corresponds to a chosen data type._
 * **_Privacy of community:_** _Accessibility of community content to users, can be private or public._
 * **_Privacy of user:_** _Users' preferences on whether their profile is private or public._
 * **_Private community:_** _Community that is available to access for invited members._
