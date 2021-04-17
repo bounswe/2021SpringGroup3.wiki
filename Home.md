@@ -22,6 +22,7 @@ We are a group of junior Computer Engineering students taking CMPE 352 (Fundamen
 * [Domain Analysis](https://github.com/bounswe/2021SpringGroup3/wiki/Domain-Analysis)
 * [Requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)
 * [Customer Meetings](https://github.com/bounswe/2021SpringGroup3/wiki/Questions)
+* [Scenarios & Mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenarios-&-Mockups)
 
 <a name="effortTracking"/>
 
@@ -43,6 +44,7 @@ How we communicate with each other : [Communication Plan](https://github.com/bou
 * [Meeting Notes #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
 * [Meeting Notes #2](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%232)
 * [Meeting Notes #3](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%233)
+* [Meeting Notes #4](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%234)
 
 <a name="FavoriteGithubRepositories"/>
 
