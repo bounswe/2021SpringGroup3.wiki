@@ -32,11 +32,11 @@ Date | Starting Time | Duration |Platform | Note Taker
 
 | # | Description | Assignee(s) | Deadline 
 | --- | --- | --- | ---
-| 1 | Creating community (admin) web | [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z) | 17.04.2021, 23:59
-| 2 | Creating post by using existing data type (web) | [Burak](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) | 17.04.2021, 23:59
-| 3 | Creating data type for posts (web) | [Orhun](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem) | 17.04.2021, 23:59
-| 4 | Search filter for registered and also guest users (mobile) | [Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir) | 17.04.2021, 23:59
-| 5 | User profile privacy update (mobile) | [Bekir](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal) | 17.04.2021, 23:59
+| 1 | The scenario of creating community (admin) web | [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z) | 17.04.2021, 23:59
+| 2 | The scenario of creating post by using existing data type (web) | [Burak](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) | 17.04.2021, 23:59
+| 3 | The scenario of creating data type for posts (web) | [Orhun](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem) | 17.04.2021, 23:59
+| 4 | The scenario of search filter for users (mobile) | [Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir) | 17.04.2021, 23:59
+| 5 | The scenario of user profile privacy update (mobile) | [Bekir](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal) | 17.04.2021, 23:59
 | 6 | Drawing mockup of creating community page (admin) web | [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan) | 17.04.2021, 23:59
 | 7 | Drawing mockup of creating post page (web) | [Halil](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar) | 17.04.2021, 23:59
 | 8 | Drawing mockup of creating data type page (web) | [Orhun](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem) | 17.04.2021, 23:59
