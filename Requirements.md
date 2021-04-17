@@ -37,7 +37,7 @@
 * **_Search bar:_** _The structure that users make use of when they want to look for other users, communities, or keywords._
 * **_Privacy Policy and User Agreement:_** _The collection of ground rules and commitments that users need to agree on before registering into the application._
 * **_Tag:_** _A descriptive phrase that can be attached to any post._
-* **_User:_** _Anyone who benefits from the platform as a guest, registered, or admin._
+* **_User:_** _Anyone who benefits from the platform as a registered or admin._
 * **_Username:_** _The unique string for user identification._
 * **_User interaction:_** _Any means of communication that occurs between users._
 * **_User roles:_** _A title that defines the user's status and accessible actions on the platform._
@@ -48,9 +48,7 @@
 <p align="center">
   <img src=https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserRoles.PNG width="700" title="hover text">
 <\p>
-<p align="center"> 
-<em> User roles hierarchy diagram <\em>
-<\p>
+
 
 ## Functional Requirements
 * ### 1. User Requirements
