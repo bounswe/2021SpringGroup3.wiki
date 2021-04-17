@@ -107,6 +107,7 @@
 * **1.2.2 Joining**
   * **1.2.2.1.** Users shall be able to join communities to be able to post content and receive notifications about updates.
   * **1.2.2.2.** Users shall be able to turn on or off notifications.
+  * **1.2.2.3.** Users shall be able to invite their friends to the community. 
 
 * **1.2.3 Posting Content**
   * **1.2.3.1.** Users shall be able to share posts on communities.
