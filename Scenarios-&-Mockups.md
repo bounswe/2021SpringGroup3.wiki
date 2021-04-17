@@ -1,0 +1,1 @@
+* [ **Scenario & Mockup #1:** Creating Data Type](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%233:-Creating-Data-Type)
