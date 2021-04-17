@@ -1,5 +1,5 @@
 
-Do you prefer the term "community" or "group"?
+**_1._** Do you prefer the term "community" or "group"?
 * The word "community" is preferred.
 2. Does the user have to follow a community before posting content in that community?
 * True, but "joining" is preffered rather than "following".
