@@ -4,10 +4,13 @@
 
 **2.Does the user have to follow a community before posting content in that community?** 
 * True, but "joining" is preffered rather than "following".
+
 **3.Can the community creator prevent community members from posting content? (This means only the creator and the moderators can post.)** 
 * Community creator and moderators are able to warn or ban community members. Beyond that every community member can post.
-**4.** Should the users be able to send private messages to each other?
+
+**4. Should the users be able to send private messages to each other?**
 * Yes, users shall be able to send private messages.
+
 **5.** Should the community members be able to start voting to ban/mute other community members?
 * No, this will be reviewed on later versions.
 **6.** Do you have an aimed number of users to service simultaneously?  
