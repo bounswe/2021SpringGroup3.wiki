@@ -45,13 +45,17 @@
 
 ## Scenario & Mockup
 
-### Satoshi searched for the SUSHI coin community using the search bar. In the search results, Satoshi could not find any community related to the SUSHI coin.
-![](https://drive.google.com/file/d/1zGhyPR0YVtnrB2pJFe2yA9mb1RByGI6E/view?usp=sharing)
+### 1. Satoshi searched for the SUSHI coin community using the search bar. In the search results, Satoshi could not find any community related to the SUSHI coin.
+![SearchCommunity](https://github.com/bounswe/2021SpringGroup3/blob/master/images/1SearchCommunity.png)
 
-3. He decides to create the community himself.
-4. He presses the "Create a new community" button.
-5. He enters necessary information such as community name, explanation.
-6. He selects a picture for the community.
-7. He selects the community as public from public and private options. 
-8. Finally, he pressed the "Create" button to create the community.
-9. On the community home page, he presses the "Share" button to get a link for inviting his friends.
+### 2. He decides to create the community himself. He presses the "Create a new community" button.
+![HomePage](https://github.com/bounswe/2021SpringGroup3/blob/master/images/2HomePage.png)
+
+### 3. He enters necessary information such as community name, explanation. He selects the community as public from public and private options. 
+![CreateCommunity](https://github.com/bounswe/2021SpringGroup3/blob/master/images/3CreateCommunity.png)
+
+### 4. He selects a picture for the community. Finally, he pressed the "Create" button to create the community.
+![AddCommunityPicture](https://github.com/bounswe/2021SpringGroup3/blob/master/images/4AddCommunityPicture.png)
+
+### 5. On the community home page, he presses the "Share" button to get a link for inviting his friends.
+![ShareCommunity](https://github.com/bounswe/2021SpringGroup3/blob/master/images/5ShareCommunity.png)
