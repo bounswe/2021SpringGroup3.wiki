@@ -40,25 +40,28 @@
 ## Scenario & Mockup
 
 1. Enes opens the home page from the mobile application.
+
 <img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileHomePage.jpg">
-<br>
+
 2. Enes types "Fabiano Caruana" to search bar.
+
 <img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileSearchPage.jpg">
-<br>
+
 
 3. He sees the related users, public posts and communities as result.
+
 <img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileFilterPage1.jpg">
 
 4. Enes filters posts by "tournament" data type.
 5. Enes sorts filtered posts by date.
+
 <img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileFilterPage2.jpg">
 
-
 6. Enes sees the filtered search results.
+
 <img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileSearchPage2.jpg">
 
-
-
 7. He clicks on a tournament and sees its content and comments.
+
 <img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobilePost.jpg">
 
