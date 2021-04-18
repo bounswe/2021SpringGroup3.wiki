@@ -56,9 +56,19 @@
 * After this, users are going to be able to post pet adoption posts with the structure determined by Berkecan. 
 
 
+## Mockups
 
+### He sees the posts on Boğaziçi Community.
+![Posts](https://github.com/bounswe/2021SpringGroup3/blob/master/images/posts.png?raw=true)
 
+### He looks at the data types of the community.
+![Data Types](https://github.com/bounswe/2021SpringGroup3/blob/master/images/datatype.png?raw=true)
 
+### He creates "Pet Adoption" data type.
+![Create Data Type](https://github.com/bounswe/2021SpringGroup3/blob/master/images/create-datatype.png?raw=true)
+
+### He posts a "Pet Adoption" post with the new data type.
+![Post](https://github.com/bounswe/2021SpringGroup3/blob/master/images/pet-adoption-post.png?raw=true)
 
 
 
