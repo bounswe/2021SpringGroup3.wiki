@@ -41,14 +41,19 @@
 
 1. Enes opens the home page from the mobile application.
 ![1](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileHomePage.jpg)
+
 2. Enes types "Fabiano Caruana" to search bar.
 ![2](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileSearchPage.jpg)
+
 3. He sees the related users, public posts and communities as result.
 ![3](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileFilterPage1.jpg)
+
 4. Enes filters posts by "tournament" data type.
 5. Enes sorts filtered posts by date.
 ![45](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileFilterPage2.jpg)
+
 6. Enes sees the filtered search results.
 ![6](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileSearchPage2.jpg)
+
 7. He clicks on a tournament and sees its content and comments.
 ![7](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobilePost.jpg)
