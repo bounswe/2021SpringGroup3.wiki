@@ -18,8 +18,9 @@
 * **_Discussion:_** _A post that enables the exchange of information between users._
 * **_Downtime:_** _The time during which the IT system is unavailable for service._
 * **_Event:_** _An activity that will take place at a specific time and place._
-* **_Follow:_** _The action of subscribing to see other’s or community's posts and getting notifications about them._
+* **_Follow:_** _The action of subscribing to see other’s posts and getting notifications about them._
 * **_Home page:_** _An introductory page that contains trending posts._
+* **_Join:_** _The action of subscribing to see community's posts, get notifications about them, and post new content._
 * **_Notification:_** _The updates that are signaled to the user in some special cases like user interactions, upcoming events, etc._
 * **_Offensive:_** _The unacceptable acts of users in terms of violence or discrimination._
 * **_Password:_** _A string of characters to log into the application._  
