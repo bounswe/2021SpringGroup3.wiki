@@ -2,10 +2,10 @@
 **1. Do you prefer the term "community" or "group"?**
 * The word "community" is preferred.
 
-**2.Does the user have to follow a community before posting content in that community?** 
+**2. Does the user have to follow a community before posting content in that community?** 
 * True, but "joining" is preffered rather than "following".
 
-**3.Can the community creator prevent community members from posting content? (This means only the creator and the moderators can post.)** 
+**3. Can the community creator prevent community members from posting content? (This means only the creator and the moderators can post.)** 
 * Community creator and moderators are able to warn or ban community members. Beyond that every community member can post.
 
 **4. Should the users be able to send private messages to each other?**
