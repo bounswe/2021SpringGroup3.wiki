@@ -40,8 +40,7 @@
 ## Scenario & Mockup
 
 1. Enes opens the home page from the mobile application.
-<br>
-![1](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileHomePage.jpg?raw=true)
+<img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileHomePage.jpg">
 
 2. Enes types "Fabiano Caruana" to search bar.
 ![2](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileSearchPage.jpg)
