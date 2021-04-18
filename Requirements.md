@@ -173,15 +173,15 @@
 <details>
 <summary><strong>1.4. User Roles</strong></summary>
 
-* **1.4.1. Users**
-    * **1.4.1.1** Users shall complete the registration process as 1.1.1 implies.
-    * **1.4.1.2** Users shall be able to view public user-profiles and community content read-only. 
-    * **1.4.1.3** Users shall be able to use searching functionality.
-    * **1.4.1.4** Users shall be able to log in/log out as explained in 1.1.2.
-    * **1.4.1.5** Users shall be able to manage their accounts as 1.1.3 implies.
-    * **1.4.1.6** Users shall have a profile page as explained in 1.1.4.   
-    * **1.4.1.7** Users shall be able to follow public communities directly.
-    * **1.4.1.8** Users shall be able to send a request to join private communities.
+* **1.4.1. Common Users**
+    * **1.4.1.1** Common users shall complete the registration process as 1.1.1 implies.
+    * **1.4.1.2** Common users shall be able to view public user-profiles and community content read-only. 
+    * **1.4.1.3** Common users shall be able to use searching functionality.
+    * **1.4.1.4** Common users shall be able to log in/log out as explained in 1.1.2.
+    * **1.4.1.5** Common users shall be able to manage their accounts as 1.1.3 implies.
+    * **1.4.1.6** Common users shall have a profile page as explained in 1.1.4.   
+    * **1.4.1.7** Common users shall be able to follow public communities directly.
+    * **1.4.1.8** Common users shall be able to send a request to join private communities.
 
 * **1.4.2. Community Members**
     * **1.4.2.1** All features that are included in the 1.2.3 section are also for the community members.
