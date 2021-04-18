@@ -226,7 +226,8 @@
 * **2.2.2.** The system shall notify users when their posts get a like/dislike.
 * **2.2.3.** The system shall notify users when someone comments on their posts.
 * **2.2.4.** The system shall notify community moderators when a user requests to enter their private communities.
-
+* **2.2.5.** The system shall notify users when someone posts in a community they follow.
+* **2.2.6.** The system shall allow users to mute these notifications.
 </details>
 <br>
 
@@ -238,7 +239,8 @@
 * **2.3.3.** The system shall warn community moderators if a post gets a predefined amount of reports.
 * **2.3.4.** The system shall allow community moderators to pin a post.
 * **2.3.5.** The system shall highlight the posts in a community based on their popularity.
-
+* **2.3.6.** The system shall allow community moderators to create new data types.
+* **2.3.7.** The system shall not allow duplicate community names.
 </details>
 <br>
 
@@ -246,23 +248,23 @@
 <summary><strong>2.4. Searching / Filtering </strong></summary> 
 
 * **2.4.1.** The system shall have a semantic search mechanism.
-* **2.4.2.** The system shall allow users to filter other users by:
+* **2.4.2.** The system shall allow users to filter/sort other users by:
   * **2.4.2.1.** Number of followers
   * **2.4.2.2.** Their locations
   * **2.4.2.3.** Followed communities
-* **2.4.3.** The system shall allow users to filter communities by:
+* **2.4.3.** The system shall allow users to filter/sort communities by:
   * **2.4.3.1.** Number of followers
   * **2.4.3.2.** Number of posts
   * **2.4.3.3.** Popularity
   * **2.4.3.4.** Tags
-* **2.4.4.** The system shall allow users to filter posts by:
+* **2.4.4.** The system shall allow users to filter/sort posts by:
   * **2.4.4.1.** Number of likes
   * **2.4.4.2.** Number of comments
   * **2.4.4.3.** Date
-* **2.4.5.** The system shall allow users to filter comments by:
+  * **2.4.4.3.** Data type
+* **2.4.5.** The system shall allow users to filter/sort comments by:
   * **2.4.5.1.** Number of likes
   * **2.4.5.2.** Date
-
 </details>
 <br>
 
