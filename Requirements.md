@@ -173,39 +173,35 @@
 <details>
 <summary><strong>1.4. User Roles</strong></summary>
 
-* **1.4.1. Guest Users**
-  * **1.4.1.1** Guest user shall complete the registration process as 1.1.1 implies.
-  * **1.4.1.2.** Guest users shall be able to view public user-profiles and community content read-only. 
-  * **1.4.1.3.** Guest user shall be able to use searching functionality.
+* **1.4.1. Users**
+    * **1.4.1.1** Users shall complete the registration process as 1.1.1 implies.
+    * **1.4.1.2** Users shall be able to view public user-profiles and community content read-only. 
+    * **1.4.1.3** Users shall be able to use searching functionality.
+    * **1.4.1.4** Users shall be able to log in/log out as explained in 1.1.2.
+    * **1.4.1.5** Users shall be able to manage their accounts as 1.1.3 implies.
+    * **1.4.1.6** Users shall have a profile page as explained in 1.1.4.   
+    * **1.4.1.7** Users shall be able to follow public communities directly.
+    * **1.4.1.8** Users shall be able to send a request to join private communities.
 
-* **1.4.2. Registered Users**
-  * **1.4.2.1. Common Users** 
-    * **1.4.2.1.1** Common users shall be able to have all privileges of guest users.
-    * **1.4.2.1.2** Common users shall be able to login/logout as explained in 1.1.2.
-    * **1.4.2.1.3** Common users shall be able to manage their accounts as 1.1.3 implies.
-    * **1.4.2.1.4** Common users shall have a profile page as explained in 1.1.4.   
-    * **1.4.2.1.5** Common users shall be able to follow public communities directly.
-    * **1.4.2.1.6** Common users shall be able to send a request to join private communities.
+* **1.4.2. Community Members**
+    * **1.4.2.1** All features that are included in the 1.2.3 section are also for the community members.
 
-  * **1.4.2.2. Community Members**
-    * **1.4.2.2.1** All features that are included in the 1.2.3 section are also for the community members.
+* **1.4.3. Community Moderators**
+    * **1.4.1.3.1.** All features that are included in the 1.2.3 section are also for the community moderators.
+    * **1.4.1.3.2.** Community moderators shall be able to have all privileges of basic community members.
+    * **1.4.1.3.3.** Community Moderators shall be able to review reports.
+    * **1.4.1.3.4.** Community moderators shall be able to remove posts, comments, users from their communities. 
+    * **1.4.1.3.5.** Community moderators shall be able to open discussions.  
 
-  * **1.4.2.3. Community Moderators**
-    * **1.4.2.3.2.** All features that are included in the 1.2.3 section are also for the community moderators.
-    * **1.4.2.3.2.** Community moderators shall be able to have all privileges of basic community members.
-    * **1.4.2.3.3.** Community Moderators shall be able to review reports.
-    * **1.4.2.3.4.** Community moderators shall be able to remove posts, comments, users from their communities. 
-    * **1.4.2.3.5.** Community moderators shall be able to open discussions.  
+* **1.4.4. Community Creators**
+    * **1.4.1.4.1.** Community creators shall be able to have all privileges of community moderator.
+    * **1.4.1.4.2.** Community creators shall be able to assign a new moderator or remove existing moderators from their communities.
+    * **1.4.1.4.3.** Community creators shall be able to change community between public & private.
+    * **1.4.1.4.4.** Community creators shall be able to close their communities. 
 
-  * **1.4.2.4. Community Creators**
-    * **1.4.2.4.1.** Community creators shall be able to have all privileges of community moderator.
-    * **1.4.2.4.2.** Community creators shall be able to assign a new moderator or remove existing moderators from their communities.
-    * **1.4.2.4.3.** Community creators shall be able to change community between public & private.
-    * **1.4.2.4.4.** Community creators shall be able to close their communities. 
-
-* **1.4.3 Admin Users**
-  * **1.4.3.1.** Admin shall be able to have all privileges of community creators.
-  * **1.4.3.2.** Admin shall be able to delete communities and also delete/block users
+* **1.4.5 Admin Users**
+  * **1.4.5.1.** Admin shall be able to have all privileges of community creators.
+  * **1.4.5.2.** Admin shall be able to delete communities and also delete/block users
 </details>
 </ul>
 
