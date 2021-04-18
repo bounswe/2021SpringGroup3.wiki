@@ -44,6 +44,7 @@
 <img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileHomePage.jpg">
 
 <br>
+<br>
 
 * Enes types "Fabiano Caruana" to search bar.
 
