@@ -39,14 +39,13 @@
 
 ## Scenario & Mockup
 
-1. Enes opens the home page from the mobile application.
+* Enes opens the home page from the mobile application.
 
 <img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileHomePage.jpg">
 
-2. Enes types "Fabiano Caruana" to search bar.
+* Enes types "Fabiano Caruana" to search bar.
 
 <img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileSearchPage.jpg">
-
 
 3. He sees the related users, public posts and communities as result.
 
