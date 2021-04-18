@@ -1,7 +1,6 @@
-## Persona
-
 <img src="https://drive.google.com/uc?export=view&id=1ajJ87EG2mrmDaLnGyoY2f6M2PRpubU9b" height="300">
 
+## Persona
 
 * Enes Durak
 * 13 years old
@@ -30,6 +29,11 @@
 
 ## Acceptance Criteria
 
+* (1.3.1.1.) Users shall be able to search for other users' profiles as 2.4.1 implies.
+* (1.3.1.2.) Users shall be able to filter their search results on users' profiles as 2.4.2 implies.
+* (1.3.1.3.) Users shall be able to sort their search results.
+* (1.4.1.2.) Common users shall be able to view public user-profiles and community content read-only.
+* (1.4.1.3.) Common users shall be able to use searching functionality.
 
 ## Scenario & Mockup
 
