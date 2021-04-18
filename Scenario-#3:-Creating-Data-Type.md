@@ -67,7 +67,7 @@
 ### He creates "Pet Adoption" data type.
 ![Create Data Type](https://github.com/bounswe/2021SpringGroup3/blob/master/images/create-datatype.png?raw=true)
 
-### Now, he is able to post pet adoption posts with the structure that he created.
+### Now, all members are able to post pet adoption posts with the structure created by Berkecan.
 ![Post](https://github.com/bounswe/2021SpringGroup3/blob/master/images/pet-adoption-post.png?raw=true)
 
 
