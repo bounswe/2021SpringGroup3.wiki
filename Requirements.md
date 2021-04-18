@@ -212,7 +212,7 @@
 <summary><strong>2.1. Recommendation </strong></summary>
 
 
-* **2.1.1.** The system shall recommend communities and posts to users based on the communities they follow and the posts they like.
+* **2.1.1.** The system shall recommend communities and posts to users based on the communities they are member of and the posts they like.
 * **2.1.2.** The system shall provide trending posts and communities to users.
 * **2.1.3.** The system shall recommend the posts of followed users.
 * **2.1.4.** The system shall recommend the communities of followed users.
@@ -226,8 +226,8 @@
 * **2.2.1.** The system shall notify users when they get private messages.
 * **2.2.2.** The system shall notify users when their posts get a like/dislike.
 * **2.2.3.** The system shall notify users when someone comments on their posts.
-* **2.2.4.** The system shall notify community moderators when a user requests to enter their private communities.
-* **2.2.5.** The system shall notify users when someone posts in a community they follow.
+* **2.2.4.** The system shall notify community moderators when a user requests to join their private communities.
+* **2.2.5.** The system shall notify users when someone posts in a community they are member of.
 * **2.2.6.** The system shall allow users to mute these notifications.
 </details>
 <br>
@@ -252,9 +252,9 @@
 * **2.4.2.** The system shall allow users to filter/sort other users by:
   * **2.4.2.1.** Number of followers
   * **2.4.2.2.** Their locations
-  * **2.4.2.3.** Followed communities
+  * **2.4.2.3.** Their communities
 * **2.4.3.** The system shall allow users to filter/sort communities by:
-  * **2.4.3.1.** Number of followers
+  * **2.4.3.1.** Number of members
   * **2.4.3.2.** Number of posts
   * **2.4.3.3.** Popularity
   * **2.4.3.4.** Tags
