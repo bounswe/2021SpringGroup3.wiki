@@ -37,3 +37,10 @@
 * In the post creation screen, he selects the "Event" data type.
 * He fills out necessary information such as event name, time, location, description.
 * He clicks the "Share" button and completes creating his event post.
+
+## Search Community
+![Community](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Search%20Community.png)
+## Join Community
+![Join](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Join%20Community.png)
+## Create Post
+![Post](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Create%20Post.png)
