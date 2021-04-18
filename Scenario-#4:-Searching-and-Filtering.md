@@ -41,10 +41,10 @@
 
 1. Enes opens the home page from the mobile application.
 <img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileHomePage.jpg">
-
+<br>
 2. Enes types "Fabiano Caruana" to search bar.
 <img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileSearchPage.jpg">
-
+<br>
 
 3. He sees the related users, public posts and communities as result.
 <img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileFilterPage1.jpg">
