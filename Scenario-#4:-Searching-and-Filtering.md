@@ -49,18 +49,19 @@
 
 3. He sees the related users, public posts and communities as result.
 
-<img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileFilterPage1.jpg">
+![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileFilterPage1.jpg?raw=true)
 
 4. Enes filters posts by "tournament" data type.
 5. Enes sorts filtered posts by date.
 
-<img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileFilterPage2.jpg">
+![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileFilterPage2.jpg?raw=true)
 
 6. Enes sees the filtered search results.
 
-<img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileSearchPage2.jpg">
+![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileSearchPage2.jpg?raw=true)
 
 7. He clicks on a tournament and sees its content and comments.
 
-<img align="left" src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobilePost.jpg">
+![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobilePost.jpg?raw=true)
+
 
