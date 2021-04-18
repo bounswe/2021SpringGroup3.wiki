@@ -48,14 +48,14 @@
 ### 1. Satoshi searched for the SUSHI coin community using the search bar. In the search results, Satoshi could not find any community related to the SUSHI coin.
 ![SearchCommunity](https://github.com/bounswe/2021SpringGroup3/blob/master/images/1SearchCommunity.png)
 
-### 2. He decides to create the community himself. He presses the "Create a new community" button.
+### 2. He decides to create the community himself. He presses the "Create community" button.
 ![HomePage](https://github.com/bounswe/2021SpringGroup3/blob/master/images/2HomePage.png)
 
-### 3. He enters necessary information such as community name, explanation. He selects the community as public from public and private options. 
+### 3. He enters necessary information such as community name, description. He selects the community as public from the community types section. 
 ![CreateCommunity](https://github.com/bounswe/2021SpringGroup3/blob/master/images/3CreateCommunity.png)
 
-### 4. He selects a picture for the community. Finally, he pressed the "Create" button to create the community.
+### 4. He selects a picture for the community. Finally, he pressed the "Create Community" button to create the community.
 ![AddCommunityPicture](https://github.com/bounswe/2021SpringGroup3/blob/master/images/4AddCommunityPicture.png)
 
-### 5. On the community home page, he presses the "Share" button to get a link for inviting his friends.
+### 5. On the community home page, he presses the "Invite" button to get a link for inviting his friends.
 ![ShareCommunity](https://github.com/bounswe/2021SpringGroup3/blob/master/images/5ShareCommunity.png)
