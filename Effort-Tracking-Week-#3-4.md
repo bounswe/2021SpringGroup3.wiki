@@ -68,3 +68,17 @@ Date: 19.04.2021
 | Creating the template for mobile mockups with [Emre](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)| 30 mins | Discussion, Design |  
 | Creating the [mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%235:-Profile-Update#mockup) for [Scenario #5](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%235:-Profile-Update) that is about updating profile page. |  4 hours | Documentation, Design |
 | Review of the other mockups & scenarios | 30 mins | Review |
+
+
+## [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir)
+Date: 19.04.2021
+
+| Task | Duration | Type of Work |  
+| ------------- |:-------------:| -----:|
+| Participating to the [customer meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Meeting-%231) with our TA | 1.5 hours | Discussion |  
+| Participating to the [weekly meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%234) and deciding on the tasks | 1.5 hours | Discussion, Organization |  
+| Participating to the meeting with Bekir, Burak, Orhun and Zeynep to decide the main points of the scenarios | 1.5 hours | Discussion, Communication | 
+| Examining previous years' scenarios | 30 mins | Research |
+| Writing and documenting [Scenario #4](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%234:-Searching-and-Filtering) | 1.5 hours | Documentation, Design|  
+| Updating the [system requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#2-system-requirements) with Bekir and Ufuk | 30 mins | Documentation |  
+| Reviewing other mockups and scenarios, giving feedbacks | 45 mins | Review |
