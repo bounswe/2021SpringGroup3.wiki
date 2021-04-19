@@ -49,7 +49,7 @@
 <img src="https://drive.google.com/uc?export=view&id=108aZXL_okUfchUNODl0DwhRRHgh5Wtl0" height="400">
 
 ### 5. She notices that her profile is private and cannot be seen by other users who do not follow her. She clicks on public option and fix this.
-<img src="https://i.imgyukle.com/2021/04/19/OH8Fgc.png" height="400">
+<img src="https://drive.google.com/uc?export=view&id=1TsDlGVYmJsYNGkmaBNgY0wQ49ZgKJNHx" height="400">
 
 ### 6. She clicks on save changes and sees that she has successfully updated her profile.
 <img src="https://drive.google.com/uc?export=view&id=1kvuCx6e1paVUJM6RzOKU_kFmGgQkHn3h" height="400">
