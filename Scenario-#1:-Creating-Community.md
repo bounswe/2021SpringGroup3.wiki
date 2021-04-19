@@ -44,15 +44,15 @@
 * (1.2.2.3.) Users shall be able to invite their friends to the community.
 
 ## Scenario 
-* Satoshi searched for the SUSHI coin community using the search bar. 
-* In the search results, Satoshi could not find any community related to the SUSHI coin.
-* He decides to create the community himself.
-* He presses the "Create a new community" button.
-* He enters necessary information such as community name, description. 
-* He selects the community as public from the community types section. 
-* He selects a picture for the community.
-* Finally, he pressed the "Create" button to create the community.
-* On the community home page, he presses the "Invite" button to get a link for inviting his friends.
+1. Satoshi searched for the SUSHI coin community using the search bar. 
+2. In the search results, Satoshi could not find any community related to the SUSHI coin.
+3. He decides to create the community himself.
+4. He presses the "Create a new community" button.
+5. He enters necessary information such as community name, description. 
+6. He selects the community as public from the community types section. 
+7. He selects a picture for the community.
+8. Finally, he pressed the "Create" button to create the community.
+9. On the community home page, he presses the "Invite" button to get a link for inviting his friends.
 
 ## Mockup
 
