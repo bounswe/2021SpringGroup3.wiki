@@ -14,7 +14,7 @@ Date: 19.04.2021
 
 | Task | Duration | Type of Work |  
 | ------------- |:-------------:| -----:|
-| Participating in the customer meeting with our TA | 1.5 hours | Discussion |
+| Participating in the customer meeting we held with our TA. | 1.5 hours | Discussion |
 | Participating in the weekly meeting we held with the group decide on and distribute the tasks. | 1.5 hours | Discussion |
 | Meeting with [Halil](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar) and [Sevde](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sarıkaya) and creating the template for web mockups. | 1.5 hours | Discussion, Design |  
 | Creating the [mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%231:-Creating-Community#mockup) for [Scenario #1](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%231:-Creating-Community) that is about creating community. | 5 hours | Documentation, Design |
