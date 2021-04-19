@@ -61,16 +61,15 @@
 
 ![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileFilterPage1.jpg?raw=true)
 
-4. Enes filters posts by "tournament" data type.
-5. Enes sorts filtered posts by date.
+4. Enes filters posts by "tournament" data type. Enes sorts filtered posts by date.
 
 ![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileFilterPage2.jpg?raw=true)
 
-6. Enes sees the filtered search results.
+5. Enes sees the filtered search results.
 
 ![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileSearchPage2.jpg?raw=true)
 
-7. He clicks on a tournament and sees its content and comments.
+6. He clicks on a tournament and sees its content and comments.
 
 ![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobilePost.jpg?raw=true)
 
