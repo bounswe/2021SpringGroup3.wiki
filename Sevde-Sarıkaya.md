@@ -1,6 +1,6 @@
+<img src="https://drive.google.com/file/d/18eeATT4WDnSsKcQcgEE7MnrwM77avwaI/view?usp=sharing" height=300>  
 
 ## About 
-<img src="https://drive.google.com/file/d/18eeATT4WDnSsKcQcgEE7MnrwM77avwaI/view?usp=sharing" height=300>  
 
 ***
  Hello! I am Sevde, third-year Computer Engineering & Physics student at Boğaziçi University. I also work at Earth-ML lab (Earthquake detection with machine learning). 
