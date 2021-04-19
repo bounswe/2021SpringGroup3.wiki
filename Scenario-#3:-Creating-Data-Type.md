@@ -45,18 +45,18 @@
 
 ## Scenario & Mockup  
 
-* Berkecan opens the page of Boğaziçi Community.  
-* He encounters many random pet adoption posts.  
-* He looks at the data types of the community and sees that there is no pet adoption category.  
-* He clicks to "Create data type" button.
-* He enters the name of new data type.  
-* He enters attribute names for the data type which are type, age, and location of the pet and adoption status (permanent/temporary/etc.) for example.
-* He also selects number of images in pet adoption posts.  
-* Then he clicks to "Create" button.
-* After this, users are going to be able to post pet adoption posts with the structure determined by Berkecan. 
+1. Berkecan opens the page of Boğaziçi Community.  
+2. He encounters many random pet adoption posts.  
+3. He looks at the data types of the community and sees that there is no pet adoption category.  
+4. He clicks to "Create data type" button.
+5. He enters the name of new data type.  
+6. He enters attribute names for the data type which are type, age, and location of the pet and adoption status (permanent/temporary/etc.) for example.
+7. He also selects number of images in pet adoption posts.  
+8. Then he clicks to "Create" button.
+9. After this, users are going to be able to post pet adoption posts with the structure determined by Berkecan. 
 
 
-## Mockups
+## Mockup
 
 ### He sees the posts on Boğaziçi Community.
 ![Posts](https://github.com/bounswe/2021SpringGroup3/blob/master/images/posts.png?raw=true)
