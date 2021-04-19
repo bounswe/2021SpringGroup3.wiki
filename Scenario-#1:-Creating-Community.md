@@ -9,6 +9,7 @@
 * Computer Engineer
 * Interested in Cryptocurrencies
 * Sushi lover
+* User
 
 
 ## Story
