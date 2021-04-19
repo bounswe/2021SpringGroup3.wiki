@@ -54,7 +54,7 @@
 * Finally, he pressed the "Create" button to create the community.
 * On the community home page, he presses the "Invite" button to get a link for inviting his friends.
 
-## Mockup
+## Mockups
 
 ### 1. Satoshi searched for the SUSHI coin community using the search bar. In the search results, Satoshi could not find any community related to the SUSHI coin.
 ![SearchCommunity](https://github.com/bounswe/2021SpringGroup3/blob/master/images/1SearchCommunity.png)
