@@ -34,4 +34,14 @@ Date: 19.04.2021
 | Updating [glossary](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) to meet updated requirements after customer meeting. | 30 minutes | Documentation |  
 | Reviewing mockups and giving feedbacks. | 30 minutes | Communication, Review |
 
+## [Bekir Keldal](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal)
+Date: 19.04.2021
 
+| Task | Duration | Type of Work |  
+| ------------- |:-------------:| -----:|
+| Participating in the [customer meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Meeting-%231) with our TA. | 1.5 hours | Discussion |  
+| Participating in our [weekly meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%234) to discuss about this week's tasks. | 1.5 hours | Discussion, Organization |  
+| Participating in the meeting with Burak, Orhun, Kıymet and Zeynep to decide the main points of the scenarios. | 1.5 hours | Discussion, Communication | 
+| Writing and documenting [Scenario #5](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%235:-Profile-Update).| 1.5 hours | Documentation, Design|  
+| Updating the [system requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#2-system-requirements) with Kıymet and Ufuk according to the customer meeting.| 30 mins | Documentation |  
+| Reviewing other mockups and scenarios. | 45 mins | Review |
