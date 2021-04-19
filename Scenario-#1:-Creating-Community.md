@@ -43,7 +43,9 @@
 * (1.2.6.4.) Users shall be able to set the privacy of the community as public or private.
 * (1.2.2.3.) Users shall be able to invite their friends to the community.
 
-## Scenario & Mockup
+## Scenario 
+
+## Mockup
 
 ### 1. Satoshi searched for the SUSHI coin community using the search bar. In the search results, Satoshi could not find any community related to the SUSHI coin.
 ![SearchCommunity](https://github.com/bounswe/2021SpringGroup3/blob/master/images/1SearchCommunity.png)
