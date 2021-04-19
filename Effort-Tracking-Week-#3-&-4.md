@@ -94,8 +94,8 @@ Date: 19.04.2021
 | Documented feedbacks we got from the customer at [customer meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Meeting-%231) according to the notes taken by [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z). | 1 hour | Documentation | 
 | Decided and created the first template for mobile mockups with [Kutay](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran). | 30 mins | Discussion, Organization | 
 | Created the [mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%234:-Searching-and-Filtering#mockup) for [User Scenario #4](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%234:-Searching-and-Filtering) written by [Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir) | 4 hours | Documentation, Presentation, Design |
-| Reviewed [user scenarios and mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenarios-&-Mockups) documented by group members | 1 hour | Revision, Discussion |
-| Reviewed and updated [requirements page](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) according to the feedback taken by customer at the customer meeting | 30 minutes | Documentation, Revision |
+| Reviewed [user scenarios and mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenarios-&-Mockups) documented by group members | 1 hour | Review, Discussion |
+| Reviewed and updated [requirements page](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) according to the feedback taken by customer at the customer meeting | 30 minutes | Documentation, Review |
 
 ## [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z)
 Date: 19.04.2021 
