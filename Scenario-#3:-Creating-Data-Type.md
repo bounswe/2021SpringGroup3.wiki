@@ -43,7 +43,7 @@
 
 
 
-## Scenario & Mockup  
+## Scenario 
 
 1. Berkecan opens the page of Boğaziçi Community.  
 2. He encounters many random pet adoption posts.  
@@ -58,16 +58,20 @@
 
 ## Mockup
 
-### He sees the posts on Boğaziçi Community.
+1. He sees the posts on Boğaziçi Community.  
+
 ![Posts](https://github.com/bounswe/2021SpringGroup3/blob/master/images/posts.png?raw=true)
 
-### He looks at the data types of the community.
+2. He looks at the data types of the community.  
+
 ![Data Types](https://github.com/bounswe/2021SpringGroup3/blob/master/images/datatype.png?raw=true)
 
-### He creates "Pet Adoption" data type.
+3. He creates "Pet Adoption" data type.  
+
 ![Create Data Type](https://github.com/bounswe/2021SpringGroup3/blob/master/images/create-datatype.png?raw=true)
 
-### Now, all members are able to post pet adoption posts with the structure created by Berkecan.
+4. Now, all members are able to post pet adoption posts with the structure created by Berkecan.  
+
 ![Post](https://github.com/bounswe/2021SpringGroup3/blob/master/images/pet-adoption-post.png?raw=true)
 
 
