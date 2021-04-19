@@ -28,22 +28,28 @@
 * 1.1.4.3. Users shall be able to add their personal information to their profiles pages.
 * 1.1.4.4. Users shall be able to edit the content of their profile pages.
 * 1.1.4.5. Users shall be able to set their profiles as public or private to other users.
-
-## Scenario & Mockup
-1. Afet opens her profile page from the mobile application.
+## Scenario
+* Afet opens her profile page from the mobile application.
+* She clicks on edit profile.
+* She clicks on "Add a Photo" and adds her profile photo in PNG format.
+* She enters her date of birth and personal information including her teaching experience.
+* She notices that her profile is private and cannot be seen by other users who do not follow her. She clicks on public option and fix this.
+* She clicks on save changes and sees that she has successfully updated her profile.
+## Mockup
+### 1. Afet opens her profile page from the mobile application.
 <img src="https://drive.google.com/uc?export=view&id=1H69aRNOUMlkKslCWHmC6v0kC43vxEFAN" height="400">
 
-2. She clicks on edit profile.
+### 2. She clicks on edit profile.
 <img src="https://drive.google.com/uc?export=view&id=19mQlUrpvAG6U37IpP-ezj9arEUfxlFkG" height="400">
 
-3. She clicks on "Add a Photo" and adds her profile photo in PNG format.
+### 3. She clicks on "Add a Photo" and adds her profile photo in PNG format.
 <img src="https://drive.google.com/uc?export=view&id=1OqHdcnQmuseKm5po4FL5IzyBYWiV-hMt" height="400">
 
-4. She enters her date of birth and personal information including her teaching experience. 
+### 4. She enters her date of birth and personal information including her teaching experience. 
 <img src="https://drive.google.com/uc?export=view&id=108aZXL_okUfchUNODl0DwhRRHgh5Wtl0" height="400">
 
-5. She notices that her profile is private and cannot be seen by other users who do not follow her. She clicks on public option and fix this.
+### 5. She notices that her profile is private and cannot be seen by other users who do not follow her. She clicks on public option and fix this.
 <img src="https://drive.google.com/uc?export=view&id=1TsDlGVYmJsYNGkmaBNgY0wQ49ZgKJNHx" height="400">
 
-6. She clicks on save changes and sees that she has successfully updated her profile.
+### 6. She clicks on save changes and sees that she has successfully updated her profile.
 <img src="https://drive.google.com/uc?export=view&id=1kvuCx6e1paVUJM6RzOKU_kFmGgQkHn3h" height="400">
