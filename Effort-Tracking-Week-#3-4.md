@@ -45,3 +45,16 @@ Date: 19.04.2021
 | Writing and documenting [Scenario #5](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%235:-Profile-Update).| 1.5 hours | Documentation, Design|  
 | Updating the [system requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#2-system-requirements) with Kıymet and Ufuk according to the customer meeting.| 30 mins | Documentation |  
 | Reviewing other mockups and scenarios. | 45 mins | Review |
+
+
+## [Halil Baydar](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar)
+Date: 19.04.2021
+| Task | Duration | Type of Work |  
+| ------------- |:-------------:| -----:|
+| Participating in the [weekly meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%234) to distribute the tasks for this week. | 1.5 hours | Discussion, Communication | 
+| Participating in the [Client Meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Meeting-%231) to clarify the unclear parts of the project. | 1.5 hours | Discussion, Communication | 
+| Meeting with the mockup team in order to make a decision which platform should be selected and create a template of mockups for consistency | 1.5 hours | Discussion, Communication, Creation|
+| I took the notes of the weekly meeting | 1.5 hours | Documentation |
+| Documenting the [weekly notes](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%234) | 45 minutes | Documentation | 
+| Drawing the [Create Post](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%232:-Posting-Content) mockup with the draw.io | 3 hours | Design |
+| Opening issueses about [aking note of the client meeting](https://github.com/bounswe/2021SpringGroup3/issues/35), [Mockup: Search & Filter](https://github.com/bounswe/2021SpringGroup3/issues/48), [Mockup: Profile Update](https://github.com/bounswe/2021SpringGroup3/issues/49), and [Preparation of documentation regarding the feedback of the client meeting](https://github.com/bounswe/2021SpringGroup3/issues/36)
