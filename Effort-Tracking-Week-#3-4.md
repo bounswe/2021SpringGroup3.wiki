@@ -65,7 +65,7 @@ Date: 19.04.2021
 | Task | Duration | Type of Work |  
 | ------------- |:-------------:| -----:|
 | Participating to the [weekly meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%234) to distribute the tasks for this week.| 1.5 hours | Discussion |
-| Creating the template for mobile mockups with [Emre].(https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)| 30 mins | Discussion, Design |  
+| Creating the template for mobile mockups with [Emre](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz).| 30 mins | Discussion, Design |  
 | Creating the [mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%235:-Profile-Update#mockup) for [Scenario #5](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%235:-Profile-Update) that is about updating profile page. |  4 hours | Documentation, Design |
 | Researching on previous years' mobile mockups. | 30 mins | Research |
 | Review of the other mockups & scenarios prepared by group members. | 30 mins | Review |
