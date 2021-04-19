@@ -266,6 +266,12 @@
 * **2.4.5.** The system shall allow users to filter/sort comments by:
   * **2.4.5.1.** Number of likes
   * **2.4.5.2.** Date
+* **2.4.6.** The system shall categorize search results as:
+  * **2.4.6.1.** Best results
+  * **2.4.6.2.** Communities
+  * **2.4.6.3.** Users
+  * **2.4.6.4.** Posts
+
 </details>
 <br>
 
