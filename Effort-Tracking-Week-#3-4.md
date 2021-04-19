@@ -58,3 +58,13 @@ Date: 19.04.2021
 | Documenting the [weekly notes](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%234) | 45 minutes | Documentation | 
 | Drawing the [Create Post](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%232:-Posting-Content) mockup with the draw.io | 3 hours | Design |
 | Opening issueses about [taking note of the client meeting](https://github.com/bounswe/2021SpringGroup3/issues/35), [Mockup: Search & Filter](https://github.com/bounswe/2021SpringGroup3/issues/48), [Mockup: Profile Update](https://github.com/bounswe/2021SpringGroup3/issues/49), and [Preparation of documentation regarding the feedback of the client meeting](https://github.com/bounswe/2021SpringGroup3/issues/36)
+
+## [Kutay Saran](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran)
+Date: 19.04.2021
+
+| Task | Duration | Type of Work |  
+| ------------- |:-------------:| -----:|
+| Participating to the [weekly meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%234) to distribute the tasks for this week.| 1.5 hours | Discussion |
+| Creating the template for mobile mockups with [Emre](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)| 30 mins | Discussion, Design |  
+| Creating the [mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%235:-Profile-Update#mockup) for [Scenario #5](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%235:-Profile-Update) that is about updating profile page. |  4 hours | Documentation, Design |
+| Review of the other mockups & scenarios | 30 mins | Review |
