@@ -47,7 +47,7 @@
 ## Scenario 
 1. Satoshi searched for the SUSHI coin community using the search bar. 
 2. In the search results, Satoshi could not find any community related to the SUSHI coin.
-3. He decides to create the community himself.
+3. He decides to create the community himself to discuss the future of the SUSHI coin and hear the news about it.
 4. He presses the "Create a new community" button.
 5. He enters necessary information such as community name, description. 
 6. He selects the community as public from the community types section. 
