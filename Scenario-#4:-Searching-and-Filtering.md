@@ -37,7 +37,16 @@
 * (1.4.1.2.) Common users shall be able to view public user-profiles and community content read-only.
 * (1.4.1.3.) Common users shall be able to use searching functionality.
 
-## Scenario & Mockup
+## Scenario
+
+1. Enes opens the home page from the mobile application.
+2. Enes types "Fabiano Caruana" to search bar.
+3. He sees the related users, public posts and communities as result.
+4. Enes filters posts by "tournament" data type.
+5. Enes sorts filtered posts by date.
+6. He clicks on a tournament and sees its content and comments.
+
+## Mockup
 
 1. Enes opens the home page from the mobile application.
 
