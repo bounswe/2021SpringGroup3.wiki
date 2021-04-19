@@ -82,3 +82,16 @@ Date: 19.04.2021
 | Writing and documenting [Scenario #4](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%234:-Searching-and-Filtering) | 1.5 hours | Documentation, Design|  
 | Updating the [system requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements#2-system-requirements) with Bekir and Ufuk | 30 mins | Documentation |  
 | Reviewing other mockups and scenarios, giving feedbacks | 45 mins | Review |
+
+## [Emre Yılmaz](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
+Date: 19.04.2021 
+
+| Task | Duration | Type of Work |
+| ------------- |:-------------:| -----:|
+| Attended [weekly meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%234). Discussed and distrubuted tasks. | 1.5 hours | Discussion, Organization |
+| Attended [customer meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Meeting-%231) and discussed topics and got feedback from the customer. | 1.5 hours | Discussion, Communication |
+| Documented feedbacks we got from the customer at [customer meeting](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Meeting-%231) according to the notes taken by [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z). | 1 hour | Documentation | 
+| Decided and created the first template for mobile mockups with [Kutay](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran). | 30 mins | Discussion, Organization | 
+| Created the [mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%234:-Searching-and-Filtering#mockup) for [User Scenario #4](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%234:-Searching-and-Filtering) written by [Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir) | 4 hours | Documentation, Presentation, Design |
+| Reviewed [user scenarios and mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenarios-&-Mockups) documented by group members | 1 hour | Revision, Discussion |
+| Reviewed and updated [requirements page](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) according to the feedback taken by customer at the customer meeting | 30 minutes | Documentation, Revision |
