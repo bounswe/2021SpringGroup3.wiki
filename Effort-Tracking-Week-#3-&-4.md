@@ -96,3 +96,23 @@ Date: 19.04.2021
 | Created the [mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%234:-Searching-and-Filtering#mockup) for [User Scenario #4](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%234:-Searching-and-Filtering) written by [Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir) | 4 hours | Documentation, Presentation, Design |
 | Reviewed [user scenarios and mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenarios-&-Mockups) documented by group members | 1 hour | Revision, Discussion |
 | Reviewed and updated [requirements page](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) according to the feedback taken by customer at the customer meeting | 30 minutes | Documentation, Revision |
+
+## [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z)
+Date: 19.04.2021 
+
+| Task | Duration | Type of Work |  
+| ------------- |:-------------:| -----:|
+| Participating in the Customer Meeting to clarify the unclear parts about the project and taking notes during the meeting. | 1.5 hours | Discussion, Communication |  
+| Participating in our weekly meeting to distribute the tasks for this week. | 1.5 hours | Discussion, Organization |  
+| Participating in meeting with the Bekir, Burak, Kıymet, and Orhun to decide on the main of the scenarios. | 1.5 hours | Discussion, Communication | 
+| Designing and documenting details of [Scenario #1](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%231:-Creating-Community).| 2 hours | Documentation, Design|  
+| Updating [glossary](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) based on the feedback from the customer meeting. | 30 minutes | Documentation |
+| Updating [user requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) based on the feedback from the customer meeting. | 1 hour | Documentation |
+| Creating new [hierarchy schema](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) for the user roles based on the feedback from the customer meeting. | 20 minutes | Documentation |
+| Reviewing other scenarios, mockups, and requirements; giving feedbacks. | 45 minutes | Communication, Review |
+| Opening issues about [organizing customer meeting](https://github.com/bounswe/2021SpringGroup3/issues/34), [updating system requirements](https://github.com/bounswe/2021SpringGroup3/issues/40), [Mockup: Creating Community](https://github.com/bounswe/2021SpringGroup3/issues/40), and [Mockup:Posting Content](https://github.com/bounswe/2021SpringGroup3/issues/43) | 15 minutes | Issuing |
+
+
+
+
+
