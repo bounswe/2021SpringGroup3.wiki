@@ -112,7 +112,17 @@ Date: 19.04.2021
 | Reviewing other scenarios, mockups, and requirements; giving feedbacks. | 45 minutes | Communication, Review |
 | Opening issues about [organizing customer meeting](https://github.com/bounswe/2021SpringGroup3/issues/34), [updating system requirements](https://github.com/bounswe/2021SpringGroup3/issues/40), [Mockup: Creating Community](https://github.com/bounswe/2021SpringGroup3/issues/40), and [Mockup:Posting Content](https://github.com/bounswe/2021SpringGroup3/issues/43) | 15 minutes | Issuing |
 
+## [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
+Date: 21.04.2021
 
+| Task | Duration | Type of Work |  
+| ------------- |:-------------:| -----:|
+| Attending the customer meeting with our TA to ask our customer questions and receive feedback. | 1.5 hours | Discussion |
+| Attending the weekly meeting to distribute the tasks. | 1.5 hours | Discussion |
+| Attending the "Scenarios" team meeting to discuss the general structures of scenarios. | 1.5 hours | Discussion |
+| Documenting and uploading [my own scenario](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%232:-Posting-Content). | 45 minutes | Design, Documentation |
+| Updating the "Community" section of the "[User Requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)". | 45 minutes | Documentation |
+| Reviewing material related to the issues I created. | 30 minutes | Review |
 
 
 
