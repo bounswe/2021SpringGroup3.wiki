@@ -89,16 +89,9 @@
     * **1.1.4.7.4.** Posts
   
 
-</details>
-<br>
+* **1.1.5. Home**
+* **1.1.5.1.** Users shall filter, search and view trending posts on the home page.
 
-<details>
-<summary><strong>2.5. Home </strong></summary>
-
-* **2.5.1.** Users shall filter, search and view trending posts on the home page.
-
-</details>
-<br>
 
 
 <details>
