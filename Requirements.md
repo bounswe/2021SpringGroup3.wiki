@@ -130,7 +130,6 @@
 * **1.2.5 Reporting**
   * **1.2.5.1.** Users shall be able to report offensive & inappropriate posts.
   * **1.2.5.2.** Users shall be able to report offensive & inappropriate comments.
-  * **1.2.5.3.** Users shall be able to 
 
 * **1.2.6 Creating**
   * **1.2.6.1.** Users shall be able to create a community with a unique community name.
@@ -148,7 +147,7 @@
 * **1.3.1. Search & Filter**
   * **1.3.1.1.** Users shall be able to search for other users' profiles as **2.4.1** implies.
   * **1.3.1.2.** Users shall be able to filter their search results on users' profiles as **2.4.2** implies. 
-  * **1.3.1.3.** Users shall be able to sort their search results (Needed to ask).
+  * **1.3.1.3.** Users shall be able to sort their search results.
   * **1.3.1.4.** Users shall be able to choose to view other users' profiles which are listed as search results.
 
 * **1.3.2. Profile View & Follow**
