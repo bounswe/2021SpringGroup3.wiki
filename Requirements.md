@@ -166,9 +166,9 @@
     * **1.3.3.1.1** Users should get notifications when they got messages from other users as **2.2.1** implies. 
   * **1.3.3.2** Users shall be able to block other users to restrict them from sending messages to them.
 
-* **1.3.4. Reporting**
-* **1.3.4.1** Users shall be able to report other users who are behaving inappropriately.
-* **1.3.4.2** Users shall be able to report community creators and moderators. 
+* **1.3.4. Reporting**  
+  * **1.3.4.1** Users shall be able to report other users who are behaving inappropriately.
+  * **1.3.4.2** Users shall be able to report community creators and moderators. 
 
 </details>
 <br>
