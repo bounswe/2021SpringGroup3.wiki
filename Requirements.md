@@ -90,8 +90,9 @@
   
 
 * **1.1.5. Home**
-* **1.1.5.1.** Users shall filter, search and view trending posts on the home page.
-
+  * **1.1.5.1.** Users shall filter, search and view trending posts on the home page.
+</details>
+<br>
 
 
 <details>
@@ -236,10 +237,9 @@
 * **2.3.1.** The system shall disable users if they try to perform unauthorized actions.
 * **2.3.2.** The system shall allow community members to organize an event.
 * **2.3.3.** The system shall warn community moderators if a post gets a predefined amount of reports.
-* **2.3.4.** The system shall allow community moderators to pin a post.
-* **2.3.5.** The system shall highlight the posts in a community based on their popularity.
-* **2.3.6.** The system shall allow community moderators to create new data types.
-* **2.3.7.** The system shall not allow duplicate community names.
+* **2.3.4.** The system shall highlight the posts in a community based on their popularity.
+* **2.3.5.** The system shall allow community moderators to create new data types.
+* **2.3.6.** The system shall not allow duplicate community names.
 </details>
 <br>
 
@@ -255,8 +255,10 @@
 
 </details>
 <br>
+
 <details>
 <summary><strong>2.5. Security </strong></summary> 
+
 * **2.5.1.** In the case of a log in attempt from a different device, system should send a verification code to the e-mail address of the account owner.  
 * **2.5.2.** In the case of a password change attempt, system should send a verification code to the e-mail address of the account owner.
 
