@@ -9,9 +9,8 @@
 * **_Comment:_** _Text written by a user under a post._
 * **_Common User:_** _A registered user who has access to basic functionalities of the system without even joining a community._
 * **_Community:_** _A hub for sharing information among a group of members that have a common interest._
-* **_Community Creator:_** _A person who has created a community._
 * **_Community Member:_** _A person who is a member of a community._
-* **_Community Moderator:_** _A person responsible for moderating the community._
+* **_Community Moderator:_** _A person who is the creator of the community or assigned by the moderator of the community and responsible for moderating the community._
 * **_Copyright content:_** _The content that needs to be protected from replication of its original properties._
 * **_Database:_** _The structured set of data keeping everything about our application._ 
 * **_Data type:_** _The format and structure of posts about various topics in communities._
@@ -190,7 +189,7 @@
     * **1.4.2.1.** Community members shall be able to have all the privileges of a common user.
     * **1.4.2.2.** Community members shall be able to post content as explained in the 1.2.3 section except 1.2.3.3.
 
-* **1.4.3. Community Moderators&Creators**  
+* **1.4.3. Community Moderators**  
     * **1.4.3.1.** Community moderators shall be able to have all privileges of community members.
     * **1.4.3.2.** Community moderators shall be able to create data types as explained in 1.2.3.3.
     * **1.4.3.3.** Community moderators shall be able to review reports.
