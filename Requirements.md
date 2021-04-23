@@ -62,8 +62,6 @@
 
 * **1.1.1. Registration**
   * **1.1.1.1.** Users shall register by providing a valid username, e-mail address, and password.
-    * **1.1.1.1.1.** Valid password shall consist of 8-16 alphanumeric characters.
-    * **1.1.1.1.2.** Valid usernames and emails shall be unique.
   * **1.1.1.2.** After completing step 1.1.1.1, users shall validate their e-mail addresses to complete the registration process.
   * **1.1.1.3.** Users should also be able to join with their Google or Facebook accounts.
 
@@ -95,6 +93,15 @@
 <br>
 
 <details>
+<summary><strong>2.5. Home </strong></summary>
+
+* **2.5.1.** Users shall filter, search and view trending posts on the home page.
+
+</details>
+<br>
+
+
+<details>
 <summary><strong>1.2. Community </strong></summary>
 
 * **1.2.1 Search & Filter**
@@ -112,17 +119,12 @@
 
 * **1.2.3 Posting Content**
   * **1.2.3.1.** Users shall be able to share posts on communities.
-    * **1.2.3.1.1.** Users shall be able to select a data type for their posts.
-    * **1.2.3.1.2.** Users shall be able to include images in posts.
-    * **1.2.3.1.3.** Users shall be able to include links in posts.
-    * **1.2.3.1.4.** Users shall be able to include paragraphs in posts.
-  * **1.2.3.2.** Users shall be able to organize events on communities.
-    * **1.2.3.2.1.** Users shall provide event information such as time, location, description and requirements.
-  * **1.2.3.3.** Users shall be able to join discussions on communities.
-  * **1.2.3.4.** Users shall be able to add tags to their posts.
-  * **1.2.3.5.** Users shall be able to create new data types.
-    * **1.2.3.5.1.** Users shall be able to define multiple attributes for data types.
-  * **1.2.3.6.** Users shall be able to see data types that exist in a community as a list.
+    * **1.2.3.1.1.** Users shall be able to select a data type for their posts such as events, discussions, etc.
+    * **1.2.3.1.2.** Users shall be able to include content such as images, links, text, etc. in posts.
+  * **1.2.3.2.** Users shall be able to add tags to their posts.
+  * **1.2.3.3.** Users shall be able to create new data types.
+    * **1.2.3.3.1.** Users shall be able to define multiple attributes for data types.
+  * **1.2.3.4.** Users shall be able to see data types that exist in a community as a list.
 
 * **1.2.4 Liking & Commenting**
   * **1.2.4.1.** Users shall be able to comment on posts.
@@ -134,6 +136,7 @@
 * **1.2.5 Reporting**
   * **1.2.5.1.** Users shall be able to report offensive & inappropriate posts.
   * **1.2.5.2.** Users shall be able to report offensive & inappropriate comments.
+  * **1.2.5.3.** Users shall be able to 
 
 * **1.2.6 Creating**
   * **1.2.6.1.** Users shall be able to create a community with a unique community name.
@@ -158,15 +161,21 @@
   * **1.3.2.1.** Users shall be able to view other users' private profiles which they follow and other users' public profiles.  
   * **1.3.2.2.** Users shall be able to choose to follow other users' public profiles.
     * **1.3.2.2.1** Users who have public profiles should get notifications when they are followed by other users.
-  * **1.3.2.3.** Users shall be able to send request to other users who has private profiles, to follow their profiles.
+  * **1.3.2.3.** Users shall be able to send a request to other users who has private profiles, to follow their profiles.
     * **1.3.2.3.1** Users who have private profiles should get notifications when they are requested to get followed by other users.
   * **1.3.2.4.** Users shall be able to unfollow users which they follow already.
   * **1.3.2.5.** Users shall be able to block other users to restrict them from seeing their profiles and following their profiles.
+  * **1.3.2.6.** Users shall be able to block other users to avoid seeing their posts and profiles.
+  * **1.3.2.7.** Users shall be able to mute other users to avoid seeing their posts and receiving notifications about them without unfollowing them.
 
 * **1.3.3.Private Messaging**
   * **1.3.3.1** Users shall be able to message other users.
-    * **1.3.3.1.1** Users should get notifications when they got message from other users as **2.2.1** implies. 
-  * **1.3.3.2** Users shall be able block other users to restrict them from sending message to them.
+    * **1.3.3.1.1** Users should get notifications when they got messages from other users as **2.2.1** implies. 
+  * **1.3.3.2** Users shall be able to block other users to restrict them from sending messages to them.
+
+* **1.3.4. Reporting**
+* **1.3.4.1** Users shall be able to report other users who are behaving inappropriately.
+* **1.3.4.2** Users shall be able to report community creators and moderators. 
 
 </details>
 <br>
@@ -185,22 +194,19 @@
     * **1.4.1.8** Common users shall be able to send a request to join private communities.
 
 * **1.4.2. Community Members**
-    * **1.4.2.1** All features that are included in the 1.2.3 section are also for the community members.
+    * **1.4.2.1.** Community members shall be able to have all the privileges of a common user.
+    * **1.4.2.2.** Community members shall be able to post content as explained in the 1.2.3 section except 1.2.3.3.
 
-* **1.4.3. Community Moderators**
-    * **1.4.1.3.1.** All features that are included in the 1.2.3 section are also for the community moderators.
-    * **1.4.1.3.2.** Community moderators shall be able to have all privileges of basic community members.
-    * **1.4.1.3.3.** Community Moderators shall be able to review reports.
-    * **1.4.1.3.4.** Community moderators shall be able to remove posts, comments, users from their communities. 
-    * **1.4.1.3.5.** Community moderators shall be able to open discussions.  
+* **1.4.3. Community Moderators&Creators**  
+    * **1.4.3.1.** Community moderators shall be able to have all privileges of community members.
+    * **1.4.3.2.** Community moderators shall be able to create data types as explained in 1.2.3.3.
+    * **1.4.3.3.** Community moderators shall be able to review reports.
+    * **1.4.3.4.** Community moderators shall be able to remove posts, comments, users from their communities.
+    * **1.4.4.2.** Community moderators shall be able to assign a new moderator.
+    * **1.4.4.3.** Community moderators shall be able to change the community between public & private.
+    * **1.4.4.4.** Community moderators shall be able to close their communities. 
 
-* **1.4.4. Community Creators**
-    * **1.4.1.4.1.** Community creators shall be able to have all privileges of community moderator.
-    * **1.4.1.4.2.** Community creators shall be able to assign a new moderator or remove existing moderators from their communities.
-    * **1.4.1.4.3.** Community creators shall be able to change community between public & private.
-    * **1.4.1.4.4.** Community creators shall be able to close their communities. 
-
-* **1.4.5 Admin Users**
+* **1.4.4 Admin Users**
   * **1.4.5.1.** Admin shall be able to have all privileges of community creators.
   * **1.4.5.2.** Admin shall be able to delete communities and also delete/block users
 </details>
@@ -227,8 +233,7 @@
 * **2.2.2.** The system shall notify users when their posts get a like/dislike.
 * **2.2.3.** The system shall notify users when someone comments on their posts.
 * **2.2.4.** The system shall notify community moderators when a user requests to join their private communities.
-* **2.2.5.** The system shall notify users when someone posts in a community they are member of.
-* **2.2.6.** The system shall allow users to mute these notifications.
+* **2.2.5.** The system shall notify users when someone posts in a community they are a member of.
 </details>
 <br>
 
@@ -249,36 +254,18 @@
 <summary><strong>2.4. Searching / Filtering </strong></summary> 
 
 * **2.4.1.** The system shall have a semantic search mechanism.
-* **2.4.2.** The system shall allow users to filter/sort other users by:
-  * **2.4.2.1.** Number of followers
-  * **2.4.2.2.** Their locations
-  * **2.4.2.3.** Their communities
-* **2.4.3.** The system shall allow users to filter/sort communities by:
-  * **2.4.3.1.** Number of members
-  * **2.4.3.2.** Number of posts
-  * **2.4.3.3.** Popularity
-  * **2.4.3.4.** Tags
-* **2.4.4.** The system shall allow users to filter/sort posts by:
-  * **2.4.4.1.** Number of likes
-  * **2.4.4.2.** Number of comments
-  * **2.4.4.3.** Date
-  * **2.4.4.3.** Data type
-* **2.4.5.** The system shall allow users to filter/sort comments by:
-  * **2.4.5.1.** Number of likes
-  * **2.4.5.2.** Date
-* **2.4.6.** The system shall categorize search results as:
-  * **2.4.6.1.** Best results
-  * **2.4.6.2.** Communities
-  * **2.4.6.3.** Users
-  * **2.4.6.4.** Posts
+* **2.4.2.** The system shall allow users to filter/sort other users by number of followers, their locations and their communities.
+* **2.4.3.** The system shall allow users to filter/sort communities by number of members, number of posts, popularity and tags.
+* **2.4.4.** The system shall allow users to filter/sort posts by number of likes, number of comments, date and data type.
+* **2.4.5.** The system shall allow users to filter/sort comments by number of likes and date.
+* **2.4.6.** The system shall categorize search results as best results, communities, users and posts.
 
 </details>
 <br>
-
 <details>
-<summary><strong>2.5. Home Page </strong></summary>
-
-* **2.5.1.** The system shall show a search bar, tabs and trending posts in the home page.
+<summary><strong>2.5. Security </strong></summary> 
+* **2.5.1.** In the case of a log in attempt from a different device, system should send a verification code to the e-mail address of the account owner.  
+* **2.5.2.** In the case of a password change attempt, system should send a verification code to the e-mail address of the account owner.
 
 </details>
 <br>
@@ -287,15 +274,13 @@
 
 ## Non-Functional Requirements
 <ul>
+
 <details>
 <summary><strong>3.1. Security </strong></summary>  
 
 * **3.1.1.** User names and e-mails for registrations shall be valid and unique for each user.  
 * **3.1.2.** Passwords shall be 8-16 characters long and must not contain special characters.  
-* **3.1.3.** Passwords shall be encrypted with [SHA-256](https://en.wikipedia.org/wiki/SHA-2) before being stored in database.  
-* **3.1.4.** Database system shall be protected against cyber-attacks.  
-* **3.1.5.** In the case of a log in attempt from a different device, a verification code should be sent to the e-mail address of the account owner.  
-* **3.1.6.** In the case of a password change attempt, a verification code should be sent to the e-mail address of the account owner.
+* **3.1.3.** Passwords shall be encrypted with [SHA-256](https://en.wikipedia.org/wiki/SHA-2) before being stored in a database.  
 
 </details>
 <br>
@@ -316,7 +301,7 @@
 
 * **3.3.1.** Respond times shall not exceed 3 seconds.  
 * **3.3.2.** If an error occurs, the problem should be fixed within an hour.  
-* **3.3.3.** Downtime occurance shall not be more than once in a month.  
+* **3.3.3.** Downtime occurrence shall not be more than once in a month.  
 * **3.3.4.** The platform shall support up to 10000 simultaneous users. This number should be scalable when necessary.  
 
 </details>
@@ -325,10 +310,9 @@
 <details>
 <summary><strong>3.4. Accessibility and Availability </strong></summary> 
 
-* **3.4.1.** System shall be accessed via Android based mobile application.  
-* **3.4.2.** System shall be accessed via web application which is supported by modern web browsers such as Chrome, Firefox, Opera and Safari.  
-* **3.4.3.** Platform should support English language.  
-* **3.4.4.** Platform should support all [ASCII](https://en.wikipedia.org/wiki/ASCII) symbols and Turkish symbols.
+* **3.4.1.** System shall be accessed via Android based mobile application and web application compatible with modern browsers.  
+* **3.4.2.** Platform should support the English language.  
+* **3.4.3.** Platform should support all [ASCII](https://en.wikipedia.org/wiki/ASCII) symbols and Turkish symbols.
 
 </details>
 <br>
