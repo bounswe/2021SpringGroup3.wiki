@@ -48,7 +48,7 @@
 
 
 <p align="center">
-  <img src=https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserRoles.PNG width="700" title="hover text">
+  <img src=https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserRoles.png width="700" title="hover text">
 <\p>
 
 
