@@ -20,7 +20,7 @@
 * **_Follow:_** _The action of subscribing to see other’s posts and getting notifications about them._
 * **_Home page:_** _An introductory page that contains trending posts, posts of followed users/communities etc._
 * **_Join:_** _The action of subscribing to see community's posts, get notifications about them, and post new content._
-* **_Mute:_**_Partially blocking another user to avoid seeing his new posts in home page or getting notifications from him without ending the following relation._
+* **_Mute:_** _Partially blocking another user to avoid seeing his new posts in home page or getting notifications from him without ending the following relation._
 * **_Notification:_** _The updates that are signaled to the user in some special cases like user interactions, upcoming events, etc._
 * **_Offensive:_** _The unacceptable acts of users in terms of violence or discrimination._
 * **_Password:_** _A string of characters to log into the application._  
