@@ -164,7 +164,7 @@
 
 * **1.3.4. Reporting**  
   * **1.3.4.1** Users shall be able to report other users who are behaving inappropriately.
-  * **1.3.4.2** Users shall be able to report community creators and moderators. 
+  * **1.3.4.2** Users shall be able to report community moderators. 
 
 </details>
 <br>
@@ -196,7 +196,7 @@
     * **1.4.4.4.** Community moderators shall be able to close their communities. 
 
 * **1.4.4 Admin Users**
-  * **1.4.5.1.** Admin shall be able to have all privileges of community creators.
+  * **1.4.5.1.** Admin shall be able to have all privileges of community moderators.
   * **1.4.5.2.** Admin shall be able to delete communities and also delete/block users
 </details>
 </ul>
