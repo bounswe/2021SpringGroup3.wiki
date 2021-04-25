@@ -19,10 +19,12 @@ We are a group of junior Computer Engineering students taking CMPE 352 (Fundamen
 * [Abdurrahman Emre Yılmaz](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
 
 ## :computer: Project Details :bulb:
+* [Customer Meetings](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Meetings)
 * [Domain Analysis](https://github.com/bounswe/2021SpringGroup3/wiki/Domain-Analysis)
+* [Questions](https://github.com/bounswe/2021SpringGroup3/wiki/Questions)
 * [Requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)
-* [Customer Meetings](https://github.com/bounswe/2021SpringGroup3/wiki/Questions)
 * [Scenarios & Mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenarios-&-Mockups)
+
 
 <a name="effortTracking"/>
 
