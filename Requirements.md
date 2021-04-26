@@ -179,7 +179,7 @@
     * **1.4.1.4** Common users shall be able to log in/log out as explained in 1.1.2.
     * **1.4.1.5** Common users shall be able to manage their accounts as 1.1.3 implies.
     * **1.4.1.6** Common users shall have a profile page as explained in 1.1.4.   
-    * **1.4.1.7** Common users shall be able to follow public communities directly.
+    * **1.4.1.7** Common users shall be able to join public communities directly.
     * **1.4.1.8** Common users shall be able to send a request to join private communities.
 
 * **1.4.2. Community Members**
