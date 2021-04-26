@@ -86,7 +86,7 @@
   
 
 * **1.1.5. Home**
-  * **1.1.5.1.** Users shall filter, search and view trending posts on the home page.
+  * **1.1.5.1.** Users shall filter, search and view posts of related communities on the home page.
 </details>
 <br>
 
@@ -231,10 +231,9 @@
 
 * **2.3.1.** The system shall disable users if they try to perform unauthorized actions.
 * **2.3.2.** The system shall allow community members to organize an event.
-* **2.3.3.** The system shall warn community moderators if a post gets a predefined amount of reports.
-* **2.3.4.** The system shall highlight the posts in a community based on their popularity.
-* **2.3.5.** The system shall allow community moderators to create new data types.
-* **2.3.6.** The system shall not allow duplicate community names.
+* **2.3.3.** The system shall highlight the posts in a community based on their popularity.
+* **2.3.4.** The system shall allow community moderators to create new data types.
+* **2.3.5.** The system shall not allow duplicate community names.
 </details>
 <br>
 
