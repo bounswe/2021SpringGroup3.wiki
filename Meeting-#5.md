@@ -34,8 +34,8 @@ Date | Starting Time | Duration |Platform | Note Taker
 | Meeting | Time |  
 | --- | --- |
 | Class Diagram Meeting |  22.04.2021 22:00 |
-| Customer Meeting | 23.05.2021 11.59 |
-| Use Case Diagram Meeting | 23.05.2021 21:30 |
+| Customer Meeting | 23.04.2021 11.59 |
+| Use Case Diagram Meeting | 23.04.2021 21:30 |
 
 
 ## Action Items
