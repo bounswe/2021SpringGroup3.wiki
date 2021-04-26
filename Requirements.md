@@ -79,10 +79,10 @@
   * **1.1.4.1.** Users shall have a profile page. 
   * **1.1.4.2.** Users shall have their usernames and default grey picture on their profile pages.
   * **1.1.4.3.** Users shall be able to add profile pictures to their profile pages. 
-  * **1.1.4.4.** Users shall be able to add their personal information such as names, surnames, and birthdays to their profile pages.
+  * **1.1.4.4.** Users shall be able to add their personal information such as bio and birthdays to their profile pages.
   * **1.1.4.5.** Users shall be able to edit the content of their profile pages.
   * **1.1.4.6.** Users shall have public profiles as default.
-  * **1.1.4.7.** Users shall be able to change the privacy setting (public or private) of their birthdays, profile pictures, and posts.
+  * **1.1.4.7.** Users shall be able to change the privacy setting (public or private) of their birthdays, profile pictures, and bio.
   
 
 * **1.1.5. Home**
