@@ -1,0 +1,1 @@
+![Use Case](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Diagrams/Use%20Case%20Diagram.png)
