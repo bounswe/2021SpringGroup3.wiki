@@ -6,6 +6,11 @@
 * [Scenarios & Mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenarios-&-Mockups)
 * [Questions](https://github.com/bounswe/2021SpringGroup3/wiki/Questions)
 * [Customer Meetings](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Meetings)
+
+### Design
+* [Class Diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams)
+* [Use Case Diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram)
   
 ### Meetings
 * [Meeting #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
