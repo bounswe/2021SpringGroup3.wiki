@@ -3,3 +3,6 @@
 
 ## Message
 ![Message](https://lucid.app/publicSegments/view/f18bad5d-2bb2-49c2-b680-f591b181aeb1/image.png)
+
+## Report Comment
+![Report Comment](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Diagrams/Report%20Comment%20Diagram.png)
