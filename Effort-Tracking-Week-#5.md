@@ -69,3 +69,4 @@ Date:27.04.2021
 | Meeting with the [class diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) team to decide on the relationship between classes and distribute tasks. | 1 hour | Discussion, Organization, Design |
 | Writing the fields and functions of classes in our [class diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) that were assigned to me. (Post related classes) | 3 hours | Design |
 | Creating the [sequence diagram for "Posting Content"](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams#10-post-content) | 2.5 hours | Design |
+| Participating in meeting for reviewing [class](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) and [use case](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) diagrams. | 2 hours | Discussion, Design |
