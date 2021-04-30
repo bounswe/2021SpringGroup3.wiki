@@ -19,6 +19,8 @@
 ## 8. Search Community
 ![Search Community](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Diagrams/Search%20Sequence%20Diagram.png)
 
-
-## Report Comment
+## 9. Report Comment
 ![Report Comment](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Diagrams/Report%20Comment%20Diagram.png)
+
+## 10. Post Content
+![Post Content](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Diagrams/Sequence%20Diagram_%20Post%20Content.png)
