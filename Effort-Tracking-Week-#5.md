@@ -50,6 +50,8 @@ Date:27.04.2021
 
 
 ## [Halil Baydar](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar)
+
+Date:27.04.2021
 | Task | Duration | Type of work | 
 | --- | --- | --- |
 | Participating in our weekly meeting to distribute tasks. | 1.5 hours | Discussion, Organization |
@@ -61,6 +63,8 @@ Date:27.04.2021
 
 
 ## [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan)
+
+Date:27.04.2021
 | Task | Duration | Type of work | 
 | --- | --- | --- |
 | Participating in the weekly meeting to discuss and distribute tasks. | 1.5 hours | Discussion, Organization |
