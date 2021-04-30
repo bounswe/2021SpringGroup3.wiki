@@ -87,6 +87,3 @@ Date:27.04.2021
 | Drawing some parts of the [use case](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) branches (Login, Logout, Reset Password, Registration, Delete Account.) | 1 hour | Design, Documentation | 
 | Reviewing the class and use case diagrams, giving feedbacks accordingly | 30 mins | Review |
 | Participating in meeting for reviewing [class](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) and [use case](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) diagrams. | 2 hours | Discussion, Design |
-| Designing the [sequence diagram for "Change Notifications"](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams#3change-notifications) | 1 hour | Design, Documentation |
-| Documentation of the meeting notes on GitHub | 45 mins | Documentation, Organization |
-
