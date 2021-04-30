@@ -102,3 +102,20 @@ Date: 30.04.2021
 | Filling out my part of the [class diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) with necessary fields and methods | 45 minutes | Design |
 | Participating in the meeting for reviewing class & use case diagrams | 2 hours | Discussion, Design |
 | Creating a [sequence diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams#9-report-comment) about "reporting a comment" | 45 minutes | Design | 
+
+## [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z)
+
+Date:27.04.2021
+| Task | Duration | Type of Work |
+| --- | ---- | ---- |
+| Participating in the weekly group meeting | 1.5 hours | Discussion, Communication |
+| Participating in the customer meeting and taking notes during the meeting | 1.5 hours | Discussion |
+| Organizing customer meeting notes and documenting customer meeting 1| 40 minutes | Documentation |
+| Reviewing and updating requirements | 30 minutes | Review, Documentation |
+| Participating in the class diagram meeting to determine the necessary classes | 1 hour | Discussion, Design |
+| Participating in the class diagram meeting to determine the relationship between classes and distributing them| 1,5 hour | Discussion, Organization, Design |
+| Filling fields and methods of classes (especially User, CommonUser, Admin, AccountManager) | 2 hours | Design, Documentation |
+| Reviewing and updating fields and methods of all classes with class diagram team | 1,5 hour | Discussion, Documentation, Design |
+| Participating in the group meeting to review class and use case diagrams, distribute sequence diagrams | 2 hours | Review, Discussion, Design |  
+| Updating glossary | 30 minutes | Documentation |
+| Meeting with TA to ask questions and get feedback| 1,5 hour | Discussion|
