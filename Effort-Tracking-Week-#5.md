@@ -58,3 +58,14 @@ Date:27.04.2021
 | Drawing the use case [diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) for a part which is on me | 2 hours | Design |
 | Drawing the message [channel](https://lucid.app/publicSegments/view/449a82c9-eab2-46b8-9477-2f23861f24ba/image.png) | 2 hours | Design |
 | Documenting the responsibility assignment matrix (RAM) | 1 hour | Documenting | 
+
+
+## [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan)
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Participating in the weekly meeting to discuss and distribute tasks. | 1.5 hours | Discussion, Organization |
+| Participating in the meeting with our TA to ask our questions and get feedback. | 1.5 hours | Discussion |
+| Meeting with the [class diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) team and determine the classes required. | 1 hour | Discussion, Design |
+| Meeting with the [class diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) team to decide on the relationship between classes and distribute tasks. | 1 hour | Discussion, Organization, Design |
+| Writing the fields and functions of classes in our [class diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) that were assigned to me. (Post related classes) | 3 hours | Design |
+| Creating the [sequence diagram for "Posting Content"](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams#10-post-content) | 2.5 hours | Design |
