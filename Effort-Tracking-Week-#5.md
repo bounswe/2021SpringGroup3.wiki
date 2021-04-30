@@ -57,4 +57,4 @@ Date:27.04.2021
 | Participating in the use case diagram meeting to discuss the main points | 1.5 hours | Discussion, Design |
 | Drawing the use case [diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) for a part which is on me | 2 hours | Design |
 | Drawing the message [channel](https://lucid.app/publicSegments/view/449a82c9-eab2-46b8-9477-2f23861f24ba/image.png) | 2 hours | Design |
-| Documenting Table of Work Done by Each Member | 1 hours | Documenting | 
+| Documenting the responsibility assignment matrix (RAM) | 1 hours | Documenting | 
