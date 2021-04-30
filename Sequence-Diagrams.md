@@ -24,3 +24,6 @@
 
 ## 10. Post Content
 ![Post Content](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Diagrams/Sequence%20Diagram_%20Post%20Content.png)
+
+## 11. Edit Profile Page
+![Edit Profile Page](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Diagrams/Profile%20Update.png)
