@@ -38,3 +38,14 @@ Date: 27.04.2021
 | Participating in the meeting for review of use case and class diagrams | 1 hour | Discussion | 
 | Working on use case diagram | 1 hour | Design |
 
+## [Kutay Saran](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran)
+
+Date:27.04.2021
+| Task | Duration | Type of Work |
+| --- | ---- | ---- |
+| Participating to the weekly meeting | 1.5 hours | Discussion, Communication |
+| Participating to use case diagram meeting | 1.5 hours | Discussion, Design|
+| Drawing use case branches for Community Moderator | 1.5 hours | Documentation,Design|
+| Reviewing class and use case diagrams with the group | 2 hours | Discussion, Design |
+
+
