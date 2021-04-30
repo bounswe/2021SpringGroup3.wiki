@@ -24,7 +24,9 @@ We are a group of junior Computer Engineering students taking CMPE 352 (Fundamen
 * [Questions](https://github.com/bounswe/2021SpringGroup3/wiki/Questions)
 * [Requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)
 * [Scenarios & Mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenarios-&-Mockups)
-
+* [Class Diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams)
+* [Use Case Diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram)
 
 <a name="effortTracking"/>
 
