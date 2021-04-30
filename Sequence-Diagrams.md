@@ -4,6 +4,9 @@
 ## 2.Registration
 ![Registration](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Diagrams/SequenceDiagram_Registration.png)
 
+## 3.Change Notifications
+![Notification](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Diagrams/Sequence_Diagram_Notification.png?raw=true)
+
 ## 5. Like Post
 ![Like Post](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Diagrams/Cmpe352%20Sequence%20Diagram%20Like%20Post.png)
 
