@@ -12,3 +12,17 @@ Date: 27.04.2021
 | Updating glossary to cover updated requirements | 30 minutes | Documentation |
 | Meeting with group to review [class](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) and [use case](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) diagrams and discussing inconsistencies | 2 hours | Discussion, Design |
 | Meeting with TA to ask questions about use cases and getting feedback about diagrams | 1.5 hours | Discussion |
+
+## [Kıymet Akdemir]()
+
+Date:27.04.2021
+| Task | Duration | Type of Work |
+| --- | ---- | ---- |
+| Participating to the weekly meeting | 1.5 hours | Discussion, Communication |
+| Participating to the customer meeting | 1.5 hours | Discussion |
+| Documentation of Customer Meeting 2 | 40 minutes | Documentation |
+| Meeting to update requirements according to feedback | 30 minutes | Documentation |
+| Meeting to discuss and determining the classes of class diagram | 1 hour | Discussion, Design |
+| Meeting to determine the relations of class diagram and distributing classes | 1 hour | Discussion, Organization, Design |
+| Filling attributes and methods of classes that assigned to me | 40 minutes | Design |
+| Participating to meeting for reviewing class and use case diagrams with all team members | 2 hours | Discussion, Design |
