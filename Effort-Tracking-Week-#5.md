@@ -1,6 +1,6 @@
 ## [Orhun Görkem](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem)
 
-Date: 29.04.2021
+Date: 27.04.2021
 
 | Task | Duration | Type of Work |
 | --- | ---- | ---- |
