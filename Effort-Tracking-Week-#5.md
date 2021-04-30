@@ -10,5 +10,5 @@ Date: 27.04.2021
 | Meeting with TA to get feedback about requirements | 1.5 hours | Discussion |  
 | Meeting to update requirements according to feedback | 30 minutes | Documentation |
 | Updating glossary to cover updated requirements | 30 minutes | Documentation |
-| Meeting with group to review class and use case diagrams and discussing inconsistencies | 2 hours | Discussion, Design |
+| Meeting with group to review [class](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) and [use case](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) diagrams and discussing inconsistencies | 2 hours | Discussion, Design |
 | Meeting with TA to ask questions about use cases and getting feedback about diagrams | 1.5 hours | Discussion |
