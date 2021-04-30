@@ -74,3 +74,19 @@ Date:27.04.2021
 | Writing the fields and functions of classes in our [class diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) that were assigned to me. (Post related classes) | 3 hours | Design |
 | Creating the [sequence diagram for "Posting Content"](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams#10-post-content) | 2.5 hours | Design |
 | Participating in meeting for reviewing [class](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) and [use case](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) diagrams. | 2 hours | Discussion, Design |
+
+
+## [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sarıkaya)
+
+Date:27.04.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Participating in the weekly meeting to discuss and distribute tasks. | 1.5 hours | Discussion, Organization |
+| Participating in the meeting with our TA to ask our questions and get feedback about requirements. | 1.5 hours | Discussion |
+| Participating in the meeting with use case diagram team to decide our structure and distribute the parts. | 1.5 hour | Discussion, Design |
+| Drawing some parts of the [use case](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) branches (Login, Logout, Reset Password, Registration, Delete Account.) | 1 hour | Design, Documentation | 
+| Reviewing the class and use case diagrams, giving feedbacks accordingly | 30 mins | Review |
+| Participating in meeting for reviewing [class](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) and [use case](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) diagrams. | 2 hours | Discussion, Design |
+| Designing the [sequence diagram for "Change Notifications"](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams#3change-notifications) | 1 hour | Design, Documentation |
+| Documentation of the meeting notes on GitHub | 45 mins | Documentation, Organization |
+
