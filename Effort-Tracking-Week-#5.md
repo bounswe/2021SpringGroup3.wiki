@@ -26,3 +26,15 @@ Date:27.04.2021
 | Meeting to determine the relations of class diagram and distributing classes | 1 hour | Discussion, Organization, Design |
 | Filling attributes and methods of classes that assigned to me | 40 minutes | Design |
 | Participating to meeting for reviewing class and use case diagrams with all team members | 2 hours | Discussion, Design |
+
+## [Bekir Keldal]()
+
+Date: 27.04.2021
+| Task | Duration | Type of Work |
+| --- | ---- | ---- |
+| Participating in our weekly meeting to discuss about tasks. | 1.5 hours | Discussion, Organization |
+| Participating in the meeting with our TA to get feedback about requirements | 1.5 hours | Discussion |
+| Participating in the use case diagram meeting to discuss the main points | 1.5 hours | Discussion, Design |
+| Participating in the meeting for review of use case and class diagrams | 1 hour | Discussion | 
+| Working on use case diagram | 1 hour | Design |
+
