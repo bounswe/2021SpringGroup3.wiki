@@ -13,7 +13,7 @@ Date: 27.04.2021
 | Meeting with group to review [class](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) and [use case](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) diagrams and discussing inconsistencies | 2 hours | Discussion, Design |
 | Meeting with TA to ask questions about use cases and getting feedback about diagrams | 1.5 hours | Discussion |
 
-## [Kıymet Akdemir]()
+## [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir)
 
 Date:27.04.2021
 | Task | Duration | Type of Work |
