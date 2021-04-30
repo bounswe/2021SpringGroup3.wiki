@@ -87,3 +87,18 @@ Date:27.04.2021
 | Drawing some parts of the [use case](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) branches (Login, Logout, Reset Password, Registration, Delete Account.) | 1 hour | Design, Documentation | 
 | Reviewing the class and use case diagrams, giving feedbacks accordingly | 30 mins | Review |
 | Participating in meeting for reviewing [class](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) and [use case](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) diagrams. | 2 hours | Discussion, Design |
+
+
+## [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
+
+Date: 30.04.2021
+
+| Task | Duration | Type of Work |
+| --- | ---- | ---- |
+| Participating in the weekly meeting | 1.5 hours | Discussion, Communication | 
+| Participating in the customer meeting | 1.5 hours | Discussion | 
+| Participating in the class diagram meeting #1 to determine the classes | 1 hour | Discussion, Design |
+| Participating in the class diagram meeting #2 to review the relations between the classes | 1 hour | Discussion, Design |
+| Filling out my part of the [class diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) with necessary fields and methods | 45 minutes | Design |
+| Participating in the meeting for reviewing class & use case diagrams | 2 hours | Discussion, Design |
+| Creating a [sequence diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams#9-report-comment) about "reporting a comment" | 45 minutes | Design | 
