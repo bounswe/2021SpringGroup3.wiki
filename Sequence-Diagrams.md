@@ -1,3 +1,5 @@
+## 5. Like Post
+![Like Post](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Diagrams/Cmpe352%20Sequence%20Diagram%20Like%20Post.png)
 ## 7. Create Data Type
 ![Create Data Type](https://github.com/bounswe/2021SpringGroup3/blob/master/images/Diagrams/SequenceDiagram_CreateDataType.png)
 
