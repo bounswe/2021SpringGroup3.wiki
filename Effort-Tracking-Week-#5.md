@@ -23,8 +23,9 @@ Date:27.04.2021
 | Documentation of notes of meeting with our TA as [Customer Meeting 2](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Meetings) | 40 minutes | Documentation |
 | Meeting to update requirements according to feedback | 30 minutes | Documentation |
 | Meeting to discuss and determining the classes of [class diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) | 1 hour | Discussion, Design |
-| Meeting to determine the relations of class diagram and distributing classes | 1 hour | Discussion, Organization, Design |
+| Meeting to determine the relations of class diagram and distributing classes | 1.5 hour | Discussion, Organization, Design |
 | Filling attributes and methods of classes that assigned to me | 40 minutes | Design |
+| Reviewing and updating fields and methods of all classes with the class diagram team | 1,5 hour | Discussion, Documentation, Design |
 | Participating to meeting for reviewing [class](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) and [use case](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) diagrams with all team members | 2 hours | Discussion, Design |
 
 ## [Bekir Keldal]()
