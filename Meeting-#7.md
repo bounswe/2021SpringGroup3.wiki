@@ -11,7 +11,7 @@ Date | Starting Time | Duration |Platform | Note Taker
 
 ## Agenda
 1. Review of milestone deliverables
-2. Project plan details
+2. Project plan details(selecting tool(libre/teamgannt)
 3. Name/Logo?
 
 ## Discussion
