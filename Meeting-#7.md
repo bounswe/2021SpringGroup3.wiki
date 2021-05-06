@@ -13,6 +13,7 @@ Date | Starting Time | Duration |Platform | Note Taker
 1. Review of milestone deliverables
 2. Project plan details(selecting tool(libre/teamgannt)
 3. Name/Logo?
+4. Effort for tuesday
 
 ## Discussion
 
