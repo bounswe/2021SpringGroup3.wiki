@@ -28,6 +28,9 @@ We are a group of junior Computer Engineering students taking CMPE 352 (Fundamen
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams)
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram)
 
+## Project Plan
+* [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/2021SpringGroup3/wiki/Responsibility-Assignment-Matrix-(RAM))
+
 <a name="effortTracking"/>
 
 ## :chart: Effort Tracking :chart:
