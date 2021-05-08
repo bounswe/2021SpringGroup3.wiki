@@ -1,0 +1,1 @@
+![RAM](https://github.com/bounswe/2021SpringGroup3/blob/master/images/ram.jpg)
