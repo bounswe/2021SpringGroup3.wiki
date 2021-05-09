@@ -22,3 +22,16 @@ Date:08.05.2021
 | Extracting the past works for the project plan  | 15 mins | Documentation |
 | Creating the project plan for the tasks we’ve done so far with [Orhun](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-Görkem) and [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/İrem-Zeynep-Alagöz) | 2 hours | Discussion, Documentation |
 
+
+## [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan)
+
+Date:08.05.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Participating in the weekly meeting to discuss and distribute tasks | 1 hour | Discussion, Organization |
+| Observing milestone reports of past projects | 30 mins | Research |  
+| Preparing a template for our milestone report which helped us to merge our wok together | 45 mins | Documentation, Organization |
+| Writing the "Mowing Forward" section of our milestone report | 1 hour | Documentation |
+
+
+
