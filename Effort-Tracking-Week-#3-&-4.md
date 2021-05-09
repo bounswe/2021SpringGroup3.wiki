@@ -57,7 +57,7 @@ Date: 19.04.2021
 | I took the notes of the weekly meeting | 1.5 hours | Documentation |
 | Documenting the [weekly notes](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%234) | 45 minutes | Documentation | 
 | Drawing the [Create Post](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%232:-Posting-Content) mockup with the draw.io | 3 hours | Design |
-| Opening issueses about [taking note of the client meeting](https://github.com/bounswe/2021SpringGroup3/issues/35), [Mockup: Search & Filter](https://github.com/bounswe/2021SpringGroup3/issues/48), [Mockup: Profile Update](https://github.com/bounswe/2021SpringGroup3/issues/49), and [Preparation of documentation regarding the feedback of the client meeting](https://github.com/bounswe/2021SpringGroup3/issues/36) | 10 minutes | Organization |
+| Opening issues about [taking note of the client meeting](https://github.com/bounswe/2021SpringGroup3/issues/35), [Mockup: Search & Filter](https://github.com/bounswe/2021SpringGroup3/issues/48), [Mockup: Profile Update](https://github.com/bounswe/2021SpringGroup3/issues/49), and [Preparation of documentation regarding the feedback of the client meeting](https://github.com/bounswe/2021SpringGroup3/issues/36) | 10 minutes | Organization |
 
 ## [Kutay Saran](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran)
 Date: 19.04.2021
