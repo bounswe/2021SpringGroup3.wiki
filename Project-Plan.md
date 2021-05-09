@@ -1,3 +1,6 @@
+You can find the pod file [here](https://github.com/bounswe/2021SpringGroup3/blob/master/Group%203%20Plan.pod).  
+
+
 ![img1](https://github.com/bounswe/2021SpringGroup3/blob/master/images/ProjectPlan/projectplan1.png)
 ![img2](https://github.com/bounswe/2021SpringGroup3/blob/master/images/ProjectPlan/projectplan2.png)
 ![img3](https://github.com/bounswe/2021SpringGroup3/blob/master/images/ProjectPlan/projectplan3.png)
