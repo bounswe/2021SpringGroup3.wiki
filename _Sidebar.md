@@ -9,6 +9,7 @@
 
 ### Project Plan
 * [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/2021SpringGroup3/wiki/Responsibility-Assignment-Matrix-(RAM))
+* [Project Plan](https://github.com/bounswe/2021SpringGroup3/wiki/Project-Plan)
 
 ### Design
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram)
