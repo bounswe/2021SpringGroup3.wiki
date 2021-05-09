@@ -30,7 +30,7 @@ Date:08.05.2021
 | --- | --- | --- |
 | Participating in the weekly meeting to discuss and distribute tasks | 1 hour | Discussion, Organization |
 | Observing milestone reports of past projects | 30 mins | Research |  
-| Preparing a template for our milestone report to merge our work together | 45 mins | Documentation, Organization |
+| Preparing a template for milestone report to merge our work together | 45 mins | Documentation, Organization |
 | Writing the "Mowing Forward" section of our milestone report | 1 hour | Documentation |
 
 
