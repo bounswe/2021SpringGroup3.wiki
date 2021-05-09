@@ -15,7 +15,10 @@
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams)
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram)
-  
+
+### Milestones
+* [CMPE352 Milestone Report 1](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/CMPE%20352%20Milestone%20Report1.pdf)
+
 ### Meetings
 * [Meeting #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
 * [Meeting #2](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%232)
