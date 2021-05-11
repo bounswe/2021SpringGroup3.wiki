@@ -38,11 +38,11 @@ Date: 07.04.2021
 
 | Task | Duration | Type of Work |  
 | ------------- |:-------------:| -----:|
-| Updating use case diagram according to feedback. | 1 hour | Design, Documentation | 
-| Drawing sequence diagram for creating data types | 2 hours | Design, Documentation |
+| Updating [use case diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Use-Case-Diagram) according to feedback | 1 hour | Design, Documentation | 
+| Drawing [sequence diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams) for creating data types | 2 hours | Design, Documentation |
 | Meeting with group to talk about milestone report | 1 hour | Communication, Discussion |
-| Preparing the project plan until milestone 1 | 2.5 hours | Documentation |
-| Filling the project status in milestone report | 1 hour | Documentation |
+| Preparing the [project plan](https://github.com/bounswe/2021SpringGroup3/wiki/Project-Plan) until milestone 1 | 2.5 hours | Documentation |
+| Filling the project status in [milestone report](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/CMPE%20352%20Milestone%20Report1.pdf) | 1 hour | Documentation |
 
 
 
