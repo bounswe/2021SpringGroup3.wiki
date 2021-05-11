@@ -30,6 +30,7 @@ We are a group of junior Computer Engineering students taking CMPE 352 (Fundamen
 
 ## Project Plan
 * [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/2021SpringGroup3/wiki/Responsibility-Assignment-Matrix-(RAM))
+* [Project Plan](https://github.com/bounswe/2021SpringGroup3/wiki/Project-Plan)
 
 <a name="effortTracking"/>
 
