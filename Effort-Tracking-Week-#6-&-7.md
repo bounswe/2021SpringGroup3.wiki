@@ -36,7 +36,7 @@ Date:08.05.2021
 | Writing the "Mowing Forward" section of our milestone report | 1 hour | Documentation |
 
 ## [Orhun Görkem](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem)
-Date: 07.04.2021
+Date: 11.05.2021
 
 | Task | Duration | Type of Work |  
 | ------------- |:-------------:| -----:|
