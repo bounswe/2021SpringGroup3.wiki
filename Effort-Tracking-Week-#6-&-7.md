@@ -1,12 +1,14 @@
 ## [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir)
 
-Date:04.05.2021
+Date:11.05.2021
 | Task | Duration | Type of Work |
 | --- | ---- | ---- |
-| Participating to the weekly meeting | 1 hour | Discussion, Communication |
-| Designing a sequence diagram for searching a community | 40 minutes | Design |
-| Preparing a table of list and status of deliverables for the Milestone Report | 15 minutes | Documentation |
-| Writing a part of evaluation of deliverables for the Milestone Report | 30 minutes | Documentation |
+| Participating in the weekly meeting | 1 hour | Discussion, Communication |
+| Designing a [sequence diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams) for searching a community | 40 minutes | Design |
+| Preparing a table of list and status of deliverables for the [Milestone Report](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/CMPE%20352%20Milestone%20Report1.pdf) | 15 minutes | Documentation |
+| Writing the evaluation of deliverables for the Milestone Report | 1.5 hours | Documentation |
+| Preparing the table of contents for the Milestone Report | 20 minutes | Design, Documentation |
+| Editing general design of the pages of the Milestone Report at the final stage | 30 minutes | Design, Documentation |
 
 
 
