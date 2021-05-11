@@ -33,5 +33,16 @@ Date:08.05.2021
 | Preparing a template for milestone report to merge our work together | 45 mins | Documentation, Organization |
 | Writing the "Mowing Forward" section of our milestone report | 1 hour | Documentation |
 
+## [Orhun Görkem](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem)
+Date: 07.04.2021
+
+| Task | Duration | Type of Work |  
+| ------------- |:-------------:| -----:|
+| Updating use case diagram according to feedback. | 1 hour | Design, Documentation | 
+| Drawing sequence diagram for creating data types | 2 hours | Design, Documentation |
+| Meeting with group to talk about milestone report | 1 hour | Communication, Discussion |
+| Preparing the project plan until milestone 1 | 2.5 hours | Documentation |
+| Filling the project status in milestone report | 1 hour | Documentation |
+
 
 
