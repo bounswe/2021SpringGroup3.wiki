@@ -42,7 +42,7 @@ You can track our personal effort statements weekly from here.
 * [Week 2](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%232)
 * [Week 3 & 4](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%233-&-4)
 * [Week 5](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%235)
-* [Week 6 & 7](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%236)
+* [Week 6 & 7](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%236-&-7)
 
 <a name="communicationPlan"/>
 
