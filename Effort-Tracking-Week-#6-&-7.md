@@ -46,5 +46,17 @@ Date: 11.05.2021
 | Preparing the [project plan](https://github.com/bounswe/2021SpringGroup3/wiki/Project-Plan) until milestone 1 | 2.5 hours | Documentation |
 | Filling the project status in [milestone report](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/CMPE%20352%20Milestone%20Report1.pdf) | 1 hour | Documentation |
 
+## [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z)
+Date: 11.05.2021
+
+| Task | Duration | Type of Work |  
+| ------------- |:-------------:| -----:|
+| Updating the [class diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram) based on the feedback received while designing the sequence diagrams | 30 minutes | Design, Documentation | 
+| Designing and drawing two sequence diagrams: [Login and Registration](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams)      | 3 hours | Design, Documentation |
+| Attending the group meeting to talk about milestone 1 report | 1 hour | Communication, Discussion |
+| Creating the [project plan](https://github.com/bounswe/2021SpringGroup3/wiki/Project-Plan) until milestone 1 | 2.5 hours | Discussion, Documentation |
+| Creating [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/2021SpringGroup3/wiki/Responsibility-Assignment-Matrix-(RAM)) | 1,5 hour | Organization, Documentation |
+
+
 
 
