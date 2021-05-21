@@ -58,6 +58,8 @@ How we communicate with each other : [Communication Plan](https://github.com/bou
 * [Meeting Notes #4](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%234)
 * [Meeting Notes #5](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%235)
 * [Meeting Notes #6](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%236)
+* [Meeting Notes #7](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%237)
+* [Meeting Notes #8](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%238)
 
 <a name="FavoriteGithubRepositories"/>
 
