@@ -60,6 +60,7 @@ How we communicate with each other : [Communication Plan](https://github.com/bou
 * [Meeting Notes #6](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%236)
 * [Meeting Notes #7](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%237)
 * [Meeting Notes #8](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%238)
+* [Meeting #9](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%239)
 
 <a name="FavoriteGithubRepositories"/>
 
