@@ -55,6 +55,7 @@
 * [Week #3 & 4](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%233-&-4)
 * [Week #5](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%235)
 * [Week #6 & 7](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%236-&-7)
+* [Week #8 & 9](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%238-&-9)
 
 ### Templates
 * [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-Notes-Template)
