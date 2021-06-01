@@ -1,10 +1,9 @@
 # Meeting #9
 
 
-Date | Starting Time | Duration |Platform | 
- --- | --- | --- | --- |
-25.05.2021 | 22:00 | 2 hours | Google Meet |
-
+Date | Starting Time | Duration |Platform | Not Taker|
+ --- | --- | --- | --- | --- |
+25.05.2021 | 22:00 | 2 hours | Google Meet |İrem Zeynep Alagöz|
 
 ## Attendees
 1. [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir)
