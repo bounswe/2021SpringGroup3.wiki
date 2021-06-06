@@ -18,6 +18,9 @@ Date: 04.06.2021
 | Task | Duration | Type of Work |  
 | ------------- |:-------------:| -----:|
 | Participating in the weekly meeting | 2 hours | Discussion, Communication |
+| Deciding on the backend framework in the meeting | 1 hour | Discussion, Design |
+| Deciding on the database in the meeting | 30 minutes | Discussion, Design |
+| Distributed the API functionalities to implement | 30 minutes | Discussion, Feature |
 | Studied Spring Boot for our backend implementation | 2.5 hours | Research |
 | Searched and examined third party APIs. | 1 hour | Research |
 | Implemented the API functionality of getting posts of a community. | 2 hours | Implementation, Backend |
