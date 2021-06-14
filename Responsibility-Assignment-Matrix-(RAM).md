@@ -1,2 +1,4 @@
-**You may view the source document from [here](https://bounedutr-my.sharepoint.com/:x:/g/personal/irem_alagoz_boun_edu_tr/ESwDhcBCIZ5Gt7RFy2qVQK4Bvt1Xygmsn2UeePwWtPvXng?e=waoOsx).**
-![RAM](https://github.com/bounswe/2021SpringGroup3/blob/master/images/ram.jpg)
+**You may view the source document from [here](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/ram.pdf).**
+![RAM](https://github.com/bounswe/2021SpringGroup3/blob/master/images/RAM/ram_1.jpg)
+![RAM](https://github.com/bounswe/2021SpringGroup3/blob/master/images/RAM/ram_2.jpg)
+![RAM](https://github.com/bounswe/2021SpringGroup3/blob/master/images/RAM/ram_3.jpg)
