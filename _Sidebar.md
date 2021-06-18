@@ -58,6 +58,9 @@
 * [Week #6 & 7](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%236-&-7)
 * [Week #8 & 9](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%238-&-9)
 
+### Lessons Learned
+* [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_learned_%C4%B0remZeynepAlag%C3%B6z)
+
 ### Templates
 * [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-Notes-Template)
 * [Personal Wiki Page Template](https://github.com/bounswe/2021SpringGroup3/wiki/Personal-Wiki-Page-Template)
