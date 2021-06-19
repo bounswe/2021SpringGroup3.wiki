@@ -3,7 +3,7 @@
 
 - Everyone was responsible and attended group meetings.
 
-- I participated implementation and deployment of a [website](http://34.238.122.101:8080/home). We completed it in time. Thanks to this application, I both put my theoretical knowledge into practice and learned the spring boot framework. I'm happy to learn the Spring boot framework since I will use it in my internship this summer 🙃 
+- I participated in implementation and deployment of a [website](http://34.238.122.101:8080/home). We completed it in time. Thanks to this application, I both put my theoretical knowledge into practice and learned the spring boot framework. I'm happy to learn the Spring boot framework since I will use it in my internship this summer 🙃 
 
 - I learned a lot about software engineering in a short time. We have created a very organized wiki page for our team. You can [see](https://github.com/bounswe/2021SpringGroup3/wiki) our process and products.
 
