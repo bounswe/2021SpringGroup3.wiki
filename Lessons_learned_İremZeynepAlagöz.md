@@ -1,4 +1,4 @@
-### 1.1. What went well
+## 1.1. What went well
 - Our team communication was good. Even though we couldn't meet face to face, we managed to communicate sincerely and openly. We were able to reach each other easily when we needed it.
 
 - Everyone was responsible and attended group meetings.
@@ -7,7 +7,7 @@
 
 - I learned a lot about software engineering in a short time. We have created a very organized wiki page for our team. You can [see](https://github.com/bounswe/2021SpringGroup3/wiki) our process and products.
 
-### 1.2. What went wrong
+## 1.2. What went wrong
 
 - We were no able to demonstrate some of our work, since we could not spare enough time writing our reports.
 
@@ -19,7 +19,7 @@
 
 - Some issues were not closed or status labels were not updated. Sometimes I had to check all issues one by one.
 
-### 1.3. Actions for improvement
+## 1.3. Actions for improvement
 
 - Decide on the agenda before the meeting and share it with team members.
 
@@ -30,7 +30,7 @@
 - Use GitHub actions to automate the workflow.
 
 
-### 1.4. What I learned
+## 1.4. What I learned
 
 - Documenting what I have done and the importance of creating the report.
 
