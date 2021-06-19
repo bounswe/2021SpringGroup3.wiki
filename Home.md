@@ -63,6 +63,10 @@ How we communicate with each other : [Communication Plan](https://github.com/bou
 * [Meeting Notes #8](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%238)
 * [Meeting Notes #9](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%239)
 
+### 🚀  Lessons Learned 🚀 
+* [Group](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_Learned_Group3)
+* [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_learned_%C4%B0remZeynepAlag%C3%B6z)
+
 <a name="FavoriteGithubRepositories"/>
 
 ## :heart_eyes: Favorite Github Repositories! :heart_eyes:
