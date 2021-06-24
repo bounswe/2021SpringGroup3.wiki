@@ -67,6 +67,7 @@ How we communicate with each other : [Communication Plan](https://github.com/bou
 ### 🚀  Lessons Learned 🚀 
 * [Group](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_Learned_Group3)
 * [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_learned_%C4%B0remZeynepAlag%C3%B6z)
+* [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_learned_SevdeSarıkaya)
 
 <a name="FavoriteGithubRepositories"/>
 
