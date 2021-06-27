@@ -67,3 +67,15 @@ Date: 01.06.2021
 | Opened a [pull request](https://github.com/bounswe/2021SpringGroup3/pull/96) for my implementation of Profile entity and Update Profile functionality and assigned [Orhun Görkem](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem) and [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z) as reviewer | 15 minutes | Discussion, Review |
 | Opened a [pull request](https://github.com/bounswe/2021SpringGroup3/pull/108) for my new created Profile Controller which includes getProfile, setRandomPic and updateProfile API functionalities. Assigned [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) and [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan)  as reviewer | 15 minutes | Discussion, Review |
 | I created an Angular project for our front-end by following this [tutorial](https://www.baeldung.com/spring-boot-angular-web). I created the User and Profile classes, Add User components etc. However, we decided not to use Angular for the current project. | 4 hours | Implementation, Frontend, Research | 
+
+## [Bekir Keldal](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal)
+
+| Task | Duration | Type of Work |  
+| ------------- |:-------------:| -----:|
+| Deciding on the backend framework in the meeting | 1 hour | Discussion, Design |
+| Deciding on the database in the meeting | 30 minutes | Discussion, Design |
+| Watched tutorials about Java, Spring Boot and MongoDB | 5 hours | Research |
+| Searched third party API to implement in practice app | 1 hour | Research |
+| Implemented the API functionality of getting community by name. | 2 hours | Implementation, Backend, Feature |
+| Made API call from [Universities List API](http://universities.hipolabs.com/search?name=middle&country=turkey) to get a list of universities of a country. | 30 minutes |Implementation, Backend, Feature|
+| Opened several pull requests and made code reviews for the implementation of practice app | 30 minutes | Discussion, Review |
