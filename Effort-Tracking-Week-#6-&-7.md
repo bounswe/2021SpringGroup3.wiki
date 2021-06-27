@@ -62,8 +62,8 @@ Date: 11.05.2021
 
 | Task | Duration | Type of Work |
 | --- | ---- | ---- |
-| Participating in our weekly meeting | 1 | Discussion, Organization |
-| Designing a [sequence diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams) for like post | 1s | Design |
+| Participating in our weekly meeting | 1 hour | Discussion, Organization |
+| Designing a [sequence diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams) for like post | 1 hour | Design |
 | Filling some of the [Responsibility Assignment Matrix](https://github.com/bounswe/2021SpringGroup3/wiki/Responsibility-Assignment-Matrix-(RAM)) | 30 minutes | Documentation |
 | Documenting [weekly meeting #7](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%237) | 45 minutes | Documentation |
 
