@@ -120,3 +120,18 @@ Date:27.04.2021
 | Participating in the group meeting to review class and use case diagrams, distribute sequence diagrams | 2 hours | Review, Discussion, Design |  
 | Updating glossary | 30 minutes | Documentation |
 | Meeting with TA to ask questions and get feedback| 1,5 hour | Discussion|
+
+## [Emre Yılmaz](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
+
+Date:29.06.2021
+| Task | Duration | Type of Work |
+| --- | ---- | ---- |
+| Participating in the weekly group meeting | 1.5 hours | Discussion, Communication |
+| Participating in the customer meeting | 1.5 hours | Discussion |
+| Reviewing and updating requirements | 15 minutes | Review, Documentation |
+| Participating in the class diagram meeting to determine the necessary classes | 1 hour | Discussion, Design |
+| Participating in the class diagram meeting to determine the relationship between classes and distributing them| 1,5 hour | Discussion, Organization, Design |
+| Filling fields and methods of classes (Community) | 1 hour | Design, Documentation |
+| Reviewing and updating fields and methods of all classes with class diagram team | 1,5 hour | Discussion, Documentation, Design |
+| Participating in the group meeting to review class and use case diagrams, distribute sequence diagrams | 2 hours | Review, Discussion, Design |  
+| Meeting with TA to ask questions and get feedback| 1,5 hour | Discussion|
