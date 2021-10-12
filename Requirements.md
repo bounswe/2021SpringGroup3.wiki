@@ -5,22 +5,20 @@
 * **_Alphanumeric:_**  _A combination of alphabetical and numerical characters._ 
 * **_Attributes:_** _The features stored in data types._
 * **_Basics:_** _The collection of topics and features that are shared commonly in many platforms in the domain of our application._ 
-* **_Block:_** _Cutting up all the relationship with another user including following, viewing profile or private messaging._
 * **_Comment:_** _Text written by a user under a post._
 * **_Common User:_** _A registered user who has access to basic functionalities of the system without even joining a community._
 * **_Community:_** _A hub for sharing information among a group of members that have a common interest._
 * **_Community Member:_** _A person who is a member of a community._
 * **_Community Moderator:_** _A person who is the creator of the community or assigned by the moderator of the community and responsible for moderating the community._
 * **_Copyright content:_** _The content that needs to be protected from replication of its original properties._
-* **_Database:_** _The structured set of data keeping everything about our application._ 
+* **_Database:_** _The structured set of data-keeping everything about our application._ 
 * **_Data type:_** _The format and structure of posts about various topics in communities._
 * **_Discussion:_** _A post that enables the exchange of information between users._
 * **_Downtime:_** _The time during which the IT system is unavailable for service._
 * **_Event:_** _An activity that will take place at a specific time and place._
-* **_Follow:_** _The action of subscribing to see other’s posts and getting notifications about them._
-* **_Home page:_** _An introductory page that contains trending posts, posts of followed users/communities etc._
+* **_Follow:_** _The action of subscribing to see others’ posts and getting notifications about them._
+* **_Home page:_** _An introductory page that contains trending posts, posts of followed users/communities, etc._
 * **_Join:_** _The action of subscribing to see community's posts, get notifications about them, and post new content._
-* **_Mute:_** _Partially blocking another user or community to avoid seeing its new posts in home page or getting notifications from it without ending the relationship._
 * **_Notification:_** _The updates that are signaled to the user in some special cases like user interactions, upcoming events, etc._
 * **_Offensive:_** _The unacceptable acts of users in terms of violence or discrimination._
 * **_Password:_** _A string of characters to log into the application._  
@@ -63,11 +61,9 @@
 * **1.1.1. Registration**
   * **1.1.1.1.** Users shall register by providing a valid username, e-mail address, and password.
   * **1.1.1.2.** After completing step 1.1.1.1, users shall validate their e-mail addresses to complete the registration process.
-  * **1.1.1.3.** Users should also be able to join with their Google or Facebook accounts.
 
 * **1.1.2. Login/Logout**
   * **1.1.2.1.** Users shall be able to log in via their registered username/e-mail address and password.
-  * **1.1.2.2.** Users should also be able to login with their provided Google or Facebook accounts.
   * **1.1.2.3.** Users shall be able to log out after logging in.
 
 * **1.1.3. Account Management** 
@@ -142,25 +138,20 @@
 
 * **1.3.1. Search & Filter**
   * **1.3.1.1.** Users shall be able to search for other users' profiles as **2.4.1** implies.
-  * **1.3.1.2.** Users shall be able to filter their search results on users' profiles as **2.4.2** implies. 
-  * **1.3.1.3.** Users shall be able to sort their search results.
-  * **1.3.1.4.** Users shall be able to choose to view other users' profiles which are listed as search results.
+  * **1.3.1.2.** Users shall be able to sort/filter their search results on users' profiles as **2.4.2** implies. 
+  * **1.3.1.3.** Users shall be able to choose to view other users' profiles which are listed as search results.
 
 * **1.3.2. Profile View & Follow**
   * **1.3.2.1.** Users shall be able to view other users' private profiles which they follow and other users' public profiles.  
   * **1.3.2.2.** Users shall be able to choose to follow other users' public profiles.
     * **1.3.2.2.1** Users who have public profiles should get notifications when they are followed by other users.
-  * **1.3.2.3.** Users shall be able to send a request to other users who has private profiles, to follow their profiles.
+  * **1.3.2.3.** Users shall be able to send a request to other users who have private profiles, to follow their profiles.
     * **1.3.2.3.1** Users who have private profiles should get notifications when they are requested to get followed by other users.
   * **1.3.2.4.** Users shall be able to unfollow users which they follow already.
-  * **1.3.2.5.** Users shall be able to block other users to restrict them from seeing their profiles and following their profiles.
-  * **1.3.2.6.** Users shall be able to block other users to avoid seeing their posts and profiles.
-  * **1.3.2.7.** Users shall be able to mute other users or communities.
 
 * **1.3.3.Private Messaging**
   * **1.3.3.1** Users shall be able to message other users.
     * **1.3.3.1.1** Users should get notifications when they got messages from other users as **2.2.1** implies. 
-  * **1.3.3.2** Users shall be able to block other users to restrict them from sending messages to them.
 
 * **1.3.4. Reporting**  
   * **1.3.4.1** Users shall be able to report other users who are behaving inappropriately.
@@ -197,7 +188,7 @@
 
 * **1.4.4 Admin Users**
   * **1.4.5.1.** Admin shall be able to have all privileges of community moderators.
-  * **1.4.5.2.** Admin shall be able to delete communities and also delete/block users
+  * **1.4.5.2.** Admin shall be able to delete communities and also delete users
 </details>
 </ul>
 
@@ -230,10 +221,8 @@
 <summary><strong>2.3. Community </strong></summary> 
 
 * **2.3.1.** The system shall disable users if they try to perform unauthorized actions.
-* **2.3.2.** The system shall allow community members to organize an event.
-* **2.3.3.** The system shall highlight the posts in a community based on their popularity.
-* **2.3.4.** The system shall allow community moderators to create new data types.
-* **2.3.5.** The system shall not allow duplicate community names.
+* **2.3.2.** The system shall allow community moderators to create new data types.
+* **2.3.3.** The system shall not allow duplicate community names.
 </details>
 <br>
 
@@ -241,11 +230,11 @@
 <summary><strong>2.4. Searching / Filtering / Sorting </strong></summary> 
 
 * **2.4.1.** The system shall have a semantic search mechanism.
-* **2.4.2.** The system shall allow users to sort other users by number of followers and filter by their communities.
-* **2.4.3.** The system shall allow users to sort communities by number of members, number of posts and filter by tags.
-* **2.4.4.** The system shall allow users to sort posts by number of likes, date and filter by data types and tags.
-* **2.4.5.** The system shall allow users to sort comments by number of likes and date.
-* **2.4.6.** The system shall categorize search results as best results, communities, users and posts.
+* **2.4.2.** The system shall allow users to sort other users by a number of followers and filter by their communities.
+* **2.4.3.** The system shall allow users to sort communities by number of members, number of posts, and filter by tags.
+* **2.4.4.** The system shall allow users to sort posts by the number of likes, dates, and filter by data types and tags.
+* **2.4.5.** The system shall allow users to sort comments by a number of likes and dates.
+* **2.4.6.** The system shall allow users to filter results as communities, users, and posts.
 
 </details>
 <br>
@@ -253,8 +242,7 @@
 <details>
 <summary><strong>2.5. Security </strong></summary> 
 
-* **2.5.1.** In the case of a log in attempt from a different device, system should send a verification code to the e-mail address of the account owner.  
-* **2.5.2.** In the case of a password change attempt, system should send a verification code to the e-mail address of the account owner.
+* **2.5.1.** In the case of a password change attempt, the system should send a verification code to the e-mail address of the account owner.
 
 </details>
 <br>
@@ -279,7 +267,7 @@
 
 * **3.2.1.** System shall obey the rules defined by [GPDR](https://gdpr-info.eu/) and [KVKK](https://www.kvkk.gov.tr/).  
 * **3.2.2.** System should provide the mechanisms to preserve the uniqueness of Copyright contents.  
-* **3.2.3.** Users must agree to Privacy Policy and User Agreement before registration.  
+* **3.2.3.** Users must agree to the Privacy Policy and User Agreement before registration.  
 
 
 </details>
@@ -289,9 +277,8 @@
 <summary><strong>3.3. Performance and Reliability </strong></summary> 
 
 * **3.3.1.** Respond times shall not exceed 3 seconds.  
-* **3.3.2.** If an error occurs, the problem should be fixed within an hour.  
-* **3.3.3.** Downtime occurrence shall not be more than once in a month.  
-* **3.3.4.** The platform shall support up to 10000 simultaneous users. This number should be scalable when necessary.  
+* **3.3.2.** Downtime occurrence shall not be more than once in a month.  
+* **3.3.3.** The platform shall support up to 10000 simultaneous users. This number should be scalable when necessary.  
 
 </details>
 <br>
