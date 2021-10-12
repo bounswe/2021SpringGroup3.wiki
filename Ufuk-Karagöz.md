@@ -1,6 +1,6 @@
 ![](https://pbs.twimg.com/profile_images/1064638247945555969/ToqbGgcH_400x400.jpg)
 # About Me
-I'm a 3rd grade Computer Engineering student in Boğaziçi University.
+I'm a senior Computer Engineering student at Boğaziçi University.
 
 **My Skills**
 1. C
