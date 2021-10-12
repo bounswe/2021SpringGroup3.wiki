@@ -16,8 +16,8 @@ I'm a senior Computer Engineering student at Boğaziçi University.
 * React
 
 ## Contact
-* GitHub:** [utulb](https://github.com/utulb)
-* E-Mail:** uk1110@gmail.com
+* GitHub: [utulb](https://github.com/utulb)
+* E-Mail: uk1110@gmail.com
 
 
 
