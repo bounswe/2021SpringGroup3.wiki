@@ -6,7 +6,7 @@ I'm a 3rd grade Computer Engineering student in Boğaziçi University.
 1. C
 2. C++
 3. Python
-4. R
+4. React
 
 **GitHub:** [github.com/utulb](https://github.com/utulb)
 
