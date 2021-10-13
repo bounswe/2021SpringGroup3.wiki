@@ -4,4 +4,4 @@
 | Discord| Team Members | Evaluation of the process, distributing tasks, making decisions weekly on new plans | Every Thursday at 9.30 pm | Web |
 | Whatsapp | Team Members | Not an official channel, just for daily communication | All-time | Mobile App |
 | Slack | Subteam Members | To discuss sub-tasks | Whenever needed | Mobile App |
- 
+| GitHub | Team Members | To track ıssues/tasks and submit materials | Whenever needed | Mobile App |
