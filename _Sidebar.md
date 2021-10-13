@@ -21,7 +21,6 @@
 * [CMPE352 Milestone Report 2](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/M2_Report_Group3.pdf)
 
 ### Group Meetings
-#### CMPE 451
 #### CMPE 352
 * [Meeting #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
 * [Meeting #2](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%232)
@@ -32,6 +31,8 @@
 * [Meeting #7](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%237)
 * [Meeting #8](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%238)
 * [Meeting #9](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%239)
+#### CMPE 451
+* [Meeting #10](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%2310)
 
 ### Communication
 * [Communication Plan](https://github.com/bounswe/2021SpringGroup3/wiki/Communication-Plan)
