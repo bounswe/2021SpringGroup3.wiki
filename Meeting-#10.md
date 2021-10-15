@@ -41,8 +41,7 @@ Date | Starting Time | Duration |Platform | Not Taker|
 | --- | --- | --- | ---
 | 1 | Documenting the meeting note | [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z) | 14.10.2021, 23.59
 | 2 | Reviewing and updating scenario 1 | [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z) | 16.10.2021, 23.59
-| 3 | Reviewing and updating mockup 1 | [Ufuk Arslan]
-(https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan)| 16.10.2021, 23.59
+| 3 | Reviewing and updating mockup 1 | [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan)| 16.10.2021, 23.59
 | 4 | Reviewing and updating scenario 2 | [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) | 16.10.2021, 23.59
 | 5 | Reviewing and updating mockup 2 | [Halil Baydar](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar)| 16.10.2021, 23.59
 | 6 | Reviewing and updating scenario 3 | [Ufuk Karagöz](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Karag%C3%B6z) | 16.10.2021, 23.59
