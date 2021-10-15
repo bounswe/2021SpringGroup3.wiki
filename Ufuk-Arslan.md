@@ -1,6 +1,6 @@
 
 ## About 
-Junior computer engineering student at Boğaziçi University. Often found gaming and coding.
+Senior computer engineering student at Boğaziçi University. Often found gaming and coding.
 
 ## Programming Languages
 * Java
