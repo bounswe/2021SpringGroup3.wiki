@@ -51,26 +51,26 @@
 
 1. Enes opens the home page from the mobile application.
 
-![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileHomePage.jpg?raw=true)
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_1.png" width="500">
 
 2. Enes types "Fabiano Caruana" to search bar.
 
-![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileSearchPage.jpg?raw=true)
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_2.png" width="500">
 
 3. He sees the related users, public posts and communities as result.
 
-![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileFilterPage1.jpg?raw=true)
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_3.png" width="500">
 
 4. Enes filters posts by "tournament" data type. Enes sorts filtered posts by date.
 
-![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileFilterPage2.jpg?raw=true)
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_4.png" width="500">
 
 5. Enes sees the filtered search results.
 
-![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobileSearchPage2.jpg?raw=true)
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_5.png" width="500">
 
 6. He clicks on a tournament and sees its content and comments.
 
-![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario%234/MobilePost.jpg?raw=true)
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_6.png" width="500">
 
 
