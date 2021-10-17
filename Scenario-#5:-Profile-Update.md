@@ -37,19 +37,19 @@
 6. She clicks on save changes and sees that she has successfully updated her profile.
 ## Mockup
 ### 1. Afet opens her profile page from the mobile application.
-<img src="https://drive.google.com/uc?export=view&id=1H69aRNOUMlkKslCWHmC6v0kC43vxEFAN" height="400">
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario5/mockup_5_1.png" width="500">
 
 ### 2. She clicks on edit profile.
-<img src="https://drive.google.com/uc?export=view&id=19mQlUrpvAG6U37IpP-ezj9arEUfxlFkG" height="400">
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario5/mockup_5_2.png" width="500">
 
 ### 3. She clicks on "Add a Photo" and adds her profile photo in PNG format.
-<img src="https://drive.google.com/uc?export=view&id=1OqHdcnQmuseKm5po4FL5IzyBYWiV-hMt" height="400">
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario5/mockup_5_3.png" width="500">
 
 ### 4. She enters her date of birth and personal information including her teaching experience. 
-<img src="https://drive.google.com/uc?export=view&id=1EAP2x7scmuB52nxvwaf2gJv8R-dEv8S3" height="400">
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario5/mockup_5_4.png" width="500">
 
 ### 5. She checks her privacy settings. She notices that most of her profile is private and users do not follow her cannot see her information. She makes all options public and clicks on confirm.
-<img src="https://drive.google.com/uc?export=view&id=1QIep0ihfkM2FlQranb6pB9XL8qi0hwC8" height="400">
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario5/mockup_5_5.png" width="500">
 
 ### 6. She clicks on save changes and sees that she has successfully updated her profile.
-<img src="https://drive.google.com/uc?export=view&id=1kvuCx6e1paVUJM6RzOKU_kFmGgQkHn3h" height="400">
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario5/mockup_5_6.png" width="500">
