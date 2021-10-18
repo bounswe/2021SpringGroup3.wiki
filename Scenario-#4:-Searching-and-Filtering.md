@@ -51,26 +51,26 @@
 
 1. Enes opens the home page from the mobile application.
 
-<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_1.png" width="500">
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_1.png" width="400">
 
 2. Enes types "Fabiano Caruana" to search bar.
 
-<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_2.png" width="500">
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_2.png" width="400">
 
-3. He sees the related users, public posts and communities as result.
+3. He sees the related users, public posts, and communities as result.
 
-<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_3.png" width="500">
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_3.png" width="400">
 
 4. Enes filters posts by "tournament" data type. Enes sorts filtered posts by date.
 
-<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_4.png" width="500">
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_4.png" width="400">
 
 5. Enes sees the filtered search results.
 
-<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_5.png" width="500">
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_5.png" width="400">
 
 6. He clicks on a tournament and sees its content and comments.
 
-<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_6.png" width="500">
+<img src="https://github.com/bounswe/2021SpringGroup3/blob/master/images/UserScenario4/mockup_4_6.png" width="400">
 
 
