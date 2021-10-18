@@ -17,6 +17,8 @@ We are a group of junior Computer Engineering students taking CMPE 352 (Fundamen
 * [Kutay Saran](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran)
 * [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya)
 * [Abdurrahman Emre Yılmaz](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
+* [Ufuk Karagöz](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Karag%C3%B6z)
+* [Kaan Dura](https://github.com/bounswe/2021SpringGroup3/wiki/Kaan-Dura)
 
 ## :computer: Project Details :bulb:
 * [Customer Meetings](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Meetings)
@@ -54,6 +56,7 @@ How we communicate with each other : [Communication Plan](https://github.com/bou
 <a name="MeetingNotes"/>
 
 ## :notebook: Meeting Notes :notebook:
+### CMPE 352
 * [Meeting Notes #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
 * [Meeting Notes #2](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%232)
 * [Meeting Notes #3](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%233)
@@ -63,7 +66,8 @@ How we communicate with each other : [Communication Plan](https://github.com/bou
 * [Meeting Notes #7](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%237)
 * [Meeting Notes #8](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%238)
 * [Meeting Notes #9](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%239)
-
+### CMPE 451
+* [Meeting Notes #10](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%2310)
 ### 🚀  Lessons Learned 🚀 
 * [Group](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_Learned_Group3)
 * [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_learned_%C4%B0remZeynepAlag%C3%B6z)
