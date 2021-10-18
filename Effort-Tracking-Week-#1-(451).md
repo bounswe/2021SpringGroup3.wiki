@@ -7,3 +7,7 @@ Date: 19.10.2021
 | Creating milestones of the week and updating old tasks | 15 mins | Organization |  
 | Reviewing the [Scenario 1](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%231:-Creating-Community) and updating its mockups according to the changes made on [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) | 45 mins | Documentation, Design |
 | Reviewed the use case diagram with [Sevde](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya) and [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Karag%C3%B6z) and updated it according to the changes made on [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)| 30 mins | Documentation |
+| Reviewed the [sequence diagram for "Post Content"](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams#10-post-content) according to the changes made on [class diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram)| 15 mins | Documentation |
+
+
+
