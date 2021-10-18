@@ -56,6 +56,7 @@
 * [Kaan Dura](https://github.com/bounswe/2021SpringGroup3/wiki/Kaan-Dura)
 
 ### Effort Tracking
+#### CMPE 352
 * [Week #1](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%231)  
 * [Week #2](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%232)
 * [Week #3 & 4](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%233-&-4)
@@ -63,6 +64,8 @@
 * [Week #6 & 7](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%236-&-7)
 * [Week #8 & 9](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%238-&-9)
 * [Week #10 & 11](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%2310-&-11)
+#### CMPE 451
+* [Week #1](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%231-(451))
 
 ### Lessons Learned
 * [Group](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_Learned_Group3)
