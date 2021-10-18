@@ -1,5 +1,9 @@
-Date: 18.10.2021
+## [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan)
 
-| Task | Duration | Type of Work |
-| --- | ---- | ---- |
-| ... | ... | ... |
+Date: 19.10.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Participating in the weekly meeting to discuss, distribute tasks, and meet with my new teammates | 1 hour | Discussion, Organization |
+| Creating milestones of the week and updating old tasks | 15 mins | Organization |  
+| Reviewing the [Scenario 1](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%231:-Creating-Community) and updating its mockups according to the changes made on [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements). | 45 mins | Documentation |
+| Reviewed the use case diagram with [Sevde](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya) and [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Karag%C3%B6z) and updated it according to the changes made on [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)| 30 mins | Documentation |
