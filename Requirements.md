@@ -1,6 +1,6 @@
 ## Glossary
 
-* **_Account:_** _The whole structure that keeps the necessary data of users including username, password, communities, and posts, etc._
+* **_Account:_** _The whole structure that keeps the necessary data of users including username, password, communities, and posts._
 * **_Admin:_** _A person who has special privileges and responsible for sustaining the system._
 * **_Alphanumeric:_**  _A combination of alphabetical and numerical characters._ 
 * **_Attributes:_** _The features stored in data types._
@@ -17,9 +17,9 @@
 * **_Downtime:_** _The time during which the IT system is unavailable for service._
 * **_Event:_** _An activity that will take place at a specific time and place._
 * **_Follow:_** _The action of subscribing to see others’ posts and getting notifications about them._
-* **_Home page:_** _An introductory page that contains trending posts, posts of followed users/communities, etc._
+* **_Home page:_** _An introductory page that contains trending posts, posts of followed users/communities._
 * **_Join:_** _The action of subscribing to see community's posts, get notifications about them, and post new content._
-* **_Notification:_** _The updates that are signaled to the user in some special cases like user interactions, upcoming events, etc._
+* **_Notification:_** _The updates that are signaled to the user in some special cases like user interactions, upcoming events._
 * **_Offensive:_** _The unacceptable acts of users in terms of violence or discrimination._
 * **_Password:_** _A string of characters to log into the application._  
 * **_Post:_** _A content that is uploaded to the platform and corresponds to a chosen data type._
@@ -59,7 +59,7 @@
 
 
 * **1.1.1. Registration**
-  * **1.1.1.1.** Users shall register by providing a valid username, e-mail address, and password.
+  * **1.1.1.1.** Users shall register by providing a valid username, e-mail address, and password and accepting to the terms of GPDR and KVKK.
   * **1.1.1.2.** After completing step 1.1.1.1, users shall validate their e-mail addresses to complete the registration process.
 
 * **1.1.2. Login/Logout**
@@ -75,14 +75,13 @@
   * **1.1.4.1.** Users shall have a profile page. 
   * **1.1.4.2.** Users shall have their usernames and default grey picture on their profile pages.
   * **1.1.4.3.** Users shall be able to add profile pictures to their profile pages. 
-  * **1.1.4.4.** Users shall be able to add their personal information such as bio and birthdays to their profile pages.
-  * **1.1.4.5.** Users shall be able to edit the content of their profile pages.
-  * **1.1.4.6.** Users shall have public profiles as default.
-  * **1.1.4.7.** Users shall be able to change the privacy setting (public or private) of their birthdays, profile pictures, and bio.
+  * **1.1.4.4.** Users shall be able to add/edit their personal information to their profile pages. Personal information shall include name, bio, birthday, location.
+  * **1.1.4.5.** Users shall have public profiles as default.
+  * **1.1.4.6.** Users shall be able to change the privacy setting (public or private) of their birthdays, profile pictures, location and bio.
   
 
 * **1.1.5. Home**
-  * **1.1.5.1.** Users shall filter, search and view posts of related communities on the home page.
+  * **1.1.5.1.** Users shall be able to filter, search and view posts of related communities on the home page.
 </details>
 <br>
 
@@ -105,11 +104,11 @@
 
 * **1.2.3 Posting Content**
   * **1.2.3.1.** Users shall be able to share posts on communities.
-    * **1.2.3.1.1.** Users shall be able to select a data type for their posts such as events, discussions, etc.
-    * **1.2.3.1.2.** Users shall be able to include content such as images, links, text, etc. in posts.
+    * **1.2.3.1.1.** Users shall be able to select a data type for their posts.
+    * **1.2.3.1.2.** Users shall be able to include images, numbers, date, location and text as data type fields in posts. 
   * **1.2.3.2.** Users shall be able to add tags to their posts.
   * **1.2.3.3.** Users shall be able to create new data types.
-    * **1.2.3.3.1.** Users shall be able to define multiple attributes for data types.
+    * **1.2.3.3.1.** Users shall be able to define multiple attributes for data types. Attributes shall be images, numbers, date, location or text.
   * **1.2.3.4.** Users shall be able to see data types that exist in a community as a list.
 
 * **1.2.4 Liking & Commenting**
