@@ -31,11 +31,10 @@
 
 ## Acceptance Criteria
 
-* (1.3.1.1.) Users shall be able to search for other users' profiles as 2.4.1 implies.
-* (1.3.1.2.) Users shall be able to filter their search results on users' profiles as 2.4.2 implies.
-* (1.3.1.3.) Users shall be able to sort their search results.
 * (1.4.1.2.) Common users shall be able to view public user-profiles and community content read-only.
 * (1.4.1.3.) Common users shall be able to use searching functionality.
+* (2.4.4.) The system shall allow users to sort posts by the number of likes, dates, and filter by data types and tags.
+* (2.4.6.) The system shall allow users to filter results as communities, users, and posts.
 
 ## Scenario
 
