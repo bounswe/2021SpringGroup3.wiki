@@ -35,3 +35,17 @@ Date: 19.10.2021
 | Reviewed the [updated requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) | 15 mins | Documentation |
 
 
+## [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
+
+Date: 19.10.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Participating in the weekly meeting to discuss, distribute tasks, and meet with my new teammates | 1 hour | Discussion, Organization |
+| Reviewing and updating the requirements list as a team | 1.5 hours | Documentation, Design |
+| Reviewing and updating the class diagram according to the changes made on requirements | 40 mins | Documentation, Design |
+| Reviewing and updating the Scenario #2 | 15 mins | Documentation |
+| Reviewing and updating the Sequence Diagram: Report Comment | 30 mins | Documentation |
+| Reviewing and updating the Sequence Diagram: Edit Profile Page | 30 mins | Documentation |
+| Updating the wiki home page and sidebar | 15 mins | Documentation |
+
+
