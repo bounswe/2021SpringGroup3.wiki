@@ -48,4 +48,14 @@ Date: 19.10.2021
 | Reviewing and updating the Sequence Diagram: Edit Profile Page | 30 mins | Documentation |
 | Updating the wiki home page and sidebar | 15 mins | Documentation |
 
+## [Kaan Dura](https://github.com/bounswe/2021SpringGroup3/wiki/Kaan-Dura)
+
+Date: 19.10.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Participating in the weekly meeting to discuss, distribute tasks, and meet with my new teammates | 1 hour | Discussion, Organization |
+| Creating [my personal wiki page](https://github.com/bounswe/2021SpringGroup3/wiki/Kaan-Dura) | 10 mins | Documentation |  
+| Reviewing and updating the requirements list as a team | 1.5 hours | Documentation, Design |
+| Reviewed and changed the class diagram with [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/İrem-Zeynep-Alagöz), [Burak](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) and updated it according to the changes made on [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)| 40 mins | Documentation, Design |
+| Reviewed the [updated requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) | 15 mins | Documentation |
 
