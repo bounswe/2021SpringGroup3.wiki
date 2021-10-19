@@ -12,11 +12,11 @@ We are a group of junior Computer Engineering students taking CMPE 352 (Fundamen
 * [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan)
 * [Halil Baydar](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar)
 * [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
-* [Orhun Görkem](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem)
-* [Bekir Keldal](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal)
-* [Kutay Saran](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran)
+* ~~[Orhun Görkem](https://github.com/bounswe/2021SpringGroup3/wiki/Orhun-G%C3%B6rkem)~~
+* ~~[Bekir Keldal](https://github.com/bounswe/2021SpringGroup3/wiki/Bekir-Keldal)~~
+* ~~[Kutay Saran](https://github.com/bounswe/2021SpringGroup3/wiki/Kutay-Saran)~~
 * [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya)
-* [Abdurrahman Emre Yılmaz](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
+* ~~[Abdurrahman Emre Yılmaz](https://github.com/bounswe/2021SpringGroup3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)~~
 * [Ufuk Karagöz](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Karag%C3%B6z)
 * [Kaan Dura](https://github.com/bounswe/2021SpringGroup3/wiki/Kaan-Dura)
 
