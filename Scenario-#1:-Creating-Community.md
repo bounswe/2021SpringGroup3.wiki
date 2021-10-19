@@ -72,4 +72,4 @@
 ### 5. On the community home page, he presses the "Invite" button to get a link for inviting his friends.
 ![ShareCommunity](https://github.com/bounswe/2021SpringGroup3/blob/master/images/5ShareCommunity.png)
 
-_Note:_ Recommended communities and users tabs on mockups 1 to 4 were removed from the [project requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements), please ignore them.
+_Note: Recommended communities and users tabs on mockups 1 to 4 were removed from the [project requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements), please ignore them._
