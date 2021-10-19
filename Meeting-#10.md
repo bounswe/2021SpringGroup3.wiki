@@ -61,7 +61,7 @@ Date | Starting Time | Duration |Platform | Not Taker|
 | 20 | Reviewing and updating sequence diagram: Registration  | [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z) | 17.10.2021, 23.59
 | 21 | Project Plan: Mobile | [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya), [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir) | 18.10.2021, 23.59
 | 22 | Project Plan: Web  | [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman), [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan), [Ufuk Karagöz](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Karag%C3%B6z) | 18.10.2021, 23.59
-| 23 | Project Plan: Backend  | [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z), [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman), [Kaan Dura]() | 18.10.2021, 23.59
+| 23 | Project Plan: Backend  | [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z), [Halil Baydar](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar), [Kaan Dura]() | 18.10.2021, 23.59
 | 24 | Creating milestone of the week | [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan) | 16.10.2021, 23.59
 | 25 | Updating Slack channels | [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan) | 16.10.2021, 23.59
 
