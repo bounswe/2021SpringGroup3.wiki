@@ -3,7 +3,7 @@
 
 Date | Starting Time | Duration |Platform | Not Taker|
  --- | --- | --- | --- | --- |
-25.05.2021 | 22:00 | 1.5 hours | Google Meet |Sevde Sarıkaya|
+25.05.2021 | 22:00 | 1.5 hours | Zoom |Sevde Sarıkaya|
 
 ## Attendees
 1. [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir)
