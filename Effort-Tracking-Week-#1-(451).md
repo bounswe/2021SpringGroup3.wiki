@@ -23,5 +23,15 @@ Date: 19.10.2021
 | Reviewed the sequence diagram for ["Like Post"](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams#5-like-post) according to the changes made on [class diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram)| 10 mins | Documentation |
 
 
+## [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir)
+
+Date: 19.10.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Participating in the weekly meeting to discuss, distribute tasks, and meet with my new teammates | 1 hour | Discussion, Organization |
+| Revision of the [Scenario 4](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%234:-Searching-and-Filtering) | 30 mins | Documentation, Design |
+| Reviewed and changed the class diagram with [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/İrem-Zeynep-Alagöz), [Burak](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) and Kaan and updated it according to the changes made on [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)| 40 mins | Documentation, Design |
+| Reviewed the [sequence diagram for "Search Community"](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams#8-search-community) according to the changes made on [class diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Class-Diagram)| 5 mins | Documentation, Design |
+| Reviewed the [updated requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) | 15 mins | Documentation |
 
 
