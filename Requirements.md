@@ -1,7 +1,7 @@
 ## Glossary
 
 * **_Account:_** _The whole structure that keeps the necessary data of users including username, password, communities, and posts._
-* **_Admin:_** _A person who has special privileges and responsible for sustaining the system._
+* **_Admin:_** _A person who has special privileges and is responsible for sustaining the system._
 * **_Alphanumeric:_**  _A combination of alphabetical and numerical characters._ 
 * **_Attributes:_** _The features stored in data types._
 * **_Basics:_** _The collection of topics and features that are shared commonly in many platforms in the domain of our application._ 
@@ -59,7 +59,7 @@
 
 
 * **1.1.1. Registration**
-  * **1.1.1.1.** Users shall register by providing a valid username, e-mail address, and password and accepting to the terms of GPDR and KVKK.
+  * **1.1.1.1.** Users shall be able to register by providing a valid username, e-mail address, and password and accepting the terms of GPDR and KVKK.
   * **1.1.1.2.** After completing step 1.1.1.1, users shall validate their e-mail addresses to complete the registration process.
 
 * **1.1.2. Login/Logout**
@@ -67,21 +67,16 @@
   * **1.1.2.3.** Users shall be able to log out after logging in.
 
 * **1.1.3. Account Management** 
-  * **1.1.3.1.** Users shall be able to reset their passwords.
-  * **1.1.3.2.** Users' accounts shall be deleted if they behave offensively.
-  * **1.1.3.3.** Users should be able to delete their accounts.
+  * **1.1.3.1.** Users shall be able to reset their passwords by using the authentication link in the verified email.
+  * **1.1.3.2.** Users should be able to delete their accounts.
 
 * **1.1.4. Profile**
-  * **1.1.4.1.** Users shall have a profile page. 
-  * **1.1.4.2.** Users shall have their usernames and default grey picture on their profile pages.
-  * **1.1.4.3.** Users shall be able to add profile pictures to their profile pages. 
-  * **1.1.4.4.** Users shall be able to add/edit their personal information to their profile pages. Personal information shall include name, bio, birthday, location.
-  * **1.1.4.5.** Users shall have public profiles as default.
-  * **1.1.4.6.** Users shall be able to change the privacy setting (public or private) of their birthdays, profile pictures, location and bio.
-  
+  * **1.1.4.1.** Users shall have their usernames and default grey picture on their profile pages.
+  * **1.1.4.2.** Users shall be able to add profile pictures to their profile pages. 
+  * **1.1.4.3.** Users shall be able to add/edit their personal information to their profile pages. Personal information shall include name, bio, birthday, location.
+  * **1.1.4.4.** Users shall have public profiles as default.
+  * **1.1.4.5.** Users shall be able to change the privacy setting (public or private) of their birthdays, profile pictures, location, and bio.
 
-* **1.1.5. Home**
-  * **1.1.5.1.** Users shall be able to filter, search and view posts of related communities on the home page.
 </details>
 <br>
 
@@ -222,6 +217,7 @@
 * **2.3.1.** The system shall disable users if they try to perform unauthorized actions.
 * **2.3.2.** The system shall allow community moderators to create new data types.
 * **2.3.3.** The system shall not allow duplicate community names.
+* **2.3.4.** Users' accounts shall be deleted if they behave offensively.
 </details>
 <br>
 
@@ -234,6 +230,7 @@
 * **2.4.4.** The system shall allow users to sort posts by the number of likes, dates, and filter by data types and tags.
 * **2.4.5.** The system shall allow users to sort comments by a number of likes and dates.
 * **2.4.6.** The system shall allow users to filter results as communities, users, and posts.
+* **2.4.7.** The semantic taggings should be supported with [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).
 
 </details>
 <br>
@@ -296,8 +293,7 @@
 <details>
 <summary><strong>3.5. Standards </strong></summary> 
 
-* **3.5.1.** The implementation should obey the guidelines of [W3C Activity Stream Standard 2.0](https://www.w3.org/TR/2015/WD-activitystreams-core-20150129/).   
-* **3.5.2.** The semantic taggings should be supported with [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).
+* **3.5.1.** The implementation should obey the guidelines of [W3C Activity Stream Standard 2.0](https://www.w3.org/TR/2015/WD-activitystreams-core-20150129/).
 
 </details>
 <br>
