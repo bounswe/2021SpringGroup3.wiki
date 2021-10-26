@@ -1,7 +1,7 @@
 # Meeting #10
 
 
-Date | Starting Time | Duration |Platform | Not Taker|
+Date | Starting Time | Duration |Platform | Note Taker|
  --- | --- | --- | --- | --- |
 25.05.2021 | 22:00 | 1.5 hours | Zoom |Sevde Sarıkaya|
 
@@ -33,9 +33,9 @@ Date | Starting Time | Duration |Platform | Not Taker|
 
 | Team | Team Members 
 | --- | --- 
-| Mobile | Kıymet Akdemir, Sevde Sarıkaya
+| Mobile | Kıymet Akdemir, İrem Zeynep Alagöz, Halil Baydar
 | Web | Ufuk Arslan, Burak Onur Duman, Ufuk Karagöz 
-| Backend | İrem Zeynep Alagöz, Halil Baydar, Kaan Dura
+| Backend |Sevde Sarıkaya, Kaan Dura
 
 | # | Description | Assignee(s) | Deadline 
 | --- | --- | --- | ---
