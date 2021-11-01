@@ -59,19 +59,10 @@ How we communicate with each other : [Communication Plan](https://github.com/bou
 <a name="MeetingNotes"/>
 
 ## :notebook: Meeting Notes :notebook:
-### CMPE 352
-* [Meeting Notes #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
-* [Meeting Notes #2](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%232)
-* [Meeting Notes #3](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%233)
-* [Meeting Notes #4](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%234)
-* [Meeting Notes #5](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%235)
-* [Meeting Notes #6](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%236)
-* [Meeting Notes #7](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%237)
-* [Meeting Notes #8](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%238)
-* [Meeting Notes #9](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%239)
-### CMPE 451
-* [Meeting Notes #10](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%2310)
-* [Meeting Notes #11](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%2311)
+* [Group Meetings](https://github.com/bounswe/2021SpringGroup3/wiki/Group-Meetings)
+* [Backend Meetings](https://github.com/bounswe/2021SpringGroup3/wiki/Backend-Meetings)
+* [Frontend Meetings](https://github.com/bounswe/2021SpringGroup3/wiki/Frontend-Meetings)
+* [Mobile Meetings](https://github.com/bounswe/2021SpringGroup3/wiki/Mobile-Meetings)
 
 ### 🚀  Lessons Learned 🚀 
 * [Group](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_Learned_Group3)
