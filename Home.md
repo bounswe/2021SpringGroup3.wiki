@@ -71,6 +71,8 @@ How we communicate with each other : [Communication Plan](https://github.com/bou
 * [Meeting Notes #9](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%239)
 ### CMPE 451
 * [Meeting Notes #10](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%2310)
+* [Meeting Notes #11](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%2311)
+
 ### 🚀  Lessons Learned 🚀 
 * [Group](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_Learned_Group3)
 * [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_learned_%C4%B0remZeynepAlag%C3%B6z)
