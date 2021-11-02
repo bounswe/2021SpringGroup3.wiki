@@ -66,6 +66,7 @@ Date: 19.10.2021
 | Task | Duration | Type of work | 
 | --- | --- | --- |
 | Participating in the weekly meeting to discuss, distribute tasks, and meet with my new teammates| 1 hour | Discussion, Organization | 
+| Reviewing and updating the requirements list as a team | 1.5 hours | Documentation, Design |
 | Updating the [Scenario 1](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%231:-Creating-Community) based on the changes in the requirements| 20 mins | Documentation, Design |
 | Reviewed and updated the class diagram with [Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir), [Burak](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) and [Kaan](https://github.com/bounswe/2021SpringGroup3/wiki/Kaan-Dura) based on the changes made on the [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)| 40 mins | Documentation, Design |
 | Reviewed the sequence diagrams [Login and Registration](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams)| 30 mins | Documentation |
