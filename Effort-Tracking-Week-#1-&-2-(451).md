@@ -59,3 +59,16 @@ Date: 19.10.2021
 | Reviewed and changed the class diagram with [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/İrem-Zeynep-Alagöz), [Burak](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) and updated it according to the changes made on [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)| 40 mins | Documentation, Design |
 | Reviewed the [updated requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) | 15 mins | Documentation |
 
+
+## [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_learned_%C4%B0remZeynepAlag%C3%B6z)
+
+Date: 19.10.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Participating in the weekly meeting to discuss, distribute tasks, and meet with my new teammates| 1 hour | Discussion, Organization | 
+| Updating the [Scenario 1](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%231:-Creating-Community) based on the changes in the requirements| 20 mins | Documentation, Design |
+| Reviewed and updated the class diagram with [Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir), [Burak](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) and [Kaan](https://github.com/bounswe/2021SpringGroup3/wiki/Kaan-Dura) based on the changes made on the [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)| 40 mins | Documentation, Design |
+| Reviewed the sequence diagrams [Login and Registration](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams)| 30 mins | Documentation |
+| Documenting [the meeting note 10](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%2310)| 20 mins | Documentation |
+| Reviewing and redesigning [mockup 4](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%234:-Searching-and-Filtering) & [mockup 5](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%235:-Profile-Update)| 2 hour | Design, Documentation |
+| Project plan for mobile| 1 hour | Organization |
