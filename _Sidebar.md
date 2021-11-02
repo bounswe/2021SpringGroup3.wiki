@@ -59,6 +59,7 @@
 #### CMPE 451
 * [Week #1 & 2](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%231-&-2-(451))
 * [Week #3 & 4](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%233-&-4-(451))
+* [Frontend(Mobile, Web)](https://github.com/bounswe/2021SpringGroup3/wiki/Frontend(Mobile,-Web)-Meeting-1)
 
 ### Lessons Learned
 * [Group](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_Learned_Group3)
