@@ -80,6 +80,7 @@ Date: 19.10.2021
 | Task | Duration | Type of work | 
 | --- | --- | --- |
 | Participating in the weekly meeting to discuss, distribute tasks, and meet with my new teammates | 1 hour | Discussion, Organization |
+| Taking meeting notes during the weekly meeting. | 1 hour | Documentation |
 | Reviewing and updating the requirements list as a team | 1.5 hours | Documentation, Design |
 | Reviewing [mockup 3](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%233:-Creating-Data-Type) according to the changes in requirements | 25 mins | Documentation, Design |
 | Reviewed the use case diagram with [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Karag%C3%B6z) and [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan) and updated it according to the changes made on [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)| 30 mins | Documentation |
