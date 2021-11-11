@@ -1,4 +1,4 @@
-# Frontend Meeting 1 #.
+# Frontend Meeting 1 #
 
 
 Date | Starting Time | Duration | Note Taker 
