@@ -5,4 +5,4 @@
  --- | --- | --- |
 
 ### Meetings
-1. 
+[Meeting #1](https://github.com/bounswe/2021SpringGroup3/wiki/Fronetend-Meeting-%231)
