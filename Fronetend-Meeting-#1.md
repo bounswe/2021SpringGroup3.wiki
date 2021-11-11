@@ -12,9 +12,9 @@ Date | Starting Time | Duration | Note Taker
 3. [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
 
 ## Agenda
-1- Discussing about the work that we have done until now.
-2- Assigning new tasks for Milestone 1.
-3- Discussing about the structure of the project.
+1. Discussing about the work that we have done until now.
+2. Assigning new tasks for Milestone 1.
+3. Discussing about the structure of the project.
 
 ## Discussion
 * Discussed about antd form component. [Example code](https://github.com/bounswe/2021SpringGroup3/blob/web/feature/registration_page/web/src/components/Registration.js)
