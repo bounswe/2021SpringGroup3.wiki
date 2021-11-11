@@ -1,6 +1,6 @@
 #### CMPE 451
 * [Meeting #10](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%2310)
-* [Meeting #11](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%2311)
+* [Meeting #11 Frontend(Mobile, Web)](https://github.com/bounswe/2021SpringGroup3/wiki/Frontend(Mobile,-Web)-Meeting-1)
 
 #### CMPE 352
 * [Meeting #1](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%231)
