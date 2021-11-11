@@ -1,5 +1,4 @@
-You can find the last version of the Project Plan pdf file [here](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/Project%20Plan%20Updated.pdf) and the pod file [here](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/Group%203%20Updated%20Plan.pod). <br>
-You can find the first version of the pod file [here](https://github.com/bounswe/2021SpringGroup3/blob/master/Group%203%20Plan.pod).  
+You can find the last version of the Project Plan pdf file [here](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/Group%203%20Plan.pdf) and the pod file [here](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/Group%203%20Updated%20Plan.pod). <br>
 
 ![img1](https://github.com/bounswe/2021SpringGroup3/blob/master/images/ProjectPlan/updatedPlan1.png)
 ![img2](https://github.com/bounswe/2021SpringGroup3/blob/master/images/ProjectPlan/updatedPlan2.png)
