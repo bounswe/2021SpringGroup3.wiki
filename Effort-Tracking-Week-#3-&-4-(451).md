@@ -19,3 +19,18 @@ Date: 11.11.2021
 | Attending the Frontend Meeting | 1.5 hours | Organization, Planning |
 | React Research & Study | 3 hours 30 minutes | Research |
 | Implementing the "Confirmation Page" | 1 hour 30 minutes | Implementation |
+
+
+## [Halil Baydar](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar)
+
+Date: 11.11.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Attending the Frontend & Mobile Meeting | 1 hour | Organization, Planning |
+| Attending the Mobile Meeting | 1.5 hours | Organization, Planning |
+| Searching and watching a crash course, learning about React Native | 5 hours | Research |
+| Implementing the "Registration Page" | 2 hours | Implementation |
+| Implementing the "Bottom Navigation" | 5 hours | Implementation |
+| Implementing the "Chat Screen" | 5 hours | Implementation |
+| Implementing the "Notification Screen" | 1 hours | Implementation |
+| Implementing the "Main Screen" where posts are listed  | 4 hours | Implementation |
