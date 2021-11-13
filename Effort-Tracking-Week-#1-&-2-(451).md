@@ -85,3 +85,15 @@ Date: 19.10.2021
 | Reviewing [mockup 3](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%233:-Creating-Data-Type) according to the changes in requirements | 25 mins | Documentation, Design |
 | Reviewed the use case diagram with [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Karag%C3%B6z) and [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan) and updated it according to the changes made on [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)| 30 mins | Documentation |
 | Reviewed the [sequence diagram for "Change Notification"](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams#3change-notifications)| 15 mins | Documentation |
+
+
+## [Halil Baydar](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar)
+
+Date: 19.10.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Participating in the weekly meeting to discuss, distribute tasks, and meet with my new teammates | 1 hour | Discussion, Organization |
+| Creating milestones of the week and updating old tasks | 15 mins | Organization |  
+| Reviewing the [Scenario 2](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%232:-Posting-Content) and updating its mockups according to the changes made on [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements) | 30 mins | Documentation, Design |
+| Reviewed the project plan with [Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir) and updated it according to the changes made on [requirements](https://github.com/bounswe/2021SpringGroup3/wiki/Requirements)| 30 mins | Documentation |
+| Reviewed the [sequence diagram for "Message Channel"](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams#10-post-content) according to the changes made on [class diagram](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams#6-Message-Channel)| 15 mins | Documentation |
