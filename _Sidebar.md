@@ -6,6 +6,7 @@
 * [Scenarios & Mockups](https://github.com/bounswe/2021SpringGroup3/wiki/Scenarios-&-Mockups)
 * [Questions](https://github.com/bounswe/2021SpringGroup3/wiki/Questions)
 * [Customer Meetings](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Meetings)
+* [Customer Presentations](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Presentations)
 
 ### Project Plan
 * [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/2021SpringGroup3/wiki/Responsibility-Assignment-Matrix-(RAM))
