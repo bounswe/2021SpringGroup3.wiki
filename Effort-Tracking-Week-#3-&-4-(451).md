@@ -47,3 +47,15 @@ Date: 16.11.2021
 | Preparing presentation for the First Customer Presentation with [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/İrem-Zeynep-Alagöz) | 30 mins | Documentation |
 | Taking notes of [Customer Presentation](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Presentations) and documenting | 30 mins | Documentation |
 
+## [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/İrem-Zeynep-Alagöz)
+Date: 11.11.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Attending the Frontend & Mobile Meeting | 1-hour | Organization, Planning |
+| Attending the Mobile Meeting | 1.5 hours | Organization, Planning |
+| Learning about React Native | 4 hours | Research |
+| Designing and Implementing the Login | 2 hours | Design, Implementation |
+| Designing and Implementing the Drawer | 2 hours | Design, Implementation |
+| Designing and Implementing the Mobile Client (First AXIOS then FETCH) for requests in M1 | 3 hours | Design, Implementation |
+| Designing and Documenting Backend Spec on Swagger | 3 hours | Design, Documentation |
+| Preparing presentation for the First Customer Presentation with [Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir) | 30 mins | Documentation |
