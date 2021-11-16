@@ -10,7 +10,7 @@
   * Web output
 * Future work
 
-### Given feedbacks
+### Received feedbacks
 * Since each community has its own post types, creating post may be accessible by visiting community page.
 * Each community should have unique name.
 * Instead of searching from the search bar directly, filtering post types within a community may be more user friendly.
