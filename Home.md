@@ -50,6 +50,7 @@ You can track our personal effort statements weekly from here.
 ### CMPE 451
 * [Week 1 & 2](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%231-&-2-(451))
 * [Week 3 & 4](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%233-&-4-(451))
+* [Week 5 & 6](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%235-&-6-(451))
 
 <a name="communicationPlan"/>
 
