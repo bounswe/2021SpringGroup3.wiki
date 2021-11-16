@@ -34,3 +34,16 @@ Date: 11.11.2021
 | Implementing the "Chat Screen" | 5 hours | Implementation |
 | Implementing the "Notification Screen" | 1 hours | Implementation |
 | Implementing the "Main Screen" where posts are listed  | 4 hours | Implementation |
+
+## [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir)
+Date: 16.11.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Attending the Frontend & Mobile Meeting | 1 hour | Organization, Planning |
+| Attending the Mobile Meeting | 1.5 hours | Organization, Planning |
+| Searching and watching a crash course, learning about React Native | 5 hours | Research |
+| Implementing the "Logout" | 3 hours | Implementation |
+| Implementing the "Post Detail" | 6 hours | Implementation |
+| Preparing presentation for the First Customer Presentation with [Zeynep](https://github.com/bounswe/2021SpringGroup3/wiki/İrem-Zeynep-Alagöz) | 30 mins | Documentation |
+| Taking notes of [Customer Presentation](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Presentations) and documenting | 30 mins | Documentation |
+
