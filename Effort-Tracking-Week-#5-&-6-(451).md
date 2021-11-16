@@ -4,3 +4,22 @@ Date: 16.11.2021
 | Task | Duration | Type of Work |
 | --- | ---- | ---- |
 | ... | ... | ... |
+
+## [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
+Date: 16.11.2021
+
+| Task | Duration | Type of Work |
+| --- | ---- | ---- |
+| Attending the Frontend Team Meeting #1 | 1 hour 45 minutes | Organization, Planning |
+| Attending the Frontend Team Meeting #2 | 4 hours | Organization, Implementation |
+| Studying React Router and Routing | 1 hour | Research |
+| Reviewed [pull request #218](https://github.com/bounswe/2021SpringGroup3/pull/218) | 15 minutes | Review |
+| Reviewed [pull request #219](https://github.com/bounswe/2021SpringGroup3/pull/219) | 15 minutes | Review |
+| Reviewed [pull request #252](https://github.com/bounswe/2021SpringGroup3/pull/252) | 15 minutes | Review |
+| Reviewed [pull request #275](https://github.com/bounswe/2021SpringGroup3/pull/275) | 30 minutes | Review |
+| Implemented Confirmation Page for Web - [issue #213](https://github.com/bounswe/2021SpringGroup3/issues/213)| 45 minutes | Implementation, Frontend |
+| Implemented Navigation Bar for Web - [issue #223](https://github.com/bounswe/2021SpringGroup3/issues/223)| 1 hour 30 miuntes | Implementation, Frontend |
+| Implemented About Community Component for Web - [issue #240](https://github.com/bounswe/2021SpringGroup3/issues/240) | 30 minutes | Implementation, Frontend |
+| Implemented Create Community Component for Web - [issue #244](https://github.com/bounswe/2021SpringGroup3/issues/244) | 45 minutes | Implementation, Frontend |
+| Deployed the React App to GitHub Pages at https://jcbod.github.io/my_app - [issue #277](https://github.com/bounswe/2021SpringGroup3/issues/277) | 45 minutes | Implementation, Deployment |
+
