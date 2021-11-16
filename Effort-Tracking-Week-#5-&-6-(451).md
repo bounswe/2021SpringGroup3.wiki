@@ -23,3 +23,15 @@ Date: 16.11.2021
 | Implemented Create Community Component for Web - [issue #244](https://github.com/bounswe/2021SpringGroup3/issues/244) | 45 minutes | Implementation, Frontend |
 | Deployed the React App to GitHub Pages at https://jcbod.github.io/my_app - [issue #277](https://github.com/bounswe/2021SpringGroup3/issues/277) | 45 minutes | Implementation, Deployment |
 
+## [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/İrem-Zeynep-Alagöz)
+Date: 16.11.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Attending the Mobile Meeting | 1-hour | Organization, Planning |
+| Designing and Implementing the Choose Community Page for Posting | 2 hours | Design, Implementation |
+| Designing and Implementing the Choose Post Type Page for Posting | 1 hour | Design, Implementation |
+| Designing and Implementing the Create Post Type Page| 3 hours | Design, Implementation |
+| Designing and Implementing the Choose Moderator Community Page for Post Type | 1 hour | Design, Implementation |
+| Designing and Implementing the Create Community Page| 30 minutes | Design, Implementation |
+| Designing and Implementing the Async Storage Service for Token | 2 hours | Design, Implementation |
+| Preparation for the customer meeting presentation - Introduction | 30 minutes | Design, Implementation |
