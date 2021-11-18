@@ -72,7 +72,8 @@ Date: 19.10.2021
 | Reviewed the sequence diagrams [Login and Registration](https://github.com/bounswe/2021SpringGroup3/wiki/Sequence-Diagrams)| 30 mins | Documentation |
 | Documenting [the meeting note 10](https://github.com/bounswe/2021SpringGroup3/wiki/Meeting-%2310)| 20 mins | Documentation |
 | Reviewing and redesigning [mockup 4](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%234:-Searching-and-Filtering) & [mockup 5](https://github.com/bounswe/2021SpringGroup3/wiki/Scenario-%235:-Profile-Update)| 2 hour | Design, Documentation |
-| Project plan for mobile| 1 hour | Organization |
+| Project plan for mobile| 1 hour | Planning, Documentation |
+| Updating communication plan | 15 minutes | Planning, Documentation  |
 | Creating project board for mobile, backend and fronted [Issue #195](https://github.com/bounswe/2021SpringGroup3/issues/195) | 1 hour | Organization |
 
 ## [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sar%C4%B1kaya)
