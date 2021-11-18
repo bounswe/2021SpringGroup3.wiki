@@ -53,6 +53,8 @@ Date: 11.11.2021
 | --- | --- | --- |
 | Attending the Frontend & Mobile Meeting | 1-hour | Organization, Planning |
 | Attending the Mobile Meeting | 1.5 hours | Organization, Planning |
+| Creating [issue templates](https://github.com/bounswe/2021SpringGroup3/tree/master/.github/ISSUE_TEMPLATE) for mobile, web, and backend bug reports| 1 hour | Organization |
+| Organizing meeting notes as a [group](https://github.com/bounswe/2021SpringGroup3/wiki/Group-Meetings), [mobile](https://github.com/bounswe/2021SpringGroup3/wiki/Mobile-Meetings), [web](https://github.com/bounswe/2021SpringGroup3/wiki/Frontend-Meetings), and [backend](https://github.com/bounswe/2021SpringGroup3/wiki/Backend-Meetings) | 15 minutes | Organization, Documentation|
 | Learning about React Native | 4 hours | Research |
 | Designing and Implementing the Login | 2 hours | Design, Implementation |
 | Designing and Implementing the Drawer | 2 hours | Design, Implementation |
