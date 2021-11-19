@@ -64,7 +64,7 @@
 
 * **1.1.2. Login/Logout**
   * **1.1.2.1.** Users shall be able to log in via their registered username/e-mail address and password.
-  * **1.1.2.3.** Users shall be able to log out after logging in.
+  * **1.1.2.2.** Users shall be able to log out after logging in.
 
 * **1.1.3. Account Management** 
   * **1.1.3.1.** Users shall be able to reset their passwords by using the authentication link in the verified email.
