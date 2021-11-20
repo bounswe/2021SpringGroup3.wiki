@@ -35,3 +35,14 @@ Date: 16.11.2021
 | Designing and Implementing the Create Community Page [Issue #257](https://github.com/bounswe/2021SpringGroup3/issues/257)| 30 minutes | Design, Implementation |
 | Designing and Implementing the Async Storage Service for Token [Issue #271](https://github.com/bounswe/2021SpringGroup3/issues/271)| 2 hours | Design, Implementation |
 | Preparation for the customer meeting presentation - Introduction | 30 minutes | Presentation |
+
+## [Kaan Dura](https://github.com/bounswe/2021SpringGroup3/wiki/Kaan-Dura)
+Date: 20.11.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Attending the Backend Meeting | 1-hour | Organization, Planning |
+| Implementing the Post Controller | 2 hours | Implementation |
+| Implementing the PostType Controller | 2 hours | Implementation |
+| Updating the Community Controller | 2 hours | Implementation |
+| Helped mobile team about API requests | 1 hours | Implementation |
+| Updating Backend Spec on Swagger | 1 hours | Design, Documentation |
