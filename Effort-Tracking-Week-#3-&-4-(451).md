@@ -61,3 +61,13 @@ Date: 11.11.2021
 | Designing and Implementing the Mobile Client (First AXIOS then FETCH) for requests in M1 | 3 hours | Design, Implementation |
 | Designing and Documenting Backend Spec on Swagger | 3 hours | Design, Documentation |
 | Preparing presentation for the First Customer Presentation with [Kıymet](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir) | 30 mins | Documentation |
+
+## [Kaan Dura](https://github.com/bounswe/2021SpringGroup3/wiki/Kaan-Dura)
+Date: 20.11.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Attending the Backend Meeting | 1-hour | Organization, Planning |
+| Learning about NodeJs & MongoDB | 2 hours | Research |
+| Implementing the Auth Controller | 2 hours | Implementation |
+| Implementing the Auth Controller | 2 hours | Implementation |
+| Updating Backend Spec on Swagger | 2 hours | Design, Documentation |
