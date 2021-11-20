@@ -69,5 +69,5 @@ Date: 20.11.2021
 | Attending the Backend Meeting | 1-hour | Organization, Planning |
 | Learning about NodeJs & MongoDB | 2 hours | Research |
 | Implementing the Auth Controller | 2 hours | Implementation |
-| Implementing the Auth Controller | 2 hours | Implementation |
+| Implementing the Community Controller | 2 hours | Implementation |
 | Updating Backend Spec on Swagger | 2 hours | Design, Documentation |
