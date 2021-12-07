@@ -27,10 +27,10 @@ Date | Starting Time | Duration | Note Taker
 
 | # | Description | Assignee(s) | Deadline 
 | --- | --- | --- | ---
-| 1 | Implement post view component | [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan) | 12.12.21
-| 2 | Impelemnt post create component | [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan) | 12.12.21
-| 3 | Implement profile view component | [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) | 12.12.21
-| 4 | Implement profile settings component | [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) | 12.12.21
+| 1 | Implement post view page | [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan) | 12.12.21
+| 2 | Impelemnt post create page | [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan) | 12.12.21
+| 3 | Implement profile view page | [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) | 12.12.21
+| 4 | Implement profile settings page | [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) | 12.12.21
 | 5 | Handle API connections and store the user data | [Ufuk Karagöz](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Karag%C3%B6z) | 12.12.21
 | 6 | Update reducer and store and add local storage | [Ufuk Karagöz](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Karag%C3%B6z) | 12.12.21
 | 7 | Deploy our updated frontent server | [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) | 13.12.21
