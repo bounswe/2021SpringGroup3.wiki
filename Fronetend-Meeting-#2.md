@@ -21,7 +21,7 @@ Date | Starting Time | Duration | Note Taker
 * Discussed profile view and settings update pages.
 * Discussed post view and create pages.
 * Discussed location and geocode handling.
-* Discussed reducer, store, and local storage
+* Discussed reducer, store, and local storage.
 
 ## Action Items
 
