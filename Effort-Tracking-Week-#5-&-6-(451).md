@@ -7,6 +7,10 @@ Date: 16.11.2021
 | Writing the Road Ahead section of [Milestone Report 1](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/M1-Group3.pdf). - [issue](https://github.com/bounswe/2021SpringGroup3/issues/285) | 1 hour | Documentation |
 | Adding the scenarios and mockups part in [Milestone Report 1](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/M1-Group3.pdf). - [issue](https://github.com/bounswe/2021SpringGroup3/issues/284) | 30 minutes | Documentation |
 | Implementing community create, get communities, and create post type components with [Burak](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) and [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Karag%C3%B6z) in a pair programming session. - [issue](https://github.com/bounswe/2021SpringGroup3/issues/276) | 7 hours | Implementation, Frontend |
+| Review [pull request #228](https://github.com/bounswe/2021SpringGroup3/pull/228) | 10 minutes | Review |
+| Review [pull request #245](https://github.com/bounswe/2021SpringGroup3/pull/245) | 10 minutes | Review |
+| Review [pull request #246](https://github.com/bounswe/2021SpringGroup3/pull/246) | 10 minutes | Review |
+| Review [pull request #262](https://github.com/bounswe/2021SpringGroup3/pull/262) | 15 minutes | Review |
 
 ## [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
 Date: 16.11.2021
