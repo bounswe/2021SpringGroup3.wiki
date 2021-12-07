@@ -3,10 +3,10 @@ Date: 16.11.2021
 
 | Task | Duration | Type of Work |
 | --- | ---- | ---- |
-| Documenting the tasks assigned to the Backend team in our [RAM](https://github.com/bounswe/2021SpringGroup3/wiki/Responsibility-Assignment-Matrix-(RAM)) - [task](https://github.com/bounswe/2021SpringGroup3/issues/290) . | 30 minutes | Documentation |
-| Writing the Road Ahead section of [Milestone Report 1](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/M1-Group3.pdf). - [task](https://github.com/bounswe/2021SpringGroup3/issues/285) | 1 hour | Documentation |
-| Adding the scenarios and mockups part in [Milestone Report 1](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/M1-Group3.pdf). - [task](https://github.com/bounswe/2021SpringGroup3/issues/284) | 30 minutes | Documentation |
-| Implementing community create, get communities, and create post type components with [Burak](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) and [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Karag%C3%B6z) in a pair programming session. - [task](https://github.com/bounswe/2021SpringGroup3/issues/276) | 8 hours | Implementation, Frontend |
+| Documenting the tasks assigned to the Backend team in our [RAM](https://github.com/bounswe/2021SpringGroup3/wiki/Responsibility-Assignment-Matrix-(RAM)) - [issue](https://github.com/bounswe/2021SpringGroup3/issues/290) . | 30 minutes | Documentation |
+| Writing the Road Ahead section of [Milestone Report 1](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/M1-Group3.pdf). - [issue](https://github.com/bounswe/2021SpringGroup3/issues/285) | 1 hour | Documentation |
+| Adding the scenarios and mockups part in [Milestone Report 1](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/M1-Group3.pdf). - [issue](https://github.com/bounswe/2021SpringGroup3/issues/284) | 30 minutes | Documentation |
+| Implementing community create, get communities, and create post type components with [Burak](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman) and [Ufuk](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Karag%C3%B6z) in a pair programming session. - [issue](https://github.com/bounswe/2021SpringGroup3/issues/276) | 8 hours | Implementation, Frontend |
 
 ## [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
 Date: 16.11.2021
