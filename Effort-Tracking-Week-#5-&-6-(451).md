@@ -53,3 +53,15 @@ Date: 20.11.2021
 | Updating the Community Controller | 2 hours | Implementation |
 | Helped mobile team about API requests | 1 hours | Implementation |
 | Updating Backend Spec on Swagger | 1 hours | Design, Documentation |
+
+
+## [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sarıkaya)
+Date: 09.12.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Attending the Backend Meeting | 1-hour | Organization, Planning |
+| Implementing the Post Detail Endpoint | 2 hours | Implementation |
+| Implementing the PostType Detail Endpoint | 2 hours | Implementation |
+| Testing the Backend endpoints by sending requests from Postman | 2 hours | Testing |
+| Testing the Swagger doc by sending requests from Swagger doc | 1 hour | Testing |
+| Creating samples for the demo and sharing it with the team | 1 hour | Documentation |
