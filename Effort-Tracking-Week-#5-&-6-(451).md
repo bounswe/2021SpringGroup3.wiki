@@ -60,8 +60,8 @@ Date: 09.12.2021
 | Task | Duration | Type of work | 
 | --- | --- | --- |
 | Attending the Backend Meeting | 1-hour | Organization, Planning |
-| Implementing the Post Detail Endpoint | 30 mins | Implementation |
+| Implementing the Post Detail Endpoint: [pull request](https://github.com/bounswe/2021SpringGroup3/pull/250)| 30 mins | Implementation |
 | Implementing the PostType Detail Endpoint | 30 mins | Implementation |
-| Testing the Backend endpoints by sending requests from Postman [pull req](https://github.com/bounswe/2021SpringGroup3/pull/250) | 2 hours | Testing |
+| Testing the Backend endpoints by sending requests from Postman  | 2 hours | Testing |
 | Testing the Swagger doc by sending requests from Swagger doc | 1 hour | Testing |
 | Creating samples for the demo and sharing it with the team | 1 hour | Documentation |
