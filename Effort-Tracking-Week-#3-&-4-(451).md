@@ -71,3 +71,10 @@ Date: 20.11.2021
 | Implementing the Auth Controller | 2 hours | Implementation |
 | Implementing the Community Controller | 2 hours | Implementation |
 | Updating Backend Spec on Swagger | 2 hours | Design, Documentation |
+
+## [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sarıkaya)
+Date: 20.11.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Attending the Backend Meeting | 1-hour | Organization, Planning |
+| Learning about NodeJs & MongoDB | 2 days | Research |
