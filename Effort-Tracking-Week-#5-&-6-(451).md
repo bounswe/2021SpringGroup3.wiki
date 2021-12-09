@@ -65,5 +65,5 @@ Date: 09.12.2021
 | Testing the Backend endpoints by sending requests from Postman  | 2 hours | Testing |
 | Testing the Swagger doc by sending requests from Swagger doc | 1 hour | Testing |
 | Creating samples for the demo and sharing it with the team | 1 hour | Documentation |
-| Preparing our [Future Work presentation](https://www.canva.com/design/DAEv4f_aiCo/BJPwTi9o32ly4Kc6ZhiuBw/view?utm_c ontent=DAEv4f_aiCo&utm_campaign=designshare&utm_medium=link&utm_source= sharebutton) and presenting it during the lecture | 2 hours | Documentation |
+| Preparing our [Future Work presentation](https://www.canva.com/design/DAEv4f_aiCo/BJPwTi9o32ly4Kc6ZhiuBw/view?utm_content=DAEv4f_aiCo&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton) and presenting it during the lecture | 2 hours | Documentation |
 | Writing Backend parts in the Milestone Report 1 | 2 hours | Documentation |
