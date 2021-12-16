@@ -41,7 +41,14 @@ Date: 16.11.2021
 | Designing and Implementing the Choose Moderator Community Page for Post Type [Issue #226](https://github.com/bounswe/2021SpringGroup3/issues/226)| 1 hour | Design, Implementation |
 | Designing and Implementing the Create Community Page [Issue #257](https://github.com/bounswe/2021SpringGroup3/issues/257)| 30 minutes | Design, Implementation |
 | Designing and Implementing the Async Storage Service for Token [Issue #271](https://github.com/bounswe/2021SpringGroup3/issues/271)| 2 hours | Design, Implementation |
+| Designing and Implementing component for the pages under construction [Issue #280](https://github.com/bounswe/2021SpringGroup3/issues/280)| 1 hour | Design, Implementation |
+| Milestone 1: Gathering Deliverables for M1 [Issue #284](https://github.com/bounswe/2021SpringGroup3/issues/284)| 20 minutes | Design, Implementation |
+| Milestone 1:  RAM [Issue #290](https://github.com/bounswe/2021SpringGroup3/issues/290)| 30 minutes | Design, Implementation |
+| Milestone 1:  List and Status of Deliverables (mobile) [Issue #291](https://github.com/bounswe/2021SpringGroup3/issues/291)| 20 minutes | Design, Implementation |
+| Milestone 1:  Evaluation of the status of the deliverables (mobile) [Issue #292](https://github.com/bounswe/2021SpringGroup3/issues/292)| 1 hour | Design, Implementation |
+| Milestone 1:  List and Status of Deliverables & Evaluation (team) [Issue #293](https://github.com/bounswe/2021SpringGroup3/issues/293)| 1 hour | Design, Implementation |
 | Preparation for the customer meeting presentation - Introduction | 30 minutes | Presentation |
+
 
 ## [Kaan Dura](https://github.com/bounswe/2021SpringGroup3/wiki/Kaan-Dura)
 Date: 20.11.2021
