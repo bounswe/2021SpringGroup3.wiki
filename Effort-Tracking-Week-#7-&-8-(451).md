@@ -18,3 +18,14 @@ Date: 18.12.2021
 | Helped mobile team about API requests | 1 hours | Implementation |
 | Updating Backend Spec on Swagger | 2 hours | Design, Documentation |
 
+## [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
+Date: 18.12.2021
+
+| Task | Duration | Type of Work |
+| --- | ---- | ---- |
+| Attending the Frontend Meeting at 07.12.2021 | 1.5 hours | Organization, Planning |
+| Attending the Frontend Meeting at 13.12.2021 | 5 hours | Organization, Planning |
+| Implementing the "View Profile" Page | 2.5 hours | Implementation | 
+| Implementing the "Edit Profile" Page | 4.5 hours | Implementation |
+| Implementing the enhancement of "About Community" Component | 2 hours | Implementation |
+| Deploying the Frontend Application | 1.5 hours | Implementation |
