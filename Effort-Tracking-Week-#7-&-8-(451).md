@@ -3,7 +3,15 @@ Date: 7.12.2021
 
 | Task | Duration | Type of Work |
 | --- | ---- | ---- |
-| ... | ... | ... |
+| Attending the Frontend Meeting at 07.12.2021 | 1.5 hours | Organization, Planning |
+| Documenting the Frontend Meeting at 07.12.2021 [task](https://github.com/bounswe/2021SpringGroup3/issues/311) | 1 hour | Organization, Planning |
+| Attending the Frontend Meeting at 13.12.2021 | 5 hours | Organization, Planning |
+| Implementing the "Create Post" Page for web [task](https://github.com/bounswe/2021SpringGroup3/issues/362) | 5 hours | Implementation | 
+| Implementing the "Post Viewing" Page/Component for web [task](https://github.com/bounswe/2021SpringGroup3/issues/363) | 5 hours | Implementation |
+| Enhancing "NavBar" and "Community Selection" for web [task](https://github.com/bounswe/2021SpringGroup3/issues/379) | 3 hours | Implementation |
+| Implementing connection between routes in web [task](https://github.com/bounswe/2021SpringGroup3/issues/394) | 2 hours | Implementation |
+| Reviewing [#389](https://github.com/bounswe/2021SpringGroup3/pull/389) | 10 mins | Review |
+| Reviewing [#388](https://github.com/bounswe/2021SpringGroup3/pull/388) | 10 mins | Review |
 
 ## [Kaan Dura](https://github.com/bounswe/2021SpringGroup3/wiki/Kaan-Dura)
 Date: 18.12.2021
