@@ -67,11 +67,11 @@ Date: 18.12.2021
 | Implementing & Testing Viewing Other Profiles API | 1 hour | Implementation |
 | Implementing & Testing Leaving Community API | 2 hours | Implementation |
 | Implementing & Testing Like Post API | 1 hour | Implementation |
-| Adding & Testing Moderators and Members Fields to Community Detail | 1 hours | Implementation |
+| Adding & Testing Moderators and Members Fields to Community Detail | 2 hours | Implementation |
 | Updating Swagger documentation for all changes | 3 hours | Documentation |
-| Adding Like Count to Post Detail | 20 mins | Implementation |
-| Community model fix: description and isPrivate added | 1 hour mins | Design, Implementation |
-| Bug fix: Kick member  | 15 mins | Bug Fix, Implementation |
+| Adding Like Count to Post Detail & Testing | 45 mins | Implementation |
+| Community model fix: description and isPrivate added | 1 hour | Design, Implementation |
+| Bug fix: Kick member & Testing | 25 mins | Bug Fix, Implementation |
 | Adding location fields and controls to the necessary API requests and responses & Testing | 3 hours | Implementation |
-| Backend: Community Model Fix  | 30 mins | Design, Implementation |
+| Backend: Community Model Fix & Testing | 45 mins | Design, Implementation |
 | Milestone 2: API Documentation | 3 hours | Documentation |
