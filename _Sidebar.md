@@ -21,6 +21,7 @@
 * [CMPE352 Milestone Report 1](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/CMPE%20352%20Milestone%20Report1.pdf)
 * [CMPE352 Milestone Report 2](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/M2_Report_Group3.pdf)
 * [CMPE451 Milestone Report 1](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/M1-Group3.pdf)
+* [CMPE451 Milestone Report 2](https://github.com/bounswe/2021SpringGroup3/blob/master/deliverables/CMPE451%20M2%20Report.pdf)
 
 ### Meetings
 * [Group Meetings](https://github.com/bounswe/2021SpringGroup3/wiki/Group-Meetings)
