@@ -31,7 +31,7 @@ Date: 18.12.2021
 | Deploying the Frontend Application | 1.5 hours | Implementation |
 
 ## [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/İrem-Zeynep-Alagöz)
-Date: 7.12.2021
+Date: 18.12.2021
 | Task | Duration | Type of work | 
 | --- | --- | --- |
 | Attending the Mobile Meeting | 1-hour | Discussion, Planning |
