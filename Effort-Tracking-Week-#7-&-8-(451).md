@@ -75,3 +75,14 @@ Date: 18.12.2021
 | Adding location fields and controls to the necessary API requests and responses & Testing | 3 hours | Implementation |
 | Backend: Community Model Fix & Testing | 45 mins | Design, Implementation |
 | Milestone 2: API Documentation | 3 hours | Documentation |
+
+## [Halil Baydar](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar)
+Date: 18.12.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Attending the Mobile Meeting | 1-hour | Discussion, Planning |
+| Discussion with the Backend Team | 1-hour | Discussion, Planning |
+| I designed and implemented an user proile screen that users can view their information such as username, birthday, bio, etc. [Issue #269](https://github.com/bounswe/2021SpringGroup3/issues/269) | 4 hours | Design, Implementation |
+| I designed and implemented an user profile settings screen that users can update their information related to their profile info that can be public or private to other users in our platform. [Commit](https://github.com/bounswe/2021SpringGroup3/commit/bf7efbffd972d93e1ce20f8fa1ee12e4d1fe19f5#diff-bc5470e956286147389bd6af078bc8ac83437fbe663bd3a61cc76f7e578cbd4b) | 5-6 hours | Design, Implementation |
+| Community posts component/screen that users can view community posts in communities' detail page [Issue #368](https://github.com/bounswe/2021SpringGroup3/issues/368)| 3-4 hour | Design, Implementation |
+| I designed and implemented the other users profile screen that are reachable from communities' members or moderators page under the community detail screen. [PR](https://github.com/bounswe/2021SpringGroup3/pull/383/files )| 2-3 hours | Design, Implementation |
