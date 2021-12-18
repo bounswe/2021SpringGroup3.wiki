@@ -42,14 +42,14 @@ Date: 18.12.2021
 | Designing and Implementing the Community Detail Page [Issue #316](https://github.com/bounswe/2021SpringGroup3/issues/316)| 3 hours | Design, Implementation |
 | Updating the Create Post Type and Choose community Design [Issue #318](https://github.com/bounswe/2021SpringGroup3/issues/318)| 1.5 hours | Design, Implementation |
 | Designing and Implementing the Join Community Functionality [Issue #320](https://github.com/bounswe/2021SpringGroup3/issues/320)| 2 hours |Design, Implementation |
-| Designing and Implementing the Settings Page [Issue #325](https://github.com/bounswe/2021SpringGroup3/issues/325)| 1.5 hours |Design, Implementation |
+| Designing and Implementing the Settings Page [Issue #325](https://github.com/bounswe/2021SpringGroup3/issues/325)| 1-2 hours |Design, Implementation |
 | Designing and Implementing the Page Header Component [Issue #344](https://github.com/bounswe/2021SpringGroup3/issues/344)| 2 hours |Design, Implementation |
 | Designing and Implementing the Community About & Members Tabs - Creating generic UserList component [Issue #355](https://github.com/bounswe/2021SpringGroup3/issues/355)| 3 hours | Design, Implementation |
 | Designing and Implementing the Accept-Reject Join Community Requests and Pending Requests Page [Issue #361](https://github.com/bounswe/2021SpringGroup3/issues/361)| 3 hours | Design, Implementation |
 | Designing and Implementing the Leave Community [Issue #369](https://github.com/bounswe/2021SpringGroup3/issues/369)| 1.5 hours | Design, Implementation |
 | Designing and Implementing the Kick Member From Community [Issue #372](https://github.com/bounswe/2021SpringGroup3/issues/372)| 2 hours | Design, Implementation |
 | Designing and Implementing the Update Community [Issue #374](https://github.com/bounswe/2021SpringGroup3/issues/374)| 1 hour | Design, Implementation |
-| Designing and Implementing the Apply to be a moderator [Issue #376](https://github.com/bounswe/2021SpringGroup3/issues/376)| 1.5 hours |  Design, Implementation |
+| Designing and Implementing the Apply to be a moderator [Issue #376](https://github.com/bounswe/2021SpringGroup3/issues/376)| 1-2 hours |  Design, Implementation |
 | Designing and Implementing the Accept-Reject Join Moderators Requests [Issue #378](https://github.com/bounswe/2021SpringGroup3/issues/378)| 1.5 hours |Design, Implementation |
 | Designing and Implementing the Delete Account Functionality [Issue #385](https://github.com/bounswe/2021SpringGroup3/issues/385)| 1 hour | Design, Implementation |
 | Preparation for the customer meeting mobile demo with Kıymet. <br> Designing Scenario & Creating Necessary Data [Issue #390](https://github.com/bounswe/2021SpringGroup3/issues/390)| 2 hours | Presentation, <br> Design, Planning |
