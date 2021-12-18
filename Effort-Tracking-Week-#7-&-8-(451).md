@@ -57,3 +57,21 @@ Date: 7.12.2021
 | Milestone 2: Changes we made after Milestone 1 [Issue #405](https://github.com/bounswe/2021SpringGroup3/issues/405)| 20 minutes | Documentation |
 | Milestone 2: Road Ahead [Issue #406](https://github.com/bounswe/2021SpringGroup3/issues/406)| 20 minutes | Documentation |
 | Milestone 2: Implementation of Core Functionality [Issue #407](https://github.com/bounswe/2021SpringGroup3/issues/407)| 30 minutes | Documentation |
+
+
+## [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sarıkaya)
+Date: 18.12.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Attending the Backend Meeting | 1 hour | Organization, Planning |
+| Implementing & Testing Viewing Other Profiles API | 1 hour | Implementation |
+| Implementing & Testing Leaving Community API | 2 hours | Implementation |
+| Implementing & Testing Like Post API | 1 hour | Implementation |
+| Adding & Testing Moderators and Members Fields to Community Detail | 1 hours | Implementation |
+| Updating Swagger documentation for all changes | 3 hours | Documentation |
+| Adding Like Count to Post Detail | 20 mins | Implementation |
+| Community model fix: description and isPrivate added | 1 hour mins | Design, Implementation |
+| Bug fix: Kick member  | 15 mins | Bug Fix, Implementation |
+| Adding location fields and controls to the necessary API requests and responses & Testing | 3 hours | Implementation |
+| Backend: Community Model Fix  | 30 mins | Design, Implementation |
+| Milestone 2: API Documentation | 3 hours | Documentation |
