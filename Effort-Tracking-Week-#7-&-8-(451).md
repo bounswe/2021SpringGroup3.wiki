@@ -12,7 +12,8 @@ Date: 7.12.2021
 | Implementing connection between routes in web [task](https://github.com/bounswe/2021SpringGroup3/issues/394) | 2 hours | Implementation |
 | Reviewing [#389](https://github.com/bounswe/2021SpringGroup3/pull/389) | 10 mins | Review |
 | Reviewing [#388](https://github.com/bounswe/2021SpringGroup3/pull/388) | 10 mins | Review |
-| Writing web part of Implementation of Core Functionality in milestone 2 [task](https://github.com/bounswe/2021SpringGroup3/issues/407)| 30 minutes | Documentation |
+| Writing web part of Implementation of Core Functionality in milestone report 2 [task](https://github.com/bounswe/2021SpringGroup3/issues/407)| 30 minutes | Documentation |
+| Adding the web part of User Interface/User Experience in milestone report 2 [task](https://github.com/bounswe/2021SpringGroup3/issues/408)| 30 minutes | Documentation |
 
 ## [Kaan Dura](https://github.com/bounswe/2021SpringGroup3/wiki/Kaan-Dura)
 Date: 18.12.2021
