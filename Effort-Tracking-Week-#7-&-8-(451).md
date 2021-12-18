@@ -29,3 +29,31 @@ Date: 18.12.2021
 | Implementing the "Edit Profile" Page | 4.5 hours | Implementation |
 | Implementing the enhancement of "About Community" Component | 2 hours | Implementation |
 | Deploying the Frontend Application | 1.5 hours | Implementation |
+
+## [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/İrem-Zeynep-Alagöz)
+Date: 7.12.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Attending the Mobile Meeting | 1-hour | Discussion, Planning |
+| Discussion with the Backend Team | 1-hour | Discussion, Planning |
+| Designing and ReImplementing the Create Post Page [Issue #295](https://github.com/bounswe/2021SpringGroup3/issues/295) | 3 hours | Design, Implementation |
+| Designing and Implementing the Community Page to list Communities [Issue #296](https://github.com/bounswe/2021SpringGroup3/issues/296) | 2 hours | Design, Implementation |
+| Improving the Create Community Page [Issue #308](https://github.com/bounswe/2021SpringGroup3/issues/308)| 1 hour | Design, Implementation |
+| Designing and Implementing the Community Detail Page [Issue #316](https://github.com/bounswe/2021SpringGroup3/issues/316)| 3 hours | Design, Implementation |
+| Updating the Create Post Type and Choose community Design [Issue #318](https://github.com/bounswe/2021SpringGroup3/issues/318)| 1.5 hours | Design, Implementation |
+| Designing and Implementing the Join Community Functionality [Issue #320](https://github.com/bounswe/2021SpringGroup3/issues/320)| 2 hours |Design, Implementation |
+| Designing and Implementing the Settings Page [Issue #325](https://github.com/bounswe/2021SpringGroup3/issues/325)| 1.5 hours |Design, Implementation |
+| Designing and Implementing the Page Header Component [Issue #344](https://github.com/bounswe/2021SpringGroup3/issues/344)| 2 hours |Design, Implementation |
+| Designing and Implementing the Community About & Members Tabs - Creating generic UserList component [Issue #355](https://github.com/bounswe/2021SpringGroup3/issues/355)| 3 hours | Design, Implementation |
+| Designing and Implementing the Accept-Reject Join Community Requests and Pending Requests Page [Issue #361](https://github.com/bounswe/2021SpringGroup3/issues/361)| 3 hours | Design, Implementation |
+| Designing and Implementing the Leave Community [Issue #369](https://github.com/bounswe/2021SpringGroup3/issues/369)| 1.5 hours | Design, Implementation |
+| Designing and Implementing the Kick Member From Community [Issue #372](https://github.com/bounswe/2021SpringGroup3/issues/372)| 2 hours | Design, Implementation |
+| Designing and Implementing the Update Community [Issue #374](https://github.com/bounswe/2021SpringGroup3/issues/374)| 1 hour | Design, Implementation |
+| Designing and Implementing the Apply to be a moderator [Issue #376](https://github.com/bounswe/2021SpringGroup3/issues/376)| 1.5 hours |  Design, Implementation |
+| Designing and Implementing the Accept-Reject Join Moderators Requests [Issue #378](https://github.com/bounswe/2021SpringGroup3/issues/378)| 1.5 hours |Design, Implementation |
+| Designing and Implementing the Delete Account Functionality [Issue #385](https://github.com/bounswe/2021SpringGroup3/issues/385)| 1 hour | Design, Implementation |
+| Preparation for the customer meeting mobile demo with Kıymet. <br> Designing Scenario & Creating Necessary Data [Issue #390](https://github.com/bounswe/2021SpringGroup3/issues/390)| 2 hours | Presentation, <br> Design, Planning |
+| Milestone 2: Project Status [Issue #404](https://github.com/bounswe/2021SpringGroup3/issues/404)| 20 minutes | Documentation |
+| Milestone 2: Changes we made after Milestone 1 [Issue #405](https://github.com/bounswe/2021SpringGroup3/issues/405)| 20 minutes | Documentation |
+| Milestone 2: Road Ahead [Issue #406](https://github.com/bounswe/2021SpringGroup3/issues/406)| 20 minutes | Documentation |
+| Milestone 2: Implementation of Core Functionality [Issue #407](https://github.com/bounswe/2021SpringGroup3/issues/407)| 30 minutes | Documentation |
