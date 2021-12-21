@@ -63,8 +63,8 @@
 * [Week #1 & 2](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%231-&-2-(451))
 * [Week #3 & 4](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%233-&-4-(451))
 * [Week #5 & 6](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%235-&-6-(451))
-* [Week #7 & 8 & 9](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%237-&-8-&-9(451))
-* [Week #10 & 11](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%2310-&-11(451))
+* [Week #7 & 8 & 9](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%237-&-8-&-9-(451))
+* [Week #10 & 11](https://github.com/bounswe/2021SpringGroup3/wiki/Effort-Tracking-Week-%2310-&-11-(451))
 
 ### Lessons Learned
 * [Group](https://github.com/bounswe/2021SpringGroup3/wiki/Lessons_Learned_Group3)
