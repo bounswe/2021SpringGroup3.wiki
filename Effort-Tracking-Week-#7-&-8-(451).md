@@ -97,7 +97,7 @@ Date: 18.12.2021
 | Community posts component/screen that users can view community posts in communities' detail page [Issue #368](https://github.com/bounswe/2021SpringGroup3/issues/368)| 3-4 hour | Design, Implementation |
 | I designed and implemented the other users profile screen that are reachable from communities' members or moderators page under the community detail screen. [PR](https://github.com/bounswe/2021SpringGroup3/pull/383/files )| 2-3 hours | Design, Implementation |
 
-## [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/Kiymet-Akdemir)
+## [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir)
 | Task | Duration | Type of work | 
 | --- | --- | --- |
 | Attending the Mobile Meeting | 1-hour | Discussion, Planning |
