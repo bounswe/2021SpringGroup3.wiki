@@ -74,3 +74,11 @@ Date: 09.12.2021
 | Creating samples for the demo and sharing it with the team | 1 hour | Documentation |
 | Preparing our [Future Work presentation](https://www.canva.com/design/DAEv4f_aiCo/BJPwTi9o32ly4Kc6ZhiuBw/view?utm_content=DAEv4f_aiCo&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton) and presenting it during the lecture | 2 hours | Documentation |
 | Writing Backend parts in the Milestone Report 1 | 2 hours | Documentation |
+
+## [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/Kiymet-Akdemir)
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Documenting the tasks assigned to the Mobile team in our [RAM](https://github.com/bounswe/2021SpringGroup3/wiki/Responsibility-Assignment-Matrix-(RAM)) - [issue](https://github.com/bounswe/2021SpringGroup3/issues/290) . | 30 minutes | Documentation |
+| Preparing screenshots for Milestone Report 1 UI Design part for mobile | 45 minutes | Documentation |
+| Changing axios requests to fetch requests for Mobile | 15 minutes | Implementation |
+| Adding map view to post, formatting date | 3 hours | Implementation |
