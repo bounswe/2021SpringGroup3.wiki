@@ -204,7 +204,7 @@
 <summary><strong>2.2. Notification </strong></summary>  
 
 * **2.2.1.** The system shall notify users when they get private messages.
-* **2.2.2.** The system shall notify users when their posts get a like/dislike.
+* **2.2.2.** The system shall notify users when their posts get a like.
 * **2.2.3.** The system shall notify users when someone comments on their posts.
 * **2.2.4.** The system shall notify community moderators when a user requests to join their private communities.
 * **2.2.5.** The system shall notify users when someone posts in a community they are a member of.
