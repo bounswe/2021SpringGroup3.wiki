@@ -225,8 +225,8 @@
 <summary><strong>2.4. Searching / Filtering / Sorting </strong></summary> 
 
 * **2.4.1.** The system shall have a semantic search mechanism.
-* **2.4.2.** The system shall allow users to sort other users by a number of followers and filter by their communities.
-* **2.4.3.** The system shall allow users to sort communities by number of members, number of posts, and filter by tags.
+* **2.4.2.** The system shall allow users to sort other users by number of followers and filter by their communities.
+* **2.4.3.** The system shall allow users to sort communities by number of members, number of posts.
 * **2.4.4.** The system shall allow users to sort posts by the number of likes, dates, and filter by data types and tags.
 * **2.4.5.** The system shall allow users to sort comments by a number of likes and dates.
 * **2.4.6.** The system shall allow users to filter results as communities, users, and posts.
