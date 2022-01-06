@@ -21,3 +21,13 @@ Date: 06.01.2022
 | Preparing data for demo | 1 hour | Presentation |
 | Presentation of mobile for demo | 30 minutes | Presentation |
 | Preparing screenshots for Milestone Report 3 UI Design part for mobile | 1 hour | Documentation |
+
+## [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
+Date: 04.01.2022
+
+| Task | Duration | Type of Work |
+| --- | ---- | ---- |
+| Attending the Frontend Meeting at |  |  |
+| Attending the Final Milestone Hotfix Meeting at |  |  |
+| Preparing newly created data for the final presentation |  |  |
+| Implementing Like and Dislike features |  |  |
