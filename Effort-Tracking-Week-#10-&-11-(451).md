@@ -64,5 +64,18 @@ Date: 06.01.2022
 | Task | Duration | Type of work | 
 | --- | --- | --- |
 | Attending the Backend Meeting | 1 hour | Discussion, Planning |
-| Configuration of Onesignal SDK | 2 hours | Implementation |
+| Configuration of Onesignal SDK | 1 hours | Implementation |
 | Implementing home page endpoint [#409](https://github.com/bounswe/2021SpringGroup3/issues/409) | 2 hours | Implementation |
+| Posts sort change [#410](https://github.com/bounswe/2021SpringGroup3/issues/410) | 20 minutes | Implementation |
+| Onesignal integration [#411](https://github.com/bounswe/2021SpringGroup3/issues/411) | 1.5 hours | Implementation |
+| Set notification id endpoint [#412](https://github.com/bounswe/2021SpringGroup3/issues/412) | 1 hours | Implementation |
+| Unit tests for backend [#413](https://github.com/bounswe/2021SpringGroup3/issues/413) | 2 hours | Implementation |
+| Integration tests for backend [#414](https://github.com/bounswe/2021SpringGroup3/issues/414) | 3 hours | Implementation |
+| Private profile configuration [#446](https://github.com/bounswe/2021SpringGroup3/issues/446) | 2 hours | Implementation |
+| Endpoint to follow profiles [#447](https://github.com/bounswe/2021SpringGroup3/issues/447) | 1.5 hours | Implementation |
+| Endpoint to accept/reject follow requests [#448](https://github.com/bounswe/2021SpringGroup3/issues/448) | 2 hours | Implementation |
+| Implementing advanced search [#488](https://github.com/bounswe/2021SpringGroup3/issues/488) | 3 hours | Implementation |
+| Advanced search bug fixes [#495](https://github.com/bounswe/2021SpringGroup3/issues/495) | 1 hours | Implementation |
+| Fix for image folder deletion during deployment | 2 hours | Implementation |
+| Preparing data for demo | 30 minutes | Presentation |
+| Presentation of backend for demo | 30 minutes | Presentation |
