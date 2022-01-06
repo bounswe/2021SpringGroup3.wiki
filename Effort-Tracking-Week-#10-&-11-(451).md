@@ -23,7 +23,7 @@ Date: 06.01.2022
 | Preparing screenshots for Milestone Report 3 UI Design part for mobile | 1 hour | Documentation |
 
 ## [Burak Onur Duman](https://github.com/bounswe/2021SpringGroup3/wiki/Burak-Onur-Duman)
-Date: 04.01.2022
+Date: 06.01.2022
 
 | Task | Duration | Type of Work |
 | --- | ---- | ---- |
