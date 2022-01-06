@@ -37,7 +37,7 @@ Date: 06.01.2022
 | Participating in the Frontend Meeting at 25.12.21 | 3 hours | Discussion, Organization |
 | Participating in the Final Milestone Meeting at 03.01.2022 | 7 hours | Discussion, Organization, Implementation |
 | Preparing data for final presentation | 2 hours | Implementation |
-| Searching onesignal for web applications | 3 hours | Research |
+| Searching OneSignal for web applications | 3 hours | Research |
 | Implementation for Web: Community Accept/Reject/Join/Leave/Kick Components [#416](https://github.com/bounswe/2021SpringGroup3/issues/416) | 9 hours | Implementation |
 | Implementation for Web: Home Page [#417](https://github.com/bounswe/2021SpringGroup3/issues/417) | 6 hours | Implementation |
 | Implementation for Web: General Search Bar [#418](https://github.com/bounswe/2021SpringGroup3/issues/418) | 5 hours | Implementation |
