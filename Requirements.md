@@ -67,7 +67,7 @@
   * **1.1.2.2.** Users shall be able to log out after logging in.
 
 * **1.1.3. Account Management** 
-  * **1.1.3.1.** Users shall be able to reset their passwords by using the authentication link in the verified email.
+  * **1.1.3.1.** Users shall be able to change their passwords with a new password.
   * **1.1.3.2.** Users should be able to delete their accounts.
 
 * **1.1.4. Profile**
