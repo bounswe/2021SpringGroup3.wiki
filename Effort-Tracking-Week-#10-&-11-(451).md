@@ -1,10 +1,3 @@
-## [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan)
-Date: 04.01.2022
-
-| Task | Duration | Type of Work |
-| --- | ---- | ---- |
-| ... | ... | ... |
-
 ## [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/Kıymet-Akdemir)
 Date: 06.01.2022
 
@@ -35,3 +28,32 @@ Date: 06.01.2022
 | Implementing Comment Listing feature | 2 hours | Implementation  |
 | Implementing Comment Posting feature | 2 hours | Implementation  |
 | Deploying our Frontend Application | 1 hour | Implementation  |
+
+## [Ufuk Arslan](https://github.com/bounswe/2021SpringGroup3/wiki/Ufuk-Arslan)
+Date: 06.01.2022
+
+| Task | Duration | Type of Work |
+| --- | ---- | ---- |
+| Participating in the Frontend Meeting at 25.12.21 | 3 hours | Discussion, Organization |
+| Participating in the Final Milestone Meeting at 03.01.2022 | 7 hours | Discussion, Organization, Implementation |
+| Preparing data for final presentation | 2 hours | Implementation |
+| Searching onesignal for web applications | 3 hours | Research |
+| Implementation for Web: Community Accept/Reject/Join/Leave/Kick Components [#416](https://github.com/bounswe/2021SpringGroup3/issues/416) | 9 hours | Implementation |
+| Implementation for Web: Home Page [#417](https://github.com/bounswe/2021SpringGroup3/issues/417) | 6 hours | Implementation |
+| Implementation for Web: General Search Bar [#418](https://github.com/bounswe/2021SpringGroup3/issues/418) | 5 hours | Implementation |
+| Implementation for Web: Community Specific Search [#419](https://github.com/bounswe/2021SpringGroup3/issues/419) | 5 hours | Implementation |
+| Implementation for Web: Post Tag Viewing [#420](https://github.com/bounswe/2021SpringGroup3/issues/420) | 5 hours | Implementation |
+| Implementation for Web: Notifications / Activity Stream [#421](https://github.com/bounswe/2021SpringGroup3/issues/421) | 4 hours | Implementation |
+| Enhancement for Web: Post and Profile Viewing Location Mapping [#423](https://github.com/bounswe/2021SpringGroup3/issues/423) | 5 hours | Implementation |
+| Enhancement for Web: Create Community [#424](https://github.com/bounswe/2021SpringGroup3/issues/424) | 2 hours | Implementation |
+| Enhancement for Web: Profile Settings & Profile Viewing [#425](https://github.com/bounswe/2021SpringGroup3/issues/425) | 5 hours | Implementation |
+| Enhancement for Web: Registration & Login Pages [#426](https://github.com/bounswe/2021SpringGroup3/issues/426) | 2 hours | Implementation |
+| Implementation for Web: Community Posts Sort [#456](https://github.com/bounswe/2021SpringGroup3/issues/456) | 2 hours | Implementation |
+| Implementation for Web: Post Creation Tags [#467](https://github.com/bounswe/2021SpringGroup3/issues/467) | 3 hours | Implementation |
+| Implementation for Web: Advanced Post Search [#477](https://github.com/bounswe/2021SpringGroup3/issues/477) | 7 hours | Implementation |
+| Implementation for Web: Delete Post [#497](https://github.com/bounswe/2021SpringGroup3/issues/497) | 2 hours | Implementation |
+| Bugfix for Web: Fix Community Leave [#510](https://github.com/bounswe/2021SpringGroup3/issues/510) | 2 hours | Implementation |
+| Enhancement for Web: Comments Design [#512](https://github.com/bounswe/2021SpringGroup3/issues/512) | 2 hours | Implementation |
+| Implementation for Web: User Follow Accept / Reject [#521](https://github.com/bounswe/2021SpringGroup3/issues/521) | 6 hours | Implementation |
+| Implementation for Web: User Follow / Unfollow [#522](https://github.com/bounswe/2021SpringGroup3/issues/522) | 4 hours | Implementation |
+| Reviewing Pull Requests [#581](https://github.com/bounswe/2021SpringGroup3/pull/581) [#580](https://github.com/bounswe/2021SpringGroup3/pull/580) [#573](https://github.com/bounswe/2021SpringGroup3/pull/573) [#568](https://github.com/bounswe/2021SpringGroup3/pull/568) [#566](https://github.com/bounswe/2021SpringGroup3/pull/566) [#563](https://github.com/bounswe/2021SpringGroup3/pull/563) [#541](https://github.com/bounswe/2021SpringGroup3/pull/541) [#539](https://github.com/bounswe/2021SpringGroup3/pull/539) [#538](https://github.com/bounswe/2021SpringGroup3/pull/538) [#536](https://github.com/bounswe/2021SpringGroup3/pull/536) [#533](https://github.com/bounswe/2021SpringGroup3/pull/533) [#527](https://github.com/bounswe/2021SpringGroup3/pull/527) [#525](https://github.com/bounswe/2021SpringGroup3/pull/525) [#514](https://github.com/bounswe/2021SpringGroup3/pull/514) [#513](https://github.com/bounswe/2021SpringGroup3/pull/513) [#503](https://github.com/bounswe/2021SpringGroup3/pull/503) [#502](https://github.com/bounswe/2021SpringGroup3/pull/502) [#501](https://github.com/bounswe/2021SpringGroup3/pull/501) [#498](https://github.com/bounswe/2021SpringGroup3/pull/498) [#483](https://github.com/bounswe/2021SpringGroup3/pull/483) [#478](https://github.com/bounswe/2021SpringGroup3/pull/478) [#474](https://github.com/bounswe/2021SpringGroup3/pull/474) [#473](https://github.com/bounswe/2021SpringGroup3/pull/473) [#471](https://github.com/bounswe/2021SpringGroup3/pull/471) | 2 hours | Review |
