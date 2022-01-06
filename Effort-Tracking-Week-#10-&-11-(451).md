@@ -27,7 +27,11 @@ Date: 04.01.2022
 
 | Task | Duration | Type of Work |
 | --- | ---- | ---- |
-| Attending the Frontend Meeting at |  |  |
-| Attending the Final Milestone Hotfix Meeting at |  |  |
-| Preparing newly created data for the final presentation |  |  |
-| Implementing Like and Dislike features |  |  |
+| Attending the Frontend Meeting at 25.12.21 | 3 hours | Discussion, Organization |
+| Documenting the Frontend Meeting notes at 25.12.21 | 45 minutes | Documentation |
+| Attending the Final Milestone Hotfix Meeting at 03.01.2022 | 5 hours | Discussion, Organization, Implementation |
+| Preparing newly created data for the final presentation | 1.5 hours | Implementation |
+| Implementing Like and Dislike features | 3 hours | Implementation  |
+| Implementing Comment Listing feature | 2 hours | Implementation  |
+| Implementing Comment Posting feature | 2 hours | Implementation  |
+| Deploying our Frontend Application | 1 hour | Implementation  |
