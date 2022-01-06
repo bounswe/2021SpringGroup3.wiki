@@ -18,14 +18,15 @@
 ```cmd
 git clone https://github.com/bounswe/2021SpringGroup3.git
 ```
-2. Go to the directory 
+
+2. Go to the project directory and run the command:
 
 ```cmd
 cd 
 ```
 
-3. Run the command
-
+3. Copy the .env file for the API key.
+4. Run the following command to create APK.
 ```cmd
 gradle 
 ```
@@ -46,10 +47,12 @@ git clone https://github.com/bounswe/2021SpringGroup3.git
 cd ./mobile/CmpE451_App
 ```
 
-3. Run the command
+3. Copy the .env file for the API key.
+
+4. Run the command
 
 ```cmd
-gradle 
+npm start
 ```
 
 ## Web
