@@ -35,5 +35,22 @@ gradle
 2. Click the file and install the application
 
 ### Instructions for Emulator
+1. Clone the project
+
+```cmd
+git clone https://github.com/bounswe/2021SpringGroup3.git
+```
+2. Go to the project directory and run the command:
+
+```cmd
+cd ./mobile/CmpE451_App
+```
+
+3. Run the command
+
+```cmd
+gradle 
+```
+
 ## Web
 ## Backend
