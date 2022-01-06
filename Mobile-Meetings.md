@@ -5,4 +5,4 @@
  --- | --- | --- |
 
 ### Meetings
-1. 
+1. [Meeting #1](https://github.com/bounswe/2021SpringGroup3/wiki/Mobile-Meeting-%231)
