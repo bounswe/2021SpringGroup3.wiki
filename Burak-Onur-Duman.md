@@ -6,6 +6,7 @@ I'm a fourth year computer engineering student in Boğaziçi University and a me
 ## Programming Languages
 * C++
 * Python
+* C#
 
 ## Interests
 * Game Development
