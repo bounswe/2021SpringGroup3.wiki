@@ -51,8 +51,8 @@ Date: 06.01.2022
 | Implementation for Web: Community Posts Sort [#456](https://github.com/bounswe/2021SpringGroup3/issues/456) | 2 hours | Implementation |
 | Implementation for Web: Post Creation Tags [#467](https://github.com/bounswe/2021SpringGroup3/issues/467) | 3 hours | Implementation |
 | Implementation for Web: Advanced Post Search [#477](https://github.com/bounswe/2021SpringGroup3/issues/477) | 7 hours | Implementation |
-| Implementation for Web: Delete Post [#497](https://github.com/bounswe/2021SpringGroup3/issues/497) | 1 hour | Implementation |
-| Bugfix for Web: Fix Community Leave [#510](https://github.com/bounswe/2021SpringGroup3/issues/510) | 2 hours | Implementation |
+| Implementation for Web: Delete Post [#497](https://github.com/bounswe/2021SpringGroup3/issues/497) | 2 hours | Implementation |
+| Bugfix for Web: Fix Community Leave [#510](https://github.com/bounswe/2021SpringGroup3/issues/510) | 1 hour | Implementation |
 | Enhancement for Web: Comments Design [#512](https://github.com/bounswe/2021SpringGroup3/issues/512) | 2 hours | Implementation |
 | Implementation for Web: User Follow Accept / Reject [#521](https://github.com/bounswe/2021SpringGroup3/issues/521) | 6 hours | Implementation |
 | Implementation for Web: User Follow / Unfollow [#522](https://github.com/bounswe/2021SpringGroup3/issues/522) | 4 hours | Implementation |
