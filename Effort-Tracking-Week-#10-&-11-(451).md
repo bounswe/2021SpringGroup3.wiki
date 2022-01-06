@@ -57,3 +57,12 @@ Date: 06.01.2022
 | Implementation for Web: User Follow Accept / Reject [#521](https://github.com/bounswe/2021SpringGroup3/issues/521) | 6 hours | Implementation |
 | Implementation for Web: User Follow / Unfollow [#522](https://github.com/bounswe/2021SpringGroup3/issues/522) | 4 hours | Implementation |
 | Reviewing Pull Requests [#581](https://github.com/bounswe/2021SpringGroup3/pull/581) [#580](https://github.com/bounswe/2021SpringGroup3/pull/580) [#573](https://github.com/bounswe/2021SpringGroup3/pull/573) [#568](https://github.com/bounswe/2021SpringGroup3/pull/568) [#566](https://github.com/bounswe/2021SpringGroup3/pull/566) [#563](https://github.com/bounswe/2021SpringGroup3/pull/563) [#541](https://github.com/bounswe/2021SpringGroup3/pull/541) [#539](https://github.com/bounswe/2021SpringGroup3/pull/539) [#538](https://github.com/bounswe/2021SpringGroup3/pull/538) [#536](https://github.com/bounswe/2021SpringGroup3/pull/536) [#533](https://github.com/bounswe/2021SpringGroup3/pull/533) [#527](https://github.com/bounswe/2021SpringGroup3/pull/527) [#525](https://github.com/bounswe/2021SpringGroup3/pull/525) [#514](https://github.com/bounswe/2021SpringGroup3/pull/514) [#513](https://github.com/bounswe/2021SpringGroup3/pull/513) [#503](https://github.com/bounswe/2021SpringGroup3/pull/503) [#502](https://github.com/bounswe/2021SpringGroup3/pull/502) [#501](https://github.com/bounswe/2021SpringGroup3/pull/501) [#498](https://github.com/bounswe/2021SpringGroup3/pull/498) [#483](https://github.com/bounswe/2021SpringGroup3/pull/483) [#478](https://github.com/bounswe/2021SpringGroup3/pull/478) [#474](https://github.com/bounswe/2021SpringGroup3/pull/474) [#473](https://github.com/bounswe/2021SpringGroup3/pull/473) [#471](https://github.com/bounswe/2021SpringGroup3/pull/471) | 2 hours | Review |
+
+## [Kaan Dura](https://github.com/bounswe/2021SpringGroup3/wiki/Kaan-Dura)
+Date: 06.01.2022
+
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Attending the Backend Meeting | 1 hour | Discussion, Planning |
+| Configuration of Onesignal SDK | 2 hours | Implementation |
+| Implementing home page endpoint [#409](https://github.com/bounswe/2021SpringGroup3/issues/409) | 2 hours | Implementation |
