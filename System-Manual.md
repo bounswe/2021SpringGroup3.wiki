@@ -32,7 +32,7 @@ git clone https://github.com/bounswe/2021SpringGroup3.git
 2. Go to the project directory and run the command:
 
 ```cmd
-cd 2021SpringGroup3
+cd 2021SpringGroup3/mobile/CmpE451_App
 ```
 
 3. Copy the .env file for the API key.
@@ -66,6 +66,34 @@ npx react-native run-android // If everything is okay
 **Installing APK**  
 1. Download the APK file on your android device
 2. Click the file and install the application // You should configure phone settings
+
+### 3. Running APK on Android emulator
+1. Clone the project
+
+```cmd
+git clone https://github.com/bounswe/2021SpringGroup3.git
+```
+
+2. Go to the project directory and run the command:
+
+```cmd
+cd 2021SpringGroup3/mobile/CmpE451_App
+```
+3. Copy the .env file for the API key.
+4. You should install necessary packages from the terminal.
+```cmd
+npm i 
+```
+5. You should install last version Android Studio and Android emulator
+6. Open an emulator from the android studio in AVD manager
+7. Check the emulator to figure out whether it is running or not
+```cmd
+adb devices // You should see running emulators' port numbers on the terminal. 
+```
+8. Run the project code
+```cmd
+npx react-native run-android 
+```
 
 ## Web
 ## Backend
