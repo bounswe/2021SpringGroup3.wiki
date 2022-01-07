@@ -96,6 +96,117 @@ npx react-native run-android // You should see the app interface running on the 
 ```
 
 ## Web
+
+
+### Prerequisites
+
+1. GitHub Account
+2. NodeJS
+3. Docker Desktop
+4. Azure Account
+
+### Deployment Instructions
+
+1. Clone the project:
+
+```cmd
+git clone https://github.com/bounswe/2021SpringGroup3.git
+```
+
+2. Go to the web folder inside the project directory:
+
+```cmd
+cd web
+```
+
+3. In the "web" directory, create a ".env" file and enter the following line (you need to obtain a Google Maps API Key for this step):
+
+```cmd
+REACT_APP_GOOGLE_MAPS_API_KEY={YOUR_API_KEY}
+```
+
+4. Add a "Dockerfile.prod":
+```cmd
+# build environment
+FROM node:13.12.0-alpine as build
+WORKDIR /app
+ENV PATH /app/node_modules/.bin:$PATH
+COPY package.json ./
+COPY package-lock.json ./
+RUN npm ci --silent
+RUN npm install react-scripts@3.4.1 -g --silent
+COPY . ./
+RUN npm run build
+
+# production environment
+FROM nginx:stable-alpine
+COPY --from=build /app/build /usr/share/nginx/html
+# new
+COPY nginx/nginx.conf /etc/nginx/conf.d/default.conf
+EXPOSE 80
+CMD ["nginx", "-g", "daemon off;"]
+```
+
+5. Create a new folder named "nginx" and in that folder, create a "nginx.conf":
+```cmd
+server {
+
+  listen 80;
+
+  location / {
+    root   /usr/share/nginx/html;
+    index  index.html index.htm;
+    try_files $uri $uri/ /index.html;
+  }
+
+  error_page   500 502 503 504  /50x.html;
+
+  location = /50x.html {
+    root   /usr/share/nginx/html;
+  }
+
+}
+```
+
+6. Using the production Dockerfile, build and tag the Docker image:
+```cmd
+docker build -f Dockerfile.prod -t sample:prod .
+```
+
+7. Log in to Docker Hub
+```cmd
+docker login
+```
+
+8. Before pushing your image, rename it in the following format:
+```cmd
+docker tag sample:prod {YOUR_DOCKERHUB_NAME}/{IMAGE_NAME}
+```
+
+9. Push your image to the Docker Registry
+```cmd
+docker push {YOUR_DOCKERHUB_NAME}/{IMAGE_NAME}
+```
+
+10. Go back to the "web" directory and enter the following command to log in to Azure:
+```cmd
+cd ..
+docker login azure
+```
+
+11. After logging in to Azure, create a new ACI context:
+```cmd
+docker context create aci myacicontext
+```
+
+12. Finally, run your container:
+```cmd
+docker --context myacicontext run -p 80:80 {YOUR_DOCKERHUB_NAME}/{IMAGE_NAME}
+```
+
+13. Now, you can head to Azure Portal, navigate to your subscription, find your resource group and you will be able to see a resource of type "Container Instances". In the overview page of that resource, you can find the public ip address which you can use to access your deployed application.
+
+
 ## Backend
 ### 1. System requirements 
 You can run our backend almost on any machine, but Ubuntu 16 is recommended. Our Nodejs version is 14.17.6
