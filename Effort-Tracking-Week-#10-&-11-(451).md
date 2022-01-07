@@ -79,3 +79,25 @@ Date: 06.01.2022
 | Fix for image folder deletion during deployment | 2 hours | Implementation |
 | Preparing data for demo | 30 minutes | Presentation |
 | Presentation of backend for demo | 30 minutes | Presentation |
+
+## [Sevde Sarıkaya](https://github.com/bounswe/2021SpringGroup3/wiki/Sevde-Sarıkaya)
+Date: 07.01.2022
+
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Participating in the Final Milestone Meeting at 03.01.2022 | 7 hours | Discussion, Organization, Implementation |
+| Implementation for Backend: Search Profile within Communities or General, Search Post by Tags of Post Types | 2 hours | Implementation |
+| Implementation for Backend: Recommend Communities and Users API | 30 mins | Implementation |
+| Implementation for Backend: Sort Posts | 30 mins | Implementation
+| Implementation for Backend: Swagger API Documentation	| 1.5 hours | Documentation |
+| Implementation for Backend: Like Post Bug Fix	| 20 mins | Bug Fix |
+| Implementation for Backend: Wikitags Implementation | 45 mins | Implementation |
+| Enhancement for Backend: Activity Stream & Notifications | >4 hours | Implementation |
+| Implementation for Backend: Unlike Endpoint | 45 mins | Implementation |
+| Implementation for Backend: Activity Stream JSON Return API | 45 mins | Implementation |
+| Enhancement for Backend: Update Pending Followers | 25 mins |Enhancement, Implementation |
+| Bug Fix for Backend: Bug Fixes Before Release	| 2 hours | Implementation, Bug Fix |
+| Bug Fix for Backend: ProfilePhotoUrl Bug Fix | 25 mins | Implementation, Bug Fix |
+| Preparation for Demo: Creating Scenario and Data | 3 hours | Documentation, Preparation |
+| Bug Fix for Backend: Minor Bug Fixes Before Release | 2 hours | Implementation, Bug Fix |
+
