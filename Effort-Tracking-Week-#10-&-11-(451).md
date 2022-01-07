@@ -140,3 +140,15 @@ Date: 7.12.2021
 | Mobile: SnapShot Testing, Component Testing for Search Bar and Search Result, Adding Tests for url methods and converters [Issue #554](https://github.com/bounswe/2021SpringGroup3/issues/554) [Issue #555](https://github.com/bounswe/2021SpringGroup3/issues/555) [Issue #558](https://github.com/bounswe/2021SpringGroup3/issues/558)| 3 hours | Testing, Implementation |
 | Creating Scenario and Data for customer presentation [Issue #585](https://github.com/bounswe/2021SpringGroup3/issues/585)| 5 hours | Discussion, Presentation |
 | Reviewing [PR #400](https://github.com/bounswe/2021SpringGroup3/issues/400), [PR #427](https://github.com/bounswe/2021SpringGroup3/issues/427), [PR #430](https://github.com/bounswe/2021SpringGroup3/issues/430), [PR #449](https://github.com/bounswe/2021SpringGroup3/issues/449), [PR #450](https://github.com/bounswe/2021SpringGroup3/issues/450), [PR #446](https://github.com/bounswe/2021SpringGroup3/issues/446), [PR #482](https://github.com/bounswe/2021SpringGroup3/issues/482), [PR #483](https://github.com/bounswe/2021SpringGroup3/issues/483), [PR #489](https://github.com/bounswe/2021SpringGroup3/issues/489), [PR #496](https://github.com/bounswe/2021SpringGroup3/issues/496), [PR #498](https://github.com/bounswe/2021SpringGroup3/issues/498), [PR #505](https://github.com/bounswe/2021SpringGroup3/issues/505), [PR #509](https://github.com/bounswe/2021SpringGroup3/issues/519), [PR #511](https://github.com/bounswe/2021SpringGroup3/issues/511), [PR #519](https://github.com/bounswe/2021SpringGroup3/issues/509), [PR #520](https://github.com/bounswe/2021SpringGroup3/issues/520), [PR #538](https://github.com/bounswe/2021SpringGroup3/issues/538), [PR #544](https://github.com/bounswe/2021SpringGroup3/issues/544), [PR #546](https://github.com/bounswe/2021SpringGroup3/issues/546), [PR #552](https://github.com/bounswe/2021SpringGroup3/issues/552), [PR #557](https://github.com/bounswe/2021SpringGroup3/issues/557), [PR #562](https://github.com/bounswe/2021SpringGroup3/issues/562), [PR #570](https://github.com/bounswe/2021SpringGroup3/issues/570), [PR #587](https://github.com/bounswe/2021SpringGroup3/issues/587) | | Review
+
+## [Halil Baydar](https://github.com/bounswe/2021SpringGroup3/wiki/Halil-Baydar)
+Date: 06.01.2022
+
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Attending the Mobile Meeting | 1-hour | Discussion, Planning |
+| Discussion with the Backend Team | 1-hour | Discussion, Planning |
+| Designing and Implementing: Wiki Data when creating a post [Issue #508](https://github.com/bounswe/2021SpringGroup3/issues/508) | 2 hours | Design, Implementation |
+| Designing and Implementing: Activity stream/Notification screen [Issue #517](https://github.com/bounswe/2021SpringGroup3/issues/517) | 1 hours | Design, Implementation |
+|Implementing: Images on the posts [Issue #564](https://github.com/bounswe/2021SpringGroup3/issues/564) | 1 hours | Design, Implementation |
+| Mobile Bug Solving: Tags detail [Issue #561](https://github.com/bounswe/2021SpringGroup3/issues/561) | 1 hours | Bug solving, Implementation |
