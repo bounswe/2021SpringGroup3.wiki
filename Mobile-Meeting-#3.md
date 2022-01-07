@@ -32,7 +32,7 @@ Date | Starting Time | Duration |Platform | Note Taker|
 | 1 | Documenting the Meeting Note | [Kıymet Akdemir](https://github.com/bounswe/2021SpringGroup3/wiki/K%C4%B1ymet-Akdemir) | 
 | 2 | Reimplementing Create Post Page | [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z) | 09.12.2021, 23.59
 | 3 | Create Community Page | [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z) | 09.12.21, 23.59
-| 4 | Community Page | [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z) | 09.11.21, 23.59
+| 4 | Community Page | [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z) | 09.12.21, 23.59
 | 5 | Community Detail Page | [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z) | 09.12.21, 23.59
 | 6 | Updating Create Post Type Design | [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z) | 09.12.21, 23.59
 | 7 | Join Community Functionality | [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/%C4%B0rem-Zeynep-Alag%C3%B6z) | 09.12.21, 23.59
