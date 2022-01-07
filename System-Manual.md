@@ -97,9 +97,10 @@ npx react-native run-android // You should see the app interface running on the 
 
 ## Web
 
-### System Requirements & Prerequisites
+### 1. System Requirements & Prerequisites
 
 You can run the setup explained below in any operating system, however, Windows 10 is recommended.
+After the deployment, for the client-side, you can use most of the browsers, and again Google Chrome is recommended.
 You will need those ready to start with your deployment.
 
 1. GitHub Account
@@ -107,7 +108,7 @@ You will need those ready to start with your deployment.
 3. Docker Desktop
 4. Azure Account
 
-### Deployment Instructions
+### 2. Deployment Instructions
 
 1. Clone the project:
 
