@@ -11,6 +11,16 @@
 |---|---|--- | 
 | 30  |  R | Android 11.0 Google Inc |
 
+**Minium**
+| Node.JS Version |
+|---|
+| 16.0.0 or higher |
+
+**Minium**
+| Npm Version |
+|---|
+| 8.3.0 |
+
 ### 2. Installation instructions with APK
 **Creating APK**
 1. Clone the project
@@ -26,34 +36,36 @@ cd 2021SpringGroup3
 ```
 
 3. Copy the .env file for the API key.
-4. Run the following command to create APK.
+4. You should install necessary packages from the terminal.
 ```cmd
-gradle 
+npm i 
 ```
+5. You should install last version Android Studio and Android emulator
+6. Open an emulator from the android studio
+7. Check the emulator to figure out whether it is running or not
+```cmd
+adb devices // You should see running emulators' port numbers on the terminal. 
+```
+8. Run the project code
+```cmd
+npx react-native run-android // If everything is okay
+```
+9. Open the 'android' directory with android studio as project
+10. Click the 'build' button at the top of the studio
+11. Click 'Generate Signed Bundle / APK' button listed in the opened menu
+12. Select APK and click Next
+13. Generate New Key Store Path
+14. Select path and fill wanted info from you (Password, First and Last Name, Organization, ....) and then click ok.
+15. Enter the 'Key Store Password' and 'Key Password'
+16. You can enter 'Key alias' which is optional.
+17. Click Next
+18. Select release and then click Finish
+19. You should see 'Gradle Build Running' label at the right bottom of the studio // It takes a few minutes
+20. Click 'Locate' button on the 'finish' pop-up of the studio. Then you should see 'release' directory. APK is under the that directory.
 
 **Installing APK**  
 1. Download the APK file on your android device
-2. Click the file and install the application
-
-### 3. Instructions for Emulator
-1. Clone the project
-
-```cmd
-git clone https://github.com/bounswe/2021SpringGroup3.git
-```
-2. Go to the project directory and run the command:
-
-```cmd
-cd ./mobile/CmpE451_App
-```
-
-3. Copy the .env file for the API key.
-
-4. Run the command
-
-```cmd
-npm start
-```
+2. Click the file and install the application // You should configure phone settings
 
 ## Web
 ## Backend
