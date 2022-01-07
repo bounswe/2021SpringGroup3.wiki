@@ -22,7 +22,7 @@ git clone https://github.com/bounswe/2021SpringGroup3.git
 2. Go to the project directory and run the command:
 
 ```cmd
-cd 
+cd 2021SpringGroup3
 ```
 
 3. Copy the .env file for the API key.
