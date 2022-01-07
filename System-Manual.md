@@ -116,10 +116,11 @@ You will need those ready to start with your deployment.
 git clone https://github.com/bounswe/2021SpringGroup3.git
 ```
 
-2. Go to the web folder inside the project directory:
+2. Go to the web folder inside the project directory and install npm modules:
 
 ```cmd
 cd web
+npm install
 ```
 
 3. In the "web" directory, create a ".env" file and enter the following line (you need to obtain a Google Maps API Key for this step):
