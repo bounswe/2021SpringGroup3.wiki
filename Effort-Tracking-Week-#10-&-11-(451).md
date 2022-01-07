@@ -86,18 +86,21 @@ Date: 07.01.2022
 | Task | Duration | Type of work | 
 | --- | --- | --- |
 | Participating in the Final Milestone Meeting at 03.01.2022 | 7 hours | Discussion, Organization, Implementation |
-| Implementation for Backend: Search Profile within Communities or General, Search Post by Tags of Post Types | 2 hours | Implementation |
-| Implementation for Backend: Recommend Communities and Users API | 30 mins | Implementation |
-| Implementation for Backend: Sort Posts | 30 mins | Implementation
-| Implementation for Backend: Swagger API Documentation	| 1.5 hours | Documentation |
-| Implementation for Backend: Like Post Bug Fix	| 20 mins | Bug Fix |
 | Implementation for Backend: Wikitags Implementation | 45 mins | Implementation |
-| Enhancement for Backend: Activity Stream & Notifications | >4 hours | Implementation |
-| Implementation for Backend: Unlike Endpoint | 45 mins | Implementation |
-| Implementation for Backend: Activity Stream JSON Return API | 45 mins | Implementation |
-| Enhancement for Backend: Update Pending Followers | 25 mins |Enhancement, Implementation |
-| Bug Fix for Backend: Bug Fixes Before Release	| 2 hours | Implementation, Bug Fix |
+| Implementation for Backend: Activity Stream & Notifications | >5 hours | Implementation |
+| Implementation for Backend: Activity Stream JSON Return API | 2 hours | Implementation |
+| Implementation for Backend: Search Profile within Communities or General, Search Post by Tags of Post Types | 2 hours | Implementation |
+| Implementation for Backend: Recommend Communities and Users API | 2 hours | Implementation |
+| Implementation for Backend: Sort Posts | 1 hour | Implementation
+| Implementation for Backend: Swagger API Documentation	| 1.5 hours | Documentation |
+| Implementation for Backend: Unlike Endpoint | 1 hour | Implementation |
+| Enhancement for Backend: Update Pending Followers | 45 mins |Enhancement, Implementation |
+| Bug Fix for Backend: Like Post Bug Fix	| 30 mins | Bug Fix |
+| Bug Fix for Backend: Check if it is a member | 30 mins | Implementation, Bug Fix |
+| Bug Fix for Backend: Members default 1 | 30 mins | Implementation, Bug Fix |
+| Bug Fix for Backend: increment and decrement of count fields fix | 45 mins | Implementation, Bug Fix |
 | Bug Fix for Backend: ProfilePhotoUrl Bug Fix | 25 mins | Implementation, Bug Fix |
+| Bug Fix for Backend: Community creator empty check | 25 mins | Implementation, Bug Fix |
+| Bug Fix for Backend: Delete Post bug fix | 30 mins | Implementation, Bug Fix |
 | Preparation for Demo: Creating Scenario and Data | 3 hours | Documentation, Preparation |
-| Bug Fix for Backend: Minor Bug Fixes Before Release | 2 hours | Implementation, Bug Fix |
-
+| Review of other pull requests | 1 hour | Review |
