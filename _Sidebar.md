@@ -8,6 +8,10 @@
 * [Customer Meetings](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Meetings)
 * [Customer Presentations](https://github.com/bounswe/2021SpringGroup3/wiki/Customer-Presentations)
 
+### Project Manuals
+* [System Manual](https://github.com/bounswe/2021SpringGroup3/wiki/System-Manual) 
+* [User Manual]() 
+
 ### Project Plan
 * [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/2021SpringGroup3/wiki/Responsibility-Assignment-Matrix-(RAM))
 * [Project Plan](https://github.com/bounswe/2021SpringGroup3/wiki/Project-Plan)
