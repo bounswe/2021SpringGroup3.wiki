@@ -95,15 +95,16 @@ Date: 07.01.2022
 | Implementation for Backend: Swagger API Documentation	| 1.5 hours | Documentation |
 | Implementation for Backend: Unlike Endpoint | 1 hour | Implementation |
 | Enhancement for Backend: Update Pending Followers | 45 mins |Enhancement, Implementation |
-| Bug Fix for Backend: Like Post Bug Fix	| 30 mins | Bug Fix |
+| Bug Fix for Backend: Like post bug fix	| 30 mins | Bug Fix |
 | Bug Fix for Backend: Check if it is a member | 30 mins | Implementation, Bug Fix |
 | Bug Fix for Backend: Members default 1 | 30 mins | Implementation, Bug Fix |
 | Bug Fix for Backend: increment and decrement of count fields fix | 45 mins | Implementation, Bug Fix |
-| Bug Fix for Backend: ProfilePhotoUrl Bug Fix | 25 mins | Implementation, Bug Fix |
+| Bug Fix for Backend: ProfilePhotoUrl bug fix | 25 mins | Implementation, Bug Fix |
 | Bug Fix for Backend: Community creator empty check | 25 mins | Implementation, Bug Fix |
-| Bug Fix for Backend: Delete Post bug fix | 30 mins | Implementation, Bug Fix |
+| Bug Fix for Backend: Delete post bug fix | 30 mins | Implementation, Bug Fix |
 | Preparation for Demo: Creating Scenario and Data | 3 hours | Documentation, Preparation |
-| Review of other pull requests | 1 hour | Review |
+| Creating Posts for Database Dump | 45 mins | Documentation |
+| Review of teammates' pull requests | 1 hour | Review |
 
 ## [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/İrem-Zeynep-Alagöz)
 Date: 7.12.2021
