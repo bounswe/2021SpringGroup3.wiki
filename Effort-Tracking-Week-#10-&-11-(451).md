@@ -104,3 +104,38 @@ Date: 07.01.2022
 | Bug Fix for Backend: Delete Post bug fix | 30 mins | Implementation, Bug Fix |
 | Preparation for Demo: Creating Scenario and Data | 3 hours | Documentation, Preparation |
 | Review of other pull requests | 1 hour | Review |
+
+## [İrem Zeynep Alagöz](https://github.com/bounswe/2021SpringGroup3/wiki/İrem-Zeynep-Alagöz)
+Date: 7.12.2021
+| Task | Duration | Type of work | 
+| --- | --- | --- |
+| Attending the Mobile Meeting | 1-hour | Discussion, Planning |
+| Discussion with the Backend Team | 1-hour | Discussion, Planning |
+| Mobile Designing and Implementing: Delete Community [Issue #429](https://github.com/bounswe/2021SpringGroup3/issues/429) | 1.5 hours | Design, Implementation |
+| Mobile Designing and Implementing: Post Tagging [Issue #428](https://github.com/bounswe/2021SpringGroup3/issues/428) | 2 hours | Design, Implementation |
+| Mobile Designing and Implementing: Like Post Functionality [Issue #443](https://github.com/bounswe/2021SpringGroup3/issues/443)| 2 hours | Design, Implementation |
+| Mobile Designing and Implementing: View Comments [Issue #444](https://github.com/bounswe/2021SpringGroup3/issues/444)| 2 hours | Design, Implementation |
+| Mobile Designing and Implementing: Commenting [Issue #445](https://github.com/bounswe/2021SpringGroup3/issues/445)| 2 hours | Design, Implementation |
+| Mobile Designing and Implementing: Search Bar Component [Issue #459](https://github.com/bounswe/2021SpringGroup3/issues/459)| 2 hours | Design, Implementation |
+| Mobile Designing and Implementing: Search Community [Issue #461](https://github.com/bounswe/2021SpringGroup3/issues/461)| 3 hours | Design, Implementation |
+| Mobile Designing and Implementing: Search User [Issue #462](https://github.com/bounswe/2021SpringGroup3/issues/462)| 1.5 hour | Design, Implementation |
+| Mobile Designing and Implementing: Recommend Communities [Issue #463](https://github.com/bounswe/2021SpringGroup3/issues/463)| 2 hours | Design, Implementation |
+| Mobile Designing and Implementing: Recommend Users [Issue #464](https://github.com/bounswe/2021SpringGroup3/issues/464)| 1 hours | Design, Implementation |
+| Mobile Designing and Implementing: Advanced Post Search - Filter by Post Type [Issue #476](https://github.com/bounswe/2021SpringGroup3/issues/476)| 5 hours | Design, Implementation |
+| Mobile Designing and Implementing: Advanced Post Search - Filter by Tags [Issue #485](https://github.com/bounswe/2021SpringGroup3/issues/485)| 2 hours | Design, Implementation |
+| Mobile Designing and Implementing: View Search Post Results [Issue #492](https://github.com/bounswe/2021SpringGroup3/issues/492)| 1.5 hour | Design, Implementation |
+| Mobile Designing and Implementing: Basic Post Search [Issue #500](https://github.com/bounswe/2021SpringGroup3/issues/500)| 2 hours | Design, Implementation |
+| Mobile Designing and Implementing: Implementing Unlike Post Functionality [Issue #523](https://github.com/bounswe/2021SpringGroup3/issues/523)| 1 hour | Design, Implementation |
+| Mobile Designing and Implementing: Passing Community ID to Post Detail  [Issue #524](https://github.com/bounswe/2021SpringGroup3/issues/524)| 20 minutes | Design, Implementation |
+| Mobile Designing and Implementing: Using Post Detail Component in Community Post [Issue #526](https://github.com/bounswe/2021SpringGroup3/issues/526)| 1 hour | Design, Implementation |
+| Mobile: Adding date field to the comments [Issue #530](https://github.com/bounswe/2021SpringGroup3/issues/530)| 30 minutes | Enhancement, Implementation |
+| Mobile Designing and Implementing: Change Password [Issue #534](https://github.com/bounswe/2021SpringGroup3/issues/534)| 2 hours | Design, Implementation |
+| Mobile Designing and Implementing: Adding Warning Before Deleting Account [Issue #535](https://github.com/bounswe/2021SpringGroup3/issues/535)| 1 hour | Enhancement, Implementation |
+| Mobile Designing and Implementing: Sort Community Posts Search Results [Issue #547](https://github.com/bounswe/2021SpringGroup3/issues/547)| 2 hours | Design, Implementation |
+| Mobile Designing and Implementing: Adding Status Bar [Issue #549](https://github.com/bounswe/2021SpringGroup3/issues/549)| 20 minutes | Design, Implementation |
+| Mobile: Navigate user profile from post detail [Issue #571](https://github.com/bounswe/2021SpringGroup3/issues/571)| 20 minutes | Enhancement, Implementation |
+| Mobile: Show post type name on the posts [Issue #575](https://github.com/bounswe/2021SpringGroup3/issues/575)| 20 minutes | Enhancement, Implementation |
+| Mobile: Configure application for Testing [Issue #553](https://github.com/bounswe/2021SpringGroup3/issues/553)| 1 hour | Configuration, Implementation |
+| Mobile: SnapShot Testing, Component Testing for Search Bar and Search Result, Adding Tests for url methods and converters [Issue #554](https://github.com/bounswe/2021SpringGroup3/issues/554) [Issue #555](https://github.com/bounswe/2021SpringGroup3/issues/555) [Issue #558](https://github.com/bounswe/2021SpringGroup3/issues/558)| 3 hours | Testing, Implementation |
+| Creating Scenario and Data for customer presentation [Issue #585](https://github.com/bounswe/2021SpringGroup3/issues/585)| 5 hours | Discussion, Presentation |
+| Reviewing [PR #400](https://github.com/bounswe/2021SpringGroup3/issues/400), [PR #427](https://github.com/bounswe/2021SpringGroup3/issues/427), [PR #430](https://github.com/bounswe/2021SpringGroup3/issues/430), [PR #449](https://github.com/bounswe/2021SpringGroup3/issues/449), [PR #450](https://github.com/bounswe/2021SpringGroup3/issues/450), [PR #446](https://github.com/bounswe/2021SpringGroup3/issues/446), [PR #482](https://github.com/bounswe/2021SpringGroup3/issues/482), [PR #483](https://github.com/bounswe/2021SpringGroup3/issues/483), [PR #489](https://github.com/bounswe/2021SpringGroup3/issues/489), [PR #496](https://github.com/bounswe/2021SpringGroup3/issues/496), [PR #498](https://github.com/bounswe/2021SpringGroup3/issues/498), [PR #505](https://github.com/bounswe/2021SpringGroup3/issues/505), [PR #509](https://github.com/bounswe/2021SpringGroup3/issues/519), [PR #511](https://github.com/bounswe/2021SpringGroup3/issues/511), [PR #519](https://github.com/bounswe/2021SpringGroup3/issues/509), [PR #520](https://github.com/bounswe/2021SpringGroup3/issues/520), [PR #538](https://github.com/bounswe/2021SpringGroup3/issues/538), [PR #544](https://github.com/bounswe/2021SpringGroup3/issues/544), [PR #546](https://github.com/bounswe/2021SpringGroup3/issues/546), [PR #552](https://github.com/bounswe/2021SpringGroup3/issues/552), [PR #557](https://github.com/bounswe/2021SpringGroup3/issues/557), [PR #562](https://github.com/bounswe/2021SpringGroup3/issues/562), [PR #570](https://github.com/bounswe/2021SpringGroup3/issues/570), [PR #587](https://github.com/bounswe/2021SpringGroup3/issues/587) | | Review
