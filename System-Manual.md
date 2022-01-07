@@ -97,8 +97,10 @@ npx react-native run-android // You should see the app interface running on the 
 
 ## Web
 
+### System Requirements & Prerequisites
 
-### Prerequisites
+You can run the setup explained below in any operating system, however, Windows 10 is recommended.
+You will need those ready to start with your deployment.
 
 1. GitHub Account
 2. NodeJS
