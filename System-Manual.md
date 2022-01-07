@@ -92,7 +92,7 @@ adb devices // You should see running emulators' port numbers on the terminal.
 ```
 8. Run the project code
 ```cmd
-npx react-native run-android // You should see the app running on the emulator
+npx react-native run-android // You should see the app interface running on the emulator
 ```
 
 ## Web
