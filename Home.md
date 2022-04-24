@@ -1,8 +1,6 @@
 ## Welcome to the 2021 Spring Group 3 Wiki! 🔥
 
-<p align="center">
-<img src="https://drive.google.com/uc?export=view&id=12r3zZ5eDHtGewM5fS9i9Fi2UPhR15utu" width="900">
-</p>
+![](https://github.com/bounswe/2021SpringGroup3/blob/master/images/group_ss.jpeg)
 
 We are a group of junior Computer Engineering students taking CMPE 352 (Fundamentals of Software Engineering) course at Boğaziçi University.
 
